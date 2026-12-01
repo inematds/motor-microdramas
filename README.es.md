@@ -86,7 +86,7 @@ Los motores se pueden cambiar en `config.yaml` sin tocar la historia: imagen `ag
 ## Instalación técnica
 
 Requiere Python 3.12 con `pyyaml` y `pytest`, FFmpeg, `uvx`, Claude Code con sesión iniciada (`claude -p`),
-inemavox corriendo en `localhost:8010`, la clave de Agnes en `~/projetos/agnes-nei/.env` y, para Kling,
+inemavox (TTS local de INEMA, tarjeta NVIDIA) en `config.yaml › vozes.url` (por defecto `localhost:8010`), la clave gratuita de Agnes ([agnes-ai.com/campaign](https://agnes-ai.com/campaign)) en la variable `AGNES_API_KEY` o en un `.env` en la raíz (modelo: `.env.exemplo`) y, para Kling,
 la CLI `kling` con sesión iniciada (`kling login`). Esta versión corre en el entorno INEMA; ajusta las rutas para otra máquina.
 
 ```bash

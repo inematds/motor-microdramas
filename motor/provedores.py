@@ -25,11 +25,18 @@ def _env(caminho, nome):
 
 
 def chave_agnes():
-    for c in ('~/projetos/agnes-nei/.env', '~/projetos/openpcbotv2/.env'):
+    """Ordem: variável de ambiente AGNES_API_KEY → .env na raiz do projeto → .env das máquinas INEMA.
+    Chave grátis em https://agnes-ai.com/campaign. Nunca imprime o valor."""
+    v = os.environ.get('AGNES_API_KEY')
+    if v:
+        return v
+    raiz = Path(__file__).resolve().parent.parent
+    for c in (str(raiz / '.env'), '~/projetos/agnes-nei/.env', '~/projetos/openpcbotv2/.env'):
         v = _env(c, 'AGNES_API_KEY')
         if v:
             return v
-    raise RuntimeError('AGNES_API_KEY não encontrada')
+    raise RuntimeError('AGNES_API_KEY não encontrada: crie a chave grátis em https://agnes-ai.com/campaign e grave '
+                       'AGNES_API_KEY=<sua chave> no arquivo .env na raiz do projeto')
 
 
 def _post(url, body, headers, timeout=400):

@@ -31,6 +31,7 @@ kling:
   max_creditos: 320        # teto do lote; kling.py para se passar
 
 vozes:
+  url: http://localhost:8010   # inemavox: gerador de voz local da INEMA (chatterbox, placa NVIDIA). Outro TTS = adaptar motor/vozes.py
   # papel de voz -> ref de 10 s (WAV 24 kHz mono). Refs `edge-*` são criadas por `motor.py vozes`
   # a partir do Edge TTS do inemavox (voz nova, não é a do Nei); as outras vêm de
   # ~/projetos/timesmkt3/media/voice-refs/. O chatterbox (inemavox) clona o timbre da ref.

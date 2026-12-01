@@ -26,8 +26,8 @@ renderizar ◄── produzir (Agnes imagem · inemavox voz · Agnes/Kling víde
 | FFmpeg | 6.x | câmera, montagem, legenda |
 | Claude Code logado (`claude -p`) | assinatura | escrever e dirigir (nunca API) |
 | `uvx` (uv) | 0.x | rodar o `edge-tts` novo, isolado |
-| inemavox em `localhost:8010` | engine `chatterbox` | vozes clonadas, local, GPU |
-| Chave do Agnes em `~/projetos/agnes-nei/.env` (`AGNES_API_KEY=<SUA_CHAVE>`) | agnes-image-2.1-flash, agnes-video-2.5-flash | imagem e animação, grátis |
+| inemavox em `config.yaml › vozes.url` (padrão `localhost:8010`) | engine `chatterbox` | vozes clonadas, local, GPU |
+| Chave grátis do Agnes ([agnes-ai.com/campaign](https://agnes-ai.com/campaign)) em `AGNES_API_KEY` ou `.env` na raiz (`AGNES_API_KEY=<SUA_CHAVE>`, modelo `.env.exemplo`) | agnes-image-2.1-flash, agnes-video-2.5-flash | imagem e animação, grátis |
 | CLI `kling` logada (`kling login`) | kling-video-v3_0 | opcional; gasta crédito |
 
 Custo medido em 30/11/2026: história e direção na assinatura do Claude; Agnes US$ 0; Kling 6 créditos por

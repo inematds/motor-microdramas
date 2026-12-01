@@ -87,7 +87,7 @@ The engines can be swapped in `config.yaml` without touching the story: image `a
 ## Technical installation
 
 Requires Python 3.12 with `pyyaml` and `pytest`, FFmpeg, `uvx`, Claude Code logged in (`claude -p`),
-inemavox running at `localhost:8010`, the Agnes key in `~/projetos/agnes-nei/.env` and, for Kling,
+inemavox (INEMA local TTS, NVIDIA card) at `config.yaml › vozes.url` (default `localhost:8010`), the free Agnes key ([agnes-ai.com/campaign](https://agnes-ai.com/campaign)) in the `AGNES_API_KEY` variable or a `.env` at the root (template: `.env.exemplo`) and, for Kling,
 the `kling` CLI logged in (`kling login`). This version runs in the INEMA environment; adjust the paths for another machine.
 
 ```bash

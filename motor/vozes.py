@@ -9,7 +9,7 @@ from pathlib import Path
 
 from .base import RAIZ, cfg, log
 
-VOX = 'http://localhost:8010'
+VOX = cfg().get('vozes', {}).get('url', 'http://localhost:8010')   # inemavox (TTS local da INEMA)
 # o edge-tts 7.2.7 do venv do inemavox leva 403 da Microsoft (30/11/2026); o uvx usa o mais novo, isolado
 EDGE = ['uvx', '--from', 'edge-tts>=7.4', 'edge-tts']
 REFS_PADRAO = Path(os.path.expanduser('~/projetos/timesmkt3/media/voice-refs'))

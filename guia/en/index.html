@@ -444,7 +444,7 @@
   <hr class="risco">
   <p class="kicker">How it works</p>
   <h2>From premise to episode, in 6 steps</h2>
-  <p class="sub">You decide at two moments: the premise and the faces. The rest runs on its own, and Kling only spends with your OK.</p>
+  <p class="sub">You decide at two moments: the premise and the faces. The rest runs on its own.</p>
   <div class="passos">
     <article class="passo">
       <header><span class="n">1</span><h3>Pick one of three premises</h3></header>
@@ -486,7 +486,7 @@
 <section id="motores"><div class="wrap">
   <p class="kicker">The 3 engines</p>
   <h2>Three engines. The story is the main one.</h2>
-  <p class="sub">Each engine does its part and passes the turn. You can swap the image, voice or video generator without rewriting the story.</p>
+  <p class="sub">Each engine does its part and passes the turn. What animates the scenes is swapped in one line (camera, Agnes or Kling); image and voice each live in a single file, so your AI can swap them without rewriting the story.</p>
   <div class="jeitos-l">
     <article class="jeito-l">
       <div class="jl-diag">
@@ -631,8 +631,8 @@
       <h3>You need</h3>
       <ul class="lista sim">
         <li><div><strong>A Claude subscription, with Claude Code.</strong><span>It is what writes the story and directs the scenes.</span></div></li>
-        <li><div><strong>A free Agnes key.</strong><span>For the free images and animation.</span></div></li>
-        <li><div><strong>A voice generator on your computer.</strong><span>The pilot used inemavox, with a graphics card. Your AI helps you choose another if you don't have it.</span></div></li>
+        <li><div><strong>A free Agnes key.</strong><span>It is the password that unlocks the free images and animation. You create it at <a href="https://agnes-ai.com/campaign" target="_blank" rel="noopener">agnes-ai.com/campaign</a> and your AI stores it in the right place.</span></div></li>
+        <li><div><strong>A Linux computer, ideally with an NVIDIA graphics card.</strong><span>That is where the pilot ran. The voices came from inemavox, INEMA's voice generator, which needs that card. Without it, your AI has to adapt the voice part to another generator before producing.</span></div></li>
         <li><div><strong>For Kling, your own account there.</strong><span>Optional. It shows the price and only spends after your OK.</span></div></li>
       </ul>
     </div>
@@ -692,7 +692,7 @@
     <div class="numero"><b>180</b><span>Kling credits to animate 6 key scenes. Agnes animated the same ones for free.</span></div>
     <div class="numero"><b>6 of 6</b><span>automated tests pass with no internet and no graphics card.</span></div>
   </div>
-  <p class="sub">Measured on 11/30/2026 on a Linux computer with an NVIDIA graphics card. Images, 102 lines and 12 animations: about 45 minutes. Rendering the three versions of the film: 17 minutes. The pilot came out at 8 minutes, not the planned 5: the AI wrote too many lines per scene, and the engine now caps the lines by scene length.</p>
+  <p class="sub">Measured on 11/30/2026 on a Linux computer with an NVIDIA graphics card. Images, 102 lines and 12 animations: about 45 minutes. Rendering the three versions of the film (camera motion only, Agnes and Kling): 17 minutes. The pilot came out at 8 minutes, not the planned 5: the AI wrote too many lines per scene, and the engine now caps the lines by scene length.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -703,7 +703,7 @@
     <details><summary>Does it cost anything?</summary><p>The kit is free and open. The story uses your Claude subscription. Images and animation on Agnes are free. Kling is optional and spends your account's credits, always after showing the price.</p></details>
     <details><summary>Is the story copied from some soap?</summary><p>No. The engine reproduces the structure of the genre (underestimated heroine, secret, escalating villain), but creates new characters, names and universe for each premise.</p></details>
     <details><summary>Can I make longer stories?</summary><p>Yes. The pilot is 8 minutes long. Since each scene reads the memory, the same story can grow to 15, 30 or 60 minutes without the AI having to remember everything at once.</p></details>
-    <details><summary>Can I swap the image or voice generator?</summary><p>Yes. The generators are set in a configuration file; swapping one doesn't change the story or the scenes.</p></details>
+    <details><summary>Can I swap the image or voice generator?</summary><p>What animates the scenes is already swapped in one line of the configuration: camera only, Agnes or Kling. The image and voice generators each live in a single file; switching to another service means your AI adapts that file. The story and the scenes don't change.</p></details>
     <details><summary>What about other languages?</summary><p>This guide is already in Portuguese, English and Spanish; the film isn't yet (the pilot's dialogue is in Portuguese). The idea is to translate the lines and redo only the voices, reusing images and animations.</p></details>
   </div>
 </div></div></section>
