@@ -26,7 +26,7 @@ motores:
   voz: inemavox            # chatterbox local (localhost:8010)
 
 kling:
-  modelo: kling-video-v3_0   # 9 créditos/s com som em 720p (medido no microdrama-diario)
+  modelo: kling-video-v3_0   # sem som: 6 créditos/s em 720p (medido 30/11/2026)
   resolucao: 720p
   max_creditos: 320        # teto do lote; kling.py para se passar
 
@@ -49,6 +49,7 @@ vozes:
     edge-andrew: {voz: en-US-AndrewMultilingualNeural, pitch: "-4Hz", rate: "+0%"}
     edge-brian: {voz: en-US-BrianMultilingualNeural, pitch: "+4Hz", rate: "+4%"}
     edge-francisca: {voz: pt-BR-FranciscaNeural, pitch: "+0Hz", rate: "+0%"}
+  ritmo: 1.15             # acelera a fala no render (o chatterbox fala ~1,7 palavra/s); 1.0 = como saiu
   pensamento_filtro: "aecho=0.8:0.55:45:0.3,highpass=f=160,lowpass=f=6500"   # pensamento soa diferente da fala
 
 saida: ~/projetos/output/motor-microdramas

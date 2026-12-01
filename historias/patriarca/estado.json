@@ -24,6 +24,20 @@
     "dirigir": {
       "status": "ok",
       "em": "2026-11-30T22:35:21"
+    },
+    "produzir": {
+      "status": "ok",
+      "em": "2026-11-30T23:21:09",
+      "falhas": []
+    },
+    "renderizar": {
+      "status": "ok",
+      "em": "2026-11-30T23:38:36",
+      "variantes": [
+        "camera",
+        "agnes",
+        "kling"
+      ]
     }
   },
   "cenas": {
@@ -35,6 +49,28 @@
       "imagens": {
         "status": "ok",
         "faltam": []
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 35.11
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 35.11
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 35.11
       }
     },
     "2": {
@@ -45,6 +81,28 @@
       "imagens": {
         "status": "ok",
         "faltam": []
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 27.12
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 27.12
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 27.12
       }
     },
     "1": {
@@ -55,6 +113,28 @@
       "imagens": {
         "status": "ok",
         "faltam": []
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 46.0
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 46.0
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 46.0
       }
     },
     "4": {
@@ -65,6 +145,28 @@
       "imagens": {
         "status": "ok",
         "faltam": []
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 39.4
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 39.4
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 39.4
       }
     },
     "6": {
@@ -75,6 +177,28 @@
       "imagens": {
         "status": "ok",
         "faltam": []
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 36.43
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 36.43
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 36.43
       }
     },
     "8": {
@@ -85,6 +209,28 @@
       "imagens": {
         "status": "ok",
         "faltam": []
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 31.45
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 31.45
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 31.45
       }
     },
     "7": {
@@ -95,6 +241,28 @@
       "imagens": {
         "status": "ok",
         "faltam": []
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 32.17
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 32.17
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 32.17
       }
     },
     "5": {
@@ -105,6 +273,28 @@
       "imagens": {
         "status": "ok",
         "faltam": []
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 35.16
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 35.16
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 35.16
       }
     },
     "9": {
@@ -115,6 +305,28 @@
       "imagens": {
         "status": "ok",
         "faltam": []
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 32.81
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 32.81
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 32.81
       }
     },
     "10": {
@@ -125,6 +337,28 @@
       "imagens": {
         "status": "ok",
         "faltam": []
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 25.63
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 25.63
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 25.63
       }
     },
     "12": {
@@ -135,24 +369,120 @@
       "imagens": {
         "status": "ok",
         "faltam": []
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 44.51
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 44.51
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 44.51
       }
     },
     "14": {
       "direcao": {
         "status": "ok",
         "planos": 8
+      },
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 25.51
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 25.51
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 25.51
       }
     },
     "13": {
       "direcao": {
         "status": "ok",
         "planos": 10
+      },
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 40.16
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 40.16
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 40.16
       }
     },
     "11": {
       "imagens": {
         "status": "ok",
         "faltam": []
+      },
+      "animacao": {
+        "status": "ok",
+        "motores": [
+          "agnes"
+        ]
+      },
+      "vozes": {
+        "status": "ok",
+        "falhas": []
+      },
+      "render_camera": {
+        "status": "ok",
+        "dur": 32.65
+      },
+      "render_agnes": {
+        "status": "ok",
+        "dur": 32.65
+      },
+      "render_kling": {
+        "status": "ok",
+        "dur": 32.65
       }
     }
   }

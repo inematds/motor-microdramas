@@ -338,3 +338,7 @@
   .short .vbox{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
   .videos{grid-template-columns:repeat(3,minmax(0,240px))}
   @media (max-width:480px){.videos{grid-template-columns:1fr 1fr}}
+  .ref-pdf{margin-top:18px;padding:14px 18px;border:1px solid var(--line);border-left:4px solid var(--fill);border-radius:10px;background:var(--card);font-size:.97rem}
+  .ref-pdf span{font:800 .75rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-right:.5em}
+  .ref-pdf a{font-weight:600;white-space:nowrap}
+  .ref-pdf svg{width:16px;height:16px;vertical-align:-3px}

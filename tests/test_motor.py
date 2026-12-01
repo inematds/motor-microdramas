@@ -20,6 +20,7 @@ def mundo(tmp_path, monkeypatch):
     out = tmp_path / 'out'
     monkeypatch.setattr(memoria, 'HIST', hist)
     monkeypatch.setattr(base, 'HIST', hist)
+    monkeypatch.setattr(base, 'LOGS', tmp_path / 'logs')   # não suja logs/motor.log
     c = base.cfg()
     c['saida'] = str(out)
     for mod in (base, producao, render):
@@ -122,3 +123,12 @@ def test_pensamento_soa_diferente(mundo):
     assert _md5(fala) != _md5(pensa)          # mesma entrada falsa, o filtro de pensamento muda o som
     ass = render.ASS_CAB
     assert 'Style: Pensa' in ass and ',1,1,0,0,' in ass.split('Style: Pensa')[1].split('\n')[0]  # itálico
+
+
+def test_estado_aguenta_threads(mundo):
+    """A produção grava o estado.json de várias threads ao mesmo tempo (vozes + Agnes + Kling)."""
+    from concurrent.futures import ThreadPoolExecutor
+    m, _ = mundo
+    with ThreadPoolExecutor(8) as ex:
+        list(ex.map(lambda i: m.estado_cena(i, 'vozes', 'ok'), range(40)))
+    assert len(m.estado()['cenas']) == 40

@@ -86,13 +86,17 @@ def _seg_agnes(seg):
     return str(int(min(12, max(4, math.ceil(seg - 0.1)))))
 
 
-def agnes_video(dest, imagem, prompt, seg=5, aspect='9:16', tentativas=4):
+def agnes_video(dest, imagem, prompt, seg=5, tentativas=4):
     """agnes-video-2.5-flash: mode keyframe, seconds string 4..12, size 720P; 5 req/min (429) na
-    criação E na consulta; 400 na consulta = job morto; 404 logo após o POST = ainda não registrou."""
+    criação E na consulta; 400 na consulta = job morto; 404 logo após o POST = ainda não registrou.
+    MEDIDO 30/11/2026: keyframe NÃO aceita mais `aspect_ratio` (400 "output follows the input image").
+    O quadro vai em JPEG (PNG de 1,3 MB vira 1,7 MB em base64 à toa)."""
     h = {'Authorization': 'Bearer ' + chave_agnes()}
+    jpg = Path(str(dest) + '.kf.jpg')
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(imagem), '-q:v', '3', str(jpg)], check=True)
     body = {'model': 'agnes-video-2.5-flash', 'prompt': f'{prompt} Avoid: {NEGATIVO}.',
             'mode': 'keyframe', 'seconds': _seg_agnes(seg), 'n': 1, 'size': '720P',
-            'aspect_ratio': aspect, 'first_frame': data_uri(imagem)}
+            'first_frame': data_uri(jpg)}
     vid = None
     for t in range(1, tentativas + 1):
         try:
@@ -100,7 +104,14 @@ def agnes_video(dest, imagem, prompt, seg=5, aspect='9:16', tentativas=4):
             vid = d.get('id') or d.get('task_id') or d.get('video_id')
             break
         except urllib.error.HTTPError as e:
-            print(f'    agnes vídeo HTTP {e.code} (tentativa {t})', flush=True)
+            corpo = ''
+            try:
+                corpo = e.read().decode()[:200]
+            except Exception:
+                pass
+            print(f'    agnes vídeo HTTP {e.code} (tentativa {t}) {corpo}', flush=True)
+            if e.code == 400 and 'invalid_request' in corpo:
+                return None          # pedido errado não melhora tentando de novo
             time.sleep(70 if e.code == 429 else 30 * t)
         except Exception as e:
             print(f'    agnes vídeo: {str(e)[:90]}', flush=True)
@@ -130,7 +141,7 @@ def agnes_video(dest, imagem, prompt, seg=5, aspect='9:16', tentativas=4):
 
 
 # ------------------------------------------------------------------ KLING (assinatura)
-CREDITOS_POR_S = {'720p': 9, '1080p': 15}   # kling-video-v3_0, medido no microdrama-diario (com som)
+CREDITOS_POR_S = {'720p': 6, '1080p': 10}   # kling-video-v3_0 SEM som: 720p MEDIDO 30/11/2026 (6 clipes de 5 s = 180 créditos); 1080p estimado
 
 
 def kling_bin():

@@ -85,7 +85,9 @@ def cenas(hid, so=None, refazer=False):
         anteriores = [feitas[k] for k in sorted(feitas) if k < n]
         pedido = (f'Memória:\n{m.resumo()}\n\nCenas anteriores (resumo):\n'
                   + '\n'.join(f'{x["cena"]}. {x["objetivo"]} → gancho: {x["gancho"]}' for x in anteriores[-6:])
-                  + f'\n\nEscreva a CENA {n}. Batida do arco: {json.dumps(bat, ensure_ascii=False)}')
+                  + f'\n\nEscreva a CENA {n}. Batida do arco: {json.dumps(bat, ensure_ascii=False)}'
+                  + f'\nLIMITE: no máximo {max(3, round(bat.get("duracao_s", 20) / 4.5))} falas/pensamentos no total '
+                  f'(a cena dura ~{bat.get("duracao_s", 20)} s e cada fala leva ~4,5 s). Respeite: duração é retenção.')
         cena = llm_json(skill('criar-dialogos') + '\n\n' + pedido)
         cena['cena'] = n
         feitas[n] = cena

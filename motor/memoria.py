@@ -11,9 +11,12 @@ não o tamanho do contexto da LLM.
   estado.json           passo a passo da produção (retomada depois de queda)
 """
 import json
+import threading
 from datetime import datetime
 
 from .base import HIST, gravar, ler
+
+_TRAVA = threading.RLock()   # estado.json é lido-alterado-gravado por várias threads da produção
 
 ARQUIVOS = ['premissa', 'universo', 'personagens', 'segredos', 'relacionamentos',
             'arco', 'conflitos', 'timeline', 'cenas']
@@ -39,11 +42,13 @@ class Memoria:
         return ler(self.dir / 'estado.json', {'passos': {}, 'cenas': {}})
 
     def estado_passo(self, passo, status, **extra):
+      with _TRAVA:
         e = self.estado()
         e['passos'][passo] = {'status': status, 'em': datetime.now().isoformat(timespec='seconds'), **extra}
         gravar(self.dir / 'estado.json', e)
 
     def estado_cena(self, n, etapa, status, **extra):
+      with _TRAVA:
         e = self.estado()
         e['cenas'].setdefault(str(n), {})[etapa] = {'status': status, **extra}
         gravar(self.dir / 'estado.json', e)

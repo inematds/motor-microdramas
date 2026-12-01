@@ -26,6 +26,16 @@ META = {
 }
 
 
+JS_TXT = {
+    'en': [("'Tema escuro'", "'Dark theme'"), ("'Tema claro'", "'Light theme'"), ("'Copiado'", "'Copied'"),
+           ("'Pedido copiado.'", "'Request copied.'"), ("'Selecione o texto e copie'", "'Select the text and copy'"),
+           ("pausar:'Pausar',repetir:'Repetir'", "pausar:'Pause',repetir:'Replay'")],
+    'es': [("'Tema escuro'", "'Tema oscuro'"), ("'Tema claro'", "'Tema claro'"), ("'Copiado'", "'Copiado'"),
+           ("'Pedido copiado.'", "'Pedido copiado.'"), ("'Selecione o texto e copie'", "'Selecciona el texto y cópialo'"),
+           ("pausar:'Pausar',repetir:'Repetir'", "pausar:'Pausar',repetir:'Repetir'")],
+}
+
+
 def cabeca(lang):
     hl, titulo, desc, og, sub = META[lang]
     banner = 'banner.jpg' if lang == 'pt' else f'banner-{lang}.jpg'
@@ -57,7 +67,10 @@ def main():
         corpo = SRC / f'corpo.{lang}.html'
         if not corpo.exists():
             continue
-        html = cabeca(lang) + css + '</style>\n</head>\n' + corpo.read_text() + '\n' + js + '\n</body>\n</html>\n'
+        js_l = js
+        for a, b in JS_TXT.get(lang, []):
+            js_l = js_l.replace(a, b)
+        html = cabeca(lang) + css + '</style>\n</head>\n' + corpo.read_text() + '\n' + js_l + '\n</body>\n</html>\n'
         dest = GUIA / ('index.html' if lang == 'pt' else f'{lang}/index.html')
         dest.parent.mkdir(exist_ok=True)
         dest.write_text(html)

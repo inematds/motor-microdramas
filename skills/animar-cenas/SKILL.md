@@ -15,5 +15,5 @@ Código: `motor/producao.py` (`animar_cena`, `plano_kling`) + `motor/provedores.
   - `--video kling` → CLI oficial `kling` pela assinatura (kling-video-v3_0, 720p, sem som);
   - `--video ambos` → os dois, para comparar (`renderizar --variantes camera,agnes,kling`).
 - **Kling gasta crédito.** Sempre primeiro `python3 motor.py produzir <hid> --video kling --seco` (clipes,
-  créditos ≈ 9/s em 720p, saldo) e só depois `--aprovado="<palavras do OK>"`. Teto: `config.yaml › kling.max_creditos`.
+  créditos: 6/s em 720p sem som, medido; saldo) e só depois `--aprovado="<palavras do OK>"`. Teto: `config.yaml › kling.max_creditos`.
   A resposta crua de cada pedido fica em `clipes/<plano>.kling.mp4.kling.json` e o gasto em `gastos.json`.

@@ -30,8 +30,8 @@ renderizar ◄── produzir (Agnes imagem · inemavox voz · Agnes/Kling víde
 | Chave do Agnes em `~/projetos/agnes-nei/.env` (`AGNES_API_KEY=<SUA_CHAVE>`) | agnes-image-2.1-flash, agnes-video-2.5-flash | imagem e animação, grátis |
 | CLI `kling` logada (`kling login`) | kling-video-v3_0 | opcional; gasta crédito |
 
-Custo medido em 30/11/2026: história e direção na assinatura do Claude; Agnes US$ 0; Kling ≈ 9 créditos por
-segundo em 720p (6 clipes de 5 s ≈ 270 créditos). Testado num DGX (Linux, GPU NVIDIA).
+Custo medido em 30/11/2026: história e direção na assinatura do Claude; Agnes US$ 0; Kling 6 créditos por
+segundo em 720p sem som (6 clipes de 5 s = 180 créditos, medido no saldo). Testado num DGX (Linux, GPU NVIDIA).
 
 ## 3. A árvore final
 
@@ -177,7 +177,7 @@ Pontos que valem dinheiro ou tempo:
 ```bash
 python3 motor.py vozes                     # → ['edge-andrew.wav', 'edge-antonio-grave.wav', ...]
 python3 motor.py fichas piloto             # retratos e cenários: CONFIRA os rostos
-python3 motor.py produzir piloto --video kling --seco    # → "Kling: 6 clipes de 5 s em 720p ≈ 270 créditos. Saldo: …"
+python3 motor.py produzir piloto --video kling --seco    # → "Kling: 6 clipes de 5 s em 720p ≈ 180 créditos. Saldo: …"
 python3 motor.py produzir piloto --video ambos --aprovado "<as palavras do OK>"
 python3 motor.py trilha piloto --busca "suspense piano"
 python3 motor.py renderizar piloto --variantes camera,agnes,kling
@@ -186,10 +186,10 @@ python3 motor.py renderizar piloto --variantes camera,agnes,kling
 Conferência: `ffprobe -v error -show_entries stream=width,height -of csv=p=0 ~/projetos/output/motor-microdramas/piloto/filme-agnes.mp4` → `1080,1920`
 
 ### Passo 9 — Os testes ⚙️
-Objetivo: provar segredos, regra do mudo, retomada, refazer uma cena só, episódios e pensamento ≠ fala, sem rede.
+Objetivo: provar segredos, regra do mudo, retomada, refazer uma cena só, episódios pensamento ≠ fala e estado.json com várias threads, sem rede.
 
 ```bash
-python3 -m pytest tests -q        # → 5 passed
+python3 -m pytest tests -q        # → 6 passed
 ```
 
 ## 5. Agendamento e monitoramento

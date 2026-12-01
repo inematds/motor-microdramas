@@ -1,6 +1,10 @@
 # motor-microdramas
 
+[![Motor de microdramas: sua novela vertical, sem atores e sem câmera](guia/assets/banner.jpg)](https://inematds.github.io/motor-microdramas/guia/)
+
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## O que é
 
 Você quer publicar microdrama, aquela novela curta e viciante, sem atores, sem câmera e sem
 reescrever tudo a cada episódio. O **motor-microdramas** escreve uma história original com a
@@ -17,6 +21,20 @@ conhece. Por isso dá para refazer uma cena sem estragar as outras e crescer de 
 **https://inematds.github.io/motor-microdramas/guia/**
 
 🛠️ Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)** (da pasta vazia ao filme, com comandos, prompts e conferências).
+
+## Como começar (sem programar)
+
+Abra o Claude Code numa pasta nova e cole:
+
+> Leia o repositório https://github.com/inematds/motor-microdramas (o README e o AGENTS.md). Depois me pergunte que tipo de novela curta eu quero (tema, época, tom) e confira o que eu já tenho: Claude Code, chave do Agnes, um gerador de voz local, conta do Kling. Em linguagem simples, diga o que falta e o que custa. Não instale nem gaste nada antes do meu sim. Com o meu sim: prepare o motor, gere três premissas e espere eu escolher; depois faça o elenco e me mostre os retratos antes de produzir as cenas. Para o Kling, mostre antes o número de clipes, os créditos e o meu saldo, e só gere depois do meu OK.
+
+O piloto "O Patriarca Pisca" (8 min, 4 episódios, versões Agnes e Kling) está no guia.
+
+---
+
+## Baseado em
+
+O projeto nasceu do documento de arquitetura **[Motor de microdramas (PDF)](guia/assets/motor_microdrama.pdf)**: a fórmula narrativa do microdrama, os 8 passos do motor (premissa → controle), a memória narrativa em arquivos e a cena como unidade de produção.
 
 ## O processo, do início ao fim
 
@@ -72,7 +90,7 @@ inemavox rodando em `localhost:8010`, a chave do Agnes em `~/projetos/agnes-nei/
 a CLI `kling` logada (`kling login`). Esta versão roda no ambiente INEMA; ajuste caminhos para outra máquina.
 
 ```bash
-python3 -m pytest tests -q          # 5 testes, sem rede e sem GPU
+python3 -m pytest tests -q          # 6 testes, sem rede e sem GPU
 python3 motor.py premissas --n 3
 ```
 

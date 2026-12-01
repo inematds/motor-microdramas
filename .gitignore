@@ -10,3 +10,4 @@ producao/
 *.mp4
 .pytest_cache/
 CONTINUAR.md
+!guia/assets/*.mp4

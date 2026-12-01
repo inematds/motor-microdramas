@@ -59,6 +59,21 @@ def _quebra(txt, max_c=26):
     return '\\N'.join(linhas)
 
 
+def voz_pronta(wav):
+    """Cópia da fala sem silêncio nas pontas e no ritmo do config (cache em vozes/ritmo/). O wav original fica."""
+    if not wav or not wav.exists():
+        return None
+    ritmo = float(cfg()['vozes'].get('ritmo', 1.0))
+    dest = wav.parent / 'ritmo' / f'{wav.stem}.r{ritmo:g}.wav'
+    if dest.exists() and dest.stat().st_mtime >= wav.stat().st_mtime:
+        return dest
+    dest.parent.mkdir(exist_ok=True)
+    corta = 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05'
+    af = f'{corta},areverse,{corta},areverse,atempo={ritmo}'
+    _sh(['ffmpeg', '-y', '-v', 'error', '-i', str(wav), '-af', af, str(dest)])
+    return dest
+
+
 def _duracao_plano(p, wav):
     if wav and wav.exists():
         return round(dur(wav) + PAD, 3)
@@ -79,7 +94,7 @@ def render_cena(m, n, variante='camera', ja_nomeados=None):
     partes, eventos, t = [], [], 0.0
     for p in d['planos']:
         img = base / 'imagens' / f'{p["id"]}.png'
-        wav = base / 'vozes' / f'c{n:02d}f{int(p["fala"]):02d}.wav' if p.get('fala') is not None else None
+        wav = voz_pronta(base / 'vozes' / f'c{n:02d}f{int(p["fala"]):02d}.wav') if p.get('fala') is not None else None
         seg = _duracao_plano(p, wav)
         vid = pasta / f'{p["id"]}.{variante}.v.mp4'
         clipe = base / 'clipes' / f'{p["id"]}.{variante}.mp4'

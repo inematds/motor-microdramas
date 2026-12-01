@@ -86,6 +86,7 @@ def ler(p, padrao=None):
 def gravar(p, dados):
     p = Path(p)
     p.parent.mkdir(parents=True, exist_ok=True)
-    tmp = p.with_suffix(p.suffix + '.tmp')
+    import os, threading
+    tmp = p.with_name(f'.{p.name}.{os.getpid()}.{threading.get_ident()}.tmp')   # nome único: threads não se atropelam
     tmp.write_text(json.dumps(dados, ensure_ascii=False, indent=2))
     tmp.replace(p)   # escrita atômica: um processo morto não deixa JSON pela metade
