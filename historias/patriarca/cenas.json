@@ -1,0 +1,1188 @@
+[
+  {
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "vera"
+    ],
+    "objetivo": "Jéssica lê as piscadas de Aurélio no código secreto, mas Vera entra no quarto e anuncia a interdição e uma nova humilhação para a cuidadora",
+    "emocao": "cumplicidade divertida que vira tensão",
+    "valencia": "+",
+    "falas": [
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "A, B, C, D... pisca quando eu chegar na letra, Seu Aurélio.",
+        "emocao": "concentrada e carinhosa",
+        "visual": "Jéssica sussurra junto à cama e conta nos dedos à luz do abajur"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Finalmente alguém nesta casa sabe ler.",
+        "emocao": "ironia satisfeita",
+        "visual": "Close nos olhos azul-acinzentados de Aurélio, que brilham num corpo imóvel"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "vera",
+        "texto": "Ainda acordada, moça? Isso aqui não é hotel.",
+        "emocao": "desdém",
+        "visual": "A porta se abre de repente e Vera entra com os óculos escuros no alto da cabeça"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Soletra aí, menina: J-A-R-A-R-A-C-A.",
+        "emocao": "deboche venenoso",
+        "visual": "Detalhe das pálpebras de Aurélio piscando longo, enquanto Jéssica conta nos dedos escondidos"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Seu Aurélio agradece a visita, Dona Vera.",
+        "emocao": "séria, segurando o riso",
+        "visual": "Jéssica de pé, mãos cruzadas, rosto impassível e o canto da boca tremendo"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "vera",
+        "texto": "Agradece nada, ele é um vegetal. Amanhã chegam os papéis da interdição.",
+        "emocao": "fria e vitoriosa",
+        "visual": "Vera abana o leque perto do monitor cardíaco, sem olhar para o pai"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "vera",
+        "texto": "E a moça agora come na cozinha. Elevador, nem pensar.",
+        "emocao": "esnobe",
+        "visual": "Vera aponta para Jéssica com a unha vermelha e sai sem fechar a porta"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Interdição? Vamos ver quem sai interditado desta casa, minha filha.",
+        "emocao": "fúria contida e determinação",
+        "visual": "Close nos olhos de Aurélio, que se estreitam na direção da porta aberta"
+      }
+    ],
+    "usa_segredos": [
+      {
+        "personagem": "jessica",
+        "segredo": "aurelio-lucido"
+      },
+      {
+        "personagem": "aurelio",
+        "segredo": "aurelio-lucido"
+      }
+    ],
+    "revela": [],
+    "reacao": "Jéssica olha para a porta, depois para Aurélio, que pisca uma vez, firme: sim, vamos lutar",
+    "camera": "close-up",
+    "gancho": "Os papéis da interdição chegam amanhã, e só a cuidadora humilhada sabe que o velho entende tudo",
+    "humor": true,
+    "cena": 1
+  },
+  {
+    "local": "sala-jantar",
+    "personagens": [
+      "jessica",
+      "vera",
+      "rodrigo"
+    ],
+    "objetivo": "Jéssica interrompe o jantar para avisar que Aurélio está com febre e precisa de médico.",
+    "emocao": "humilhação e urgência",
+    "valencia": "-",
+    "falas": [
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Com licença, Dona Vera. Seu Aurélio está com trinta e nove de febre.",
+        "emocao": "urgência contida",
+        "visual": "Jéssica parada na porta da sala, uniforme azul, mãos apertando o termômetro"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Ele precisa de um médico ainda hoje, por favor.",
+        "emocao": "súplica firme",
+        "visual": "close no rosto cansado de Jéssica sob o lustre de cristal"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "vera",
+        "texto": "A moça interrompe meu jantar por causa de um termômetro?",
+        "emocao": "desdém",
+        "visual": "Vera abana o leque, óculos escuros no alto da cabeça, anel de diamantes ao lado do prato"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Vegetal não sente febre, Jéssica. Sente só o tempo passando.",
+        "emocao": "crueldade educada",
+        "visual": "Rodrigo corta a carne sem levantar os olhos, sorriso frio"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "vera",
+        "texto": "E desce pela escada de serviço. Elevador não é para a moça.",
+        "emocao": "superioridade",
+        "visual": "Vera aponta o leque para a porta dos fundos"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Sim, senhora. Vou ficar com ele a noite inteira.",
+        "emocao": "engolindo o choro",
+        "visual": "Jéssica baixa a cabeça e se vira para sair"
+      },
+      {
+        "tipo": "narracao",
+        "personagem": null,
+        "texto": "Ninguém viu. Só você.",
+        "emocao": "suspense",
+        "visual": "detalhe: Rodrigo gira a aliança e desliza o anel de diamantes da mesa para o bolso do paletó"
+      }
+    ],
+    "usa_segredos": [],
+    "revela": [],
+    "reacao": "Rodrigo ajeita o paletó e volta a comer, sereno, enquanto Vera nem nota a mesa vazia ao lado do prato",
+    "camera": "detalhe",
+    "gancho": "O anel de Vera sumiu da mesa no bolso de Rodrigo — e a única pessoa que saiu da sala foi a cuidadora",
+    "humor": false,
+    "cena": 2
+  },
+  {
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "caio"
+    ],
+    "objetivo": "Caio volta da Europa, entra escondido de madrugada para ver o avô e flagra a cuidadora sussurrando para um 'homem em coma'.",
+    "emocao": "tensão com humor e faísca de romance",
+    "valencia": "+",
+    "falas": [
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Uma piscada é sim, duas é não. Bora de novo, Seu Aurélio?",
+        "emocao": "carinhosa, cochichando",
+        "visual": "Jéssica inclinada sobre a cama, caneta no coque, contando nos dedos sob a luz do abajur"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "Ele está em coma. Com quem a senhora acha que está falando?",
+        "emocao": "desconfiado, frio",
+        "visual": "Caio surge na porta com a mochila de viagem no ombro, rosto meio na sombra"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Com ele. E o senhor, entrando aqui às três da manhã?",
+        "emocao": "assustada, mas firme",
+        "visual": "Jéssica se vira de um salto e fica entre Caio e a cama"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "Sou o neto. E você se aproveita de um velho indefeso?",
+        "emocao": "acusador",
+        "visual": "Caio dá um passo à frente, abrindo e fechando o relógio de bolso do avô"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Seu Aurélio, é ele mesmo?",
+        "emocao": "tensa, testando",
+        "visual": "Close nos olhos azul-acinzentados de Aurélio: uma piscada lenta, que só Jéssica vê"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "O único Brandão com cérebro, e ainda por cima mal-educado.",
+        "emocao": "divertido, orgulhoso",
+        "visual": "Olhos de Aurélio brilhando de malícia num rosto imóvel, enquanto Caio encara Jéssica"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "B-O-L-S-A, menina! Olha a tua bolsa antes do meu genro!",
+        "emocao": "urgente, aflito",
+        "visual": "Sequência de piscadas longas; Jéssica conta nos dedos, mas olha de lado para Caio"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "B... O... Depois a gente termina, Seu Aurélio. Temos visita.",
+        "emocao": "nervosa, distraída",
+        "visual": "Jéssica desiste da contagem e ajeita o lençol, sem tirar os olhos de Caio"
+      }
+    ],
+    "usa_segredos": [
+      {
+        "personagem": "jessica",
+        "segredo": "aurelio-lucido"
+      },
+      {
+        "personagem": "aurelio",
+        "segredo": "aurelio-lucido"
+      }
+    ],
+    "revela": [],
+    "reacao": "Caio fecha o relógio com um clique, desconfiado e intrigado. Aurélio fecha os olhos, frustrado com o aviso perdido.",
+    "camera": "close-up",
+    "gancho": "Jéssica só guardou as letras 'B-O', e a bolsa dela continua no armário do corredor, onde Rodrigo passou depois do jantar.",
+    "humor": true,
+    "cena": 3
+  },
+  {
+    "local": "sala-jantar",
+    "personagens": [
+      "jessica",
+      "vera",
+      "rodrigo",
+      "caio"
+    ],
+    "objetivo": "Vera grita que o anel sumiu, e Rodrigo, 'por justiça', sugere revistar os funcionários.",
+    "emocao": "humilhação e desespero",
+    "valencia": "-",
+    "falas": [
+      {
+        "tipo": "fala",
+        "personagem": "vera",
+        "texto": "Meu anel de diamantes sumiu! Estava aqui, do lado da minha taça!",
+        "emocao": "histeria",
+        "visual": "Vera abana o leque com força e aponta para o lugar vazio na toalha de mármore"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Calma, amor. Por justiça, vamos revistar os funcionários. Todos eles.",
+        "emocao": "calma ensaiada",
+        "visual": "Rodrigo gira a aliança no dedo com um sorriso educado que não chega aos olhos"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Pode revistar, Dr. Rodrigo. Eu só saí para avisar da febre.",
+        "emocao": "firmeza assustada",
+        "visual": "Jéssica de pé na porta, mãos juntas na frente do uniforme, queixo erguido"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Então a bolsa da moça não tem nada a esconder, certo?",
+        "emocao": "frieza",
+        "visual": "Rodrigo abre a bolsa gasta de Jéssica sobre a mesa de mármore e enfia a mão dentro"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "vera",
+        "texto": "Ladra! Eu sabia! Essa gente de agência barata é tudo igual!",
+        "emocao": "triunfo indignado",
+        "visual": "Detalhe do anel de diamantes brilhando entre os dedos de Rodrigo, sob o lustre de cristal"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Eu nunca toquei nesse anel! Alguém colocou isso na minha bolsa!",
+        "emocao": "desespero",
+        "visual": "Close no rosto de Jéssica, olhos marejados, a caneta tremendo no coque"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Delegado, furto aqui em casa. Ela tem uma hora para juntar as coisas.",
+        "emocao": "satisfação contida",
+        "visual": "Rodrigo ao celular, de costas para a janela, encarando Jéssica sem piscar"
+      },
+      {
+        "tipo": "narracao",
+        "personagem": null,
+        "texto": "Caio viu tudo. E, com o pai na sala, não disse uma palavra.",
+        "emocao": "tensão",
+        "visual": "Caio encostado na parede do fundo, calado, fechando o relógio de bolso do avô"
+      }
+    ],
+    "usa_segredos": [],
+    "revela": [],
+    "reacao": "Jéssica procura os olhos de Caio pedindo socorro; ele desvia o olhar em silêncio, e ela abaixa a cabeça enquanto Vera se abana, vitoriosa",
+    "camera": "close-up",
+    "gancho": "Uma hora para sair algemada, e lá em cima a única pessoa da casa que pode ajudar só consegue piscar.",
+    "humor": false,
+    "cena": 4
+  },
+  {
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "caio"
+    ],
+    "objetivo": "Jéssica vai se despedir de Aurélio antes da polícia chegar, mas ele soletra C-Â-M-E-R-A e crava os olhos no detector de fumaça.",
+    "emocao": "desespero que vira alívio e cumplicidade",
+    "valencia": "+",
+    "falas": [
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Vim me despedir, Seu Aurélio. Daqui a uma hora a polícia chega.",
+        "emocao": "tristeza contida",
+        "visual": "Jéssica de mochila no ombro, segurando a mão imóvel de Aurélio na luz do abajur"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Despedir nada. Recita a tabela, menina, antes que eu pisque até ficar cego.",
+        "emocao": "impaciência ácida",
+        "visual": "Close nos olhos azul-acinzentados de Aurélio piscando longo, sem parar"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "C... Â... M... E... R... A. Câmera? No detector de fumaça?",
+        "emocao": "espanto",
+        "visual": "Jéssica conta nos dedos e segue o olhar dele até o detector de fumaça no teto"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "O que você está tirando do teto do quarto do meu avô?",
+        "emocao": "desconfiança",
+        "visual": "Caio na porta, de jaqueta de couro, enquanto Jéssica, em cima da cadeira, segura um cartão de memória"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Um cartão que ninguém sabia que existia. Põe no seu celular. Por favor.",
+        "emocao": "firmeza",
+        "visual": "Ela desce da cadeira e estende o cartão minúsculo na palma da mão"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "É o meu pai... enfiando o anel da minha mãe na sua bolsa.",
+        "emocao": "choque",
+        "visual": "Tela do celular: vídeo granulado de Rodrigo abrindo a bolsa de Jéssica no armário"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Instalei isso pra pegar a empregada que roubava vinho. Peguei coisa melhor.",
+        "emocao": "satisfação maliciosa",
+        "visual": "Aurélio imóvel na cama, mas com um brilho de triunfo nos olhos"
+      }
+    ],
+    "usa_segredos": [
+      {
+        "personagem": "aurelio",
+        "segredo": "aurelio-lucido"
+      },
+      {
+        "personagem": "aurelio",
+        "segredo": "camera-escondida"
+      },
+      {
+        "personagem": "jessica",
+        "segredo": "aurelio-lucido"
+      }
+    ],
+    "revela": [
+      {
+        "segredo": "camera-escondida",
+        "para": [
+          "jessica",
+          "caio"
+        ]
+      }
+    ],
+    "reacao": "Caio abaixa o celular e olha para Jéssica pela primeira vez sem desconfiança. Os dois ficam se olhando um segundo a mais, e Aurélio pisca uma vez: sim.",
+    "camera": "close-up",
+    "gancho": "A prova está no celular de Caio, mas lá embaixo a campainha toca: a polícia que Rodrigo chamou chegou antes da hora.",
+    "humor": true,
+    "cena": 5
+  },
+  {
+    "local": "sala-jantar",
+    "personagens": [
+      "jessica",
+      "vera",
+      "rodrigo",
+      "caio"
+    ],
+    "objetivo": "Sem dizer uma palavra na frente do pai, Caio põe o vídeo na TV da sala diante da família e do policial.",
+    "emocao": "virada humilhante para os Brandão, alívio amargo para Jéssica e ameaça nova no fim",
+    "valencia": "-",
+    "falas": [
+      {
+        "tipo": "narracao",
+        "personagem": null,
+        "texto": "Caio não disse uma palavra. Só espelhou o celular na TV.",
+        "emocao": "tensa",
+        "visual": "Caio, calado e de olhos baixos, conecta o celular à TV gigante enquanto o policial espera de braços cruzados"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "vera",
+        "texto": "Esse vídeo é do quarto do papai? Rodrigo... é você mexendo na bolsa!",
+        "emocao": "choque",
+        "visual": "Na TV, imagem do alto: Rodrigo enfia o anel na bolsa de Jéssica; Vera tira os óculos da cabeça, boquiaberta"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Foi um mal-entendido, delegado. Eu estava conferindo a segurança da bolsa.",
+        "emocao": "frieza forçada",
+        "visual": "Rodrigo sorri para o policial, o sorriso sem chegar aos olhos, e uma gota de suor desce na têmpora"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "vera",
+        "texto": "Conferindo a segurança... com o MEU anel de diamantes na mão?",
+        "emocao": "humilhação",
+        "visual": "Vera abana o leque furiosamente, vermelha, enquanto o policial anota alguma coisa no bloquinho"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Jéssica, a família pede desculpas. Aumento, e um quarto de verdade lá em cima.",
+        "emocao": "cálculo",
+        "visual": "Rodrigo estende a mão para Jéssica com gesto magnânimo, de político em palanque"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Obrigada, doutor. Seu Aurélio vai adorar saber que agora eu subo de elevador.",
+        "emocao": "ironia contida",
+        "visual": "Jéssica sorri educada, ajeita a caneta no coque; atrás dela Caio esconde um meio sorriso"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Ah, e amanhã um médico de confiança vem examinar o Seu Aurélio. Pela interdição.",
+        "emocao": "ameaça",
+        "visual": "Close na mão de Rodrigo girando a aliança devagar, enquanto o vídeo congela na TV ao fundo"
+      }
+    ],
+    "usa_segredos": [
+      {
+        "personagem": "caio",
+        "segredo": "camera-escondida"
+      },
+      {
+        "personagem": "jessica",
+        "segredo": "camera-escondida"
+      },
+      {
+        "personagem": "rodrigo",
+        "segredo": "medico-comprado"
+      }
+    ],
+    "revela": [
+      {
+        "segredo": "camera-escondida",
+        "para": [
+          "vera",
+          "rodrigo"
+        ]
+      }
+    ],
+    "reacao": "O sorriso de Jéssica congela; Caio fecha o relógio de bolso do avô com um estalo seco e olha para a escada.",
+    "camera": "plano-medio",
+    "gancho": "Jéssica ganhou o quarto, mas amanhã um médico comprado vai declarar incapaz o único homem que a salvou.",
+    "humor": true,
+    "cena": 6
+  },
+  {
+    "local": "varanda-noite",
+    "personagens": [
+      "jessica",
+      "caio",
+      "rodrigo"
+    ],
+    "objetivo": "Na varanda, Caio pede desculpas do jeito dele, todo sem graça, e os dois riem pela primeira vez com o mar de fundo.",
+    "emocao": "alívio tímido que vira cumplicidade, cortado por ameaça fria",
+    "valencia": "+",
+    "falas": [
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "Eu vim pedir desculpa. Só não sei fazer isso direito.",
+        "emocao": "constrangido",
+        "visual": "Caio encostado na balaustrada, abrindo e fechando o relógio de bolso do avô"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Dá pra ver. Tá segurando esse relógio como se fosse granada.",
+        "emocao": "divertida",
+        "visual": "Jéssica de braços cruzados, segurando o riso, a caneta presa no coque"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "Na Europa a gente pede desculpa por e-mail. É bem mais fácil.",
+        "emocao": "sem graça",
+        "visual": "Caio coça a nuca e desvia o olhar para o mar escuro"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Aqui é olho no olho, Caio. E sai de graça.",
+        "emocao": "firme e leve",
+        "visual": "Jéssica dá um passo à frente, a luz dourada da porta no rosto dela"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "Então... desculpa. Achei que você era mais um abutre nessa casa.",
+        "emocao": "sincero",
+        "visual": "Close no rosto de Caio, finalmente encarando Jéssica"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "E eu achei que você era só mais um Brandão. Empate.",
+        "emocao": "rindo",
+        "visual": "Os dois riem pela primeira vez, a cortina balança com a brisa do mar"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "O laudo sai amanhã, doutor. O velho vira papel.",
+        "emocao": "frio e satisfeito",
+        "visual": "Atrás da cortina, a câmera revela Rodrigo entregando um envelope gordo a um homem de jaleco, girando a aliança"
+      }
+    ],
+    "usa_segredos": [
+      {
+        "personagem": "rodrigo",
+        "segredo": "medico-comprado"
+      }
+    ],
+    "revela": [],
+    "reacao": "Jéssica e Caio seguem rindo de costas para a cortina, sem ver o envelope sumir no bolso do médico",
+    "camera": "plano-medio",
+    "gancho": "Enquanto os dois riem pela primeira vez, a poucos metros deles o médico comprado já guarda o preço do laudo que vai calar Aurélio para sempre.",
+    "humor": true,
+    "cena": 7
+  },
+  {
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "rodrigo",
+      "vera"
+    ],
+    "objetivo": "O médico faz um exame de cinco minutos com Rodrigo e Vera ao lado, enquanto Aurélio pisca desesperado.",
+    "emocao": "revolta impotente",
+    "valencia": "-",
+    "falas": [
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Pode ser rápido, doutor. A família já sofreu demais.",
+        "emocao": "compaixão falsa",
+        "visual": "Rodrigo ao pé da cama, girando a aliança no dedo enquanto o médico abre a prancheta"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Rápido? Esse charlatão já assinou laudo até pra defunto.",
+        "emocao": "desprezo",
+        "visual": "Close nos olhos azul-acinzentados de Aurélio, que piscam sem parar enquanto a lanterna do médico passa por eles"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "vera",
+        "texto": "Ele nem reage mais, doutor. Coitadinho, virou planta.",
+        "emocao": "tédio vaidoso",
+        "visual": "Vera se abana com o leque, de costas para a cama, sem ver as piscadas do pai"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "'Sem resposta cognitiva.' Assinado. Obrigado pela agilidade, doutor.",
+        "emocao": "satisfação contida",
+        "visual": "Detalhe da caneta assinando o laudo preliminar; Rodrigo lê por cima do ombro do médico"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Ele responde, sim! Olha os olhos dele, doutor, só olha!",
+        "emocao": "desespero",
+        "visual": "Jéssica avança até a cama e aponta para o rosto de Aurélio, contando nos dedos as piscadas"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Mais uma palavra e a moça volta pra agência.",
+        "emocao": "ameaça fria",
+        "visual": "Rodrigo se põe entre Jéssica e a cama, sorriso educado e olhos gelados, apontando a porta"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Eu vou te enterrar, Rodrigo. Piscada por piscada.",
+        "emocao": "fúria",
+        "visual": "Aurélio totalmente imóvel, só o monitor cardíaco acelerando com um bip agudo"
+      }
+    ],
+    "usa_segredos": [
+      {
+        "personagem": "aurelio",
+        "segredo": "medico-comprado"
+      },
+      {
+        "personagem": "aurelio",
+        "segredo": "aurelio-lucido"
+      },
+      {
+        "personagem": "jessica",
+        "segredo": "aurelio-lucido"
+      }
+    ],
+    "revela": [],
+    "reacao": "Jéssica é conduzida para fora do quarto e olha para trás. Na cama, Aurélio crava os olhos nela e uma lágrima escorre pelo rosto parado.",
+    "camera": "close-up",
+    "gancho": "A porta se fecha com Jéssica do lado de fora, e Aurélio fica sozinho com o genro, que guarda o laudo no bolso do paletó.",
+    "humor": false,
+    "cena": 8
+  },
+  {
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "caio"
+    ],
+    "objetivo": "De madrugada, Aurélio dita a senha do cofre atrás do quadro do veleiro, e Jéssica conta os dígitos nos dedos.",
+    "emocao": "cumplicidade que vira emoção",
+    "valencia": "+",
+    "falas": [
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Sete, três, nove... anda, menina, que abutre dorme de olho aberto.",
+        "emocao": "impaciência ácida",
+        "visual": "close nos olhos azuis de Aurélio piscando rápido, monitor verde ao fundo"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Sete... três... nove. Uma piscada se acertei, Seu Aurélio.",
+        "emocao": "concentração",
+        "visual": "Jéssica contando nos dedos, caneta no coque, luz do abajur"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "Tá contando pra quem, de madrugada? Meu avô não te escuta.",
+        "emocao": "desconfiança",
+        "visual": "Caio na porta entreaberta, mochila no ombro, rosto meio na sombra"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Escuta, sim. Seu Aurélio, responde pro seu neto: o senhor tá me ouvindo?",
+        "emocao": "coragem nervosa",
+        "visual": "Jéssica se vira para Caio e depois se inclina sobre a cama"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Sim, sim, SIM! Quer que eu desenhe, rapaz?",
+        "emocao": "deboche aliviado",
+        "visual": "detalhe: três piscadas firmes e seguidas"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Ele disse que sim. Com... bastante entusiasmo.",
+        "emocao": "humor contido",
+        "visual": "Jéssica segura o riso, olhando de lado para Caio"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "Vô... o senhor tava aí dentro esse tempo todo?",
+        "emocao": "choque e ternura",
+        "visual": "Caio se aproxima da cama, olhos marejados, abre o relógio de bolso"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Vinte e oito anos pra aprender a ler o avô. Antes tarde.",
+        "emocao": "afeto escondido",
+        "visual": "plano dos três: Caio segura a mão imóvel do avô, mar escuro na janela"
+      }
+    ],
+    "usa_segredos": [
+      {
+        "personagem": "aurelio",
+        "segredo": "senha-cofre"
+      },
+      {
+        "personagem": "jessica",
+        "segredo": "aurelio-lucido"
+      }
+    ],
+    "revela": [
+      {
+        "segredo": "senha-cofre",
+        "para": [
+          "jessica"
+        ]
+      },
+      {
+        "segredo": "aurelio-lucido",
+        "para": [
+          "caio"
+        ]
+      }
+    ],
+    "reacao": "Caio fecha o relógio de bolso devagar e olha para Jéssica pela primeira vez sem desconfiança; ela guarda a caneta no coque com a senha decorada.",
+    "camera": "close-up",
+    "gancho": "Agora o neto sabe e Jéssica tem a senha inteira, mas o cofre fica atrás do veleiro, no escritório que Rodrigo mantém trancado.",
+    "humor": true,
+    "cena": 9
+  },
+  {
+    "local": "escritorio-aurelio",
+    "personagens": [
+      "jessica",
+      "caio",
+      "rodrigo"
+    ],
+    "objetivo": "Jéssica e Caio abrem o cofre e acham os exames antigos que provam fraudes anteriores do médico.",
+    "emocao": "tensão",
+    "valencia": "-",
+    "falas": [
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Último dígito... é o que ele piscou três vezes. Abriu.",
+        "emocao": "concentração nervosa",
+        "visual": "detalhe dos dedos de Jéssica girando o disco do cofre atrás do quadro do veleiro afastado da parede"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "Exames de 2019. Mesmo médico, mesma assinatura.",
+        "emocao": "choque contido",
+        "visual": "Caio folheia pastas amareladas à luz do celular, o relógio de bolso pendurado no pulso"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Laudo falso pra outra família. Seu avô guardou tudo.",
+        "emocao": "alívio misturado com medo",
+        "visual": "over-shoulder de Jéssica: o carimbo do médico em destaque num laudo antigo"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "Passos. Cortina, agora.",
+        "emocao": "pânico sussurrado",
+        "visual": "Caio puxa Jéssica pelo pulso; ela fecha o cofre e o quadro balança torto"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Amanhã o juiz assina, doutor. O velho já era.",
+        "emocao": "satisfação fria",
+        "visual": "Rodrigo entra ao telefone e acende a luminária verde; atrás da cortina, Jéssica e Caio colados, sem respirar"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Te ligo depois.",
+        "emocao": "desconfiança súbita",
+        "visual": "Rodrigo para diante do quadro do veleiro torto, o sorriso some, ele gira a aliança no dedo"
+      }
+    ],
+    "usa_segredos": [
+      {
+        "personagem": "jessica",
+        "segredo": "senha-cofre"
+      },
+      {
+        "personagem": "caio",
+        "segredo": "aurelio-lucido"
+      }
+    ],
+    "revela": [
+      {
+        "segredo": "medico-comprado",
+        "para": [
+          "jessica",
+          "caio"
+        ]
+      }
+    ],
+    "reacao": "Rodrigo endireita o quadro devagar com um dedo e passa o olhar pela sala, parando a centímetros da cortina que balança de leve",
+    "camera": "plano-medio",
+    "gancho": "Rodrigo não viu ninguém, mas sabe que alguém abriu o cofre, e os exames que provam tudo estão nas mãos de Jéssica, atrás da cortina.",
+    "humor": false,
+    "cena": 10
+  },
+  {
+    "local": "sala-jantar",
+    "personagens": [
+      "rodrigo",
+      "vera",
+      "jessica"
+    ],
+    "objetivo": "Rodrigo brinda à interdição com champanhe e Vera já planeja a reforma da mansão, mas a anulação da perícia vira a festa do avesso.",
+    "emocao": "triunfo que vira histeria",
+    "valencia": "+",
+    "falas": [
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Ao laudo do doutor. Amanhã o juiz assina e o grupo é nosso.",
+        "emocao": "triunfante",
+        "visual": "Rodrigo ergue a taça de champanhe sob o lustre de cristal, girando a aliança no dedo"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "vera",
+        "texto": "Vou derrubar essa parede, amor. Mármore de Carrara, tudo novo!",
+        "emocao": "eufórica",
+        "visual": "Vera brinda e aponta a parede com a unha vermelha, os óculos escuros no alto da cabeça"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "vera",
+        "texto": "Rodrigo... perícia anulada? Médico denunciado ao conselho? Que história é essa?!",
+        "emocao": "choque",
+        "visual": "Close na tela do celular de Vera com a notificação; a taça treme na mão dela"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Café, Dona Vera? Dizem que ajuda a baixar a pressão.",
+        "emocao": "contida",
+        "visual": "Jéssica pousa a xícara na mesa de mármore, rosto sério, sem um sorriso"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "vera",
+        "texto": "Meu leque, moça! Ai, meu Deus, eu vou desmaiar no Carrara!",
+        "emocao": "histérica",
+        "visual": "Vera se abana freneticamente com o leque e desaba na cadeira; Rodrigo, imóvel, aperta a taça"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "A dívida da casa em Olinda, a da mãe da cuidadora? Compro tudo.",
+        "emocao": "frio, calculista",
+        "visual": "Sala vazia; Rodrigo sozinho abre uma pasta com a foto de Jéssica e documentos do banco, celular no ouvido"
+      }
+    ],
+    "usa_segredos": [
+      {
+        "personagem": "rodrigo",
+        "segredo": "medico-comprado"
+      },
+      {
+        "personagem": "rodrigo",
+        "segredo": "divida-mae"
+      }
+    ],
+    "revela": [
+      {
+        "segredo": "divida-mae",
+        "para": [
+          "rodrigo"
+        ]
+      }
+    ],
+    "reacao": "Rodrigo fecha a pasta devagar, gira a aliança e sorri o sorriso que não chega aos olhos.",
+    "camera": "plano-medio",
+    "gancho": "Jéssica venceu de novo, mas agora o genro é dono da casa da mãe dela.",
+    "humor": true,
+    "cena": 11
+  },
+  {
+    "local": "cozinha-funcionarios",
+    "personagens": [
+      "jessica",
+      "caio",
+      "rodrigo"
+    ],
+    "objetivo": "Caio senta pela primeira vez na cozinha dos funcionários para tomar café com Jéssica, e os dois riem baixinho.",
+    "emocao": "ternura que vira terror",
+    "valencia": "-",
+    "falas": [
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "Primeira vez na vida que tomo café num banquinho de plástico.",
+        "emocao": "divertido, sem graça",
+        "visual": "Caio ajeitando-se na cadeira de plástico pequena demais, xícara de alumínio na mão"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Bem-vindo ao andar de baixo, herdeiro. Aqui não tem garçom.",
+        "emocao": "provocadora, sorrindo",
+        "visual": "Jéssica serve café da cafeteira de alumínio, a caneta presa no coque"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "Mas o café daqui é melhor que o da sala de jantar.",
+        "emocao": "sincero, rindo baixinho",
+        "visual": "Os dois riem baixinho sob a luz fluorescente, os joelhos quase se tocando debaixo da mesinha"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Caio. Sua mãe está te procurando lá em cima.",
+        "emocao": "frio, educado",
+        "visual": "Rodrigo parado na porta, de terno cinza; o sorriso de Caio morre e ele sai sem dizer nada"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Fiz uma compra hoje, Jéssica. Acho que interessa a você.",
+        "emocao": "sarcástico, calmo",
+        "visual": "Rodrigo joga um contrato grampeado na mesa, ao lado da xícara de Caio ainda quente"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Ou você pede demissão até amanhã, ou sua mãe perde a casa em Olinda.",
+        "emocao": "ameaçador, girando a aliança",
+        "visual": "Close no contrato: o nome da mãe de Jéssica e o endereço em Olinda; os dedos de Rodrigo giram a aliança"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Minha mãe não tem nada a ver com isso.",
+        "emocao": "voz trêmula, contendo o choro",
+        "visual": "As mãos de Jéssica tremem sobre o papel, os dedos parados no meio de uma contagem"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Agora tem. Boa noite, moça.",
+        "emocao": "vitorioso, gelado",
+        "visual": "Rodrigo dá as costas e apaga a luz da porta ao sair"
+      }
+    ],
+    "usa_segredos": [
+      {
+        "personagem": "rodrigo",
+        "segredo": "divida-mae"
+      }
+    ],
+    "revela": [],
+    "reacao": "Jéssica fica sozinha na cozinha escura, só com o brilho do fogão, apertando o contrato contra o peito enquanto o café de Caio esfria na frente dela",
+    "camera": "plano-medio",
+    "gancho": "Jéssica tem até amanhã para escolher entre a casa da mãe e o único homem que sabe que Aurélio está vivo por dentro.",
+    "humor": false,
+    "cena": 12
+  },
+  {
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "rodrigo"
+    ],
+    "objetivo": "Com a carta de demissão na mão, Jéssica se despede de Aurélio. Ele soletra a offshore e o nome da empresa de fachada, e ela devolve a chantagem a Rodrigo.",
+    "emocao": "tensão que vira triunfo contido",
+    "valencia": "+",
+    "falas": [
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Carta de demissão? Por cima do meu cadáver. Que, aliás, ainda respira.",
+        "emocao": "fúria ácida",
+        "visual": "Close nos olhos azul-acinzentados de Aurélio, faiscando, enquanto o corpo segue imóvel"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Vim me despedir, Seu Aurélio. Ele comprou a dívida da minha mãe.",
+        "emocao": "tristeza engolida",
+        "visual": "Jéssica ao lado da cama, segurando a carta dobrada, olhos marejados"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "O-F-F-S-H-O-R-E. Maré Alta Participações. Quarenta e dois milhões. Conta, menina!",
+        "emocao": "urgência furiosa",
+        "visual": "Piscadas longas e rápidas; Jéssica conta nos dedos, a boca acompanhando as letras em silêncio"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "A carta, moça. Assinada, de preferência.",
+        "emocao": "frieza vitoriosa",
+        "visual": "Rodrigo entra pela porta de terno cinza e estende a mão, girando a aliança"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Maré Alta Participações. Quarenta e dois milhões. O senhor quer que eu assine?",
+        "emocao": "firmeza calma",
+        "visual": "Jéssica rasga a própria carta ao meio sem tirar os olhos dele"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "rodrigo",
+        "texto": "Essa dívida acabou de deixar de existir.",
+        "emocao": "raiva contida",
+        "visual": "Rodrigo tira o contrato da dívida do paletó e o rasga diante da cama, os pedaços caindo no lençol branco"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Manda ele pro inferno, minha filha. Com escala nas Ilhas Cayman.",
+        "emocao": "deboche triunfante",
+        "visual": "Aurélio pisca devagar, solene, olhando direto para Jéssica"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Seu Aurélio deseja boa noite ao senhor.",
+        "emocao": "doçura irônica",
+        "visual": "Jéssica sorri educada, mãos cruzadas na frente do uniforme"
+      }
+    ],
+    "usa_segredos": [
+      {
+        "personagem": "aurelio",
+        "segredo": "offshore-rodrigo"
+      },
+      {
+        "personagem": "jessica",
+        "segredo": "aurelio-lucido"
+      },
+      {
+        "personagem": "jessica",
+        "segredo": "offshore-rodrigo"
+      },
+      {
+        "personagem": "jessica",
+        "segredo": "divida-mae"
+      }
+    ],
+    "revela": [
+      {
+        "segredo": "offshore-rodrigo",
+        "para": [
+          "jessica"
+        ]
+      }
+    ],
+    "reacao": "Rodrigo se vira para a cama e encara os olhos do sogro por um segundo longo demais; Aurélio não pisca.",
+    "camera": "close-up",
+    "gancho": "Rodrigo sai sem dizer nada, mas para na porta: pela primeira vez, ele se pergunta se o velho está ouvindo.",
+    "humor": true,
+    "cena": 13
+  },
+  {
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "caio",
+      "lara"
+    ],
+    "objetivo": "De madrugada, ao lado do avô, Jéssica conta a vitória a Caio e os dois quase se beijam.",
+    "emocao": "alívio e ternura que viram choque",
+    "valencia": "-",
+    "falas": [
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "A dívida sumiu, Caio. Seu pai rasgou o papel na minha frente.",
+        "emocao": "alívio",
+        "visual": "Jéssica sentada ao lado da cama, abajur aceso, sorri cansada para Caio"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "E você não vai me contar como fez isso, né?",
+        "emocao": "curioso, provocador",
+        "visual": "Caio encostado na janela com o mar escuro ao fundo, girando o relógio de bolso"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Seu avô fez. Eu só traduzi as piscadas.",
+        "emocao": "cúmplice",
+        "visual": "Caio se aproxima devagar e os rostos dos dois ficam a um palmo de distância"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Arranjem um quarto... e olha só: eu ganhei um dedo.",
+        "emocao": "ironia e espanto",
+        "visual": "Detalhe do indicador de Aurélio se mexendo sobre o lençol branco"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "jessica",
+        "texto": "Caio... o dedo dele mexeu! Ele mexeu!",
+        "emocao": "alegria, choro",
+        "visual": "Jéssica se afasta do quase beijo e segura a mão de Aurélio, chorando e rindo"
+      },
+      {
+        "tipo": "fala",
+        "personagem": "caio",
+        "texto": "A Lara postou: 'a cuidadora que manipula meu avô pela herança'.",
+        "emocao": "choque",
+        "visual": "Celular de Caio vibra; na tela, o vídeo de Lara com o anel de luz e o contador de um milhão de views"
+      },
+      {
+        "tipo": "pensamento",
+        "personagem": "aurelio",
+        "texto": "Um milhão de views. Quem contou da cláusula pra essa menina?",
+        "emocao": "fúria contida",
+        "visual": "Os olhos de Aurélio vão rápido da tela do celular para a porta do quarto"
+      }
+    ],
+    "usa_segredos": [
+      {
+        "personagem": "jessica",
+        "segredo": "aurelio-lucido"
+      },
+      {
+        "personagem": "caio",
+        "segredo": "aurelio-lucido"
+      },
+      {
+        "personagem": "jessica",
+        "segredo": "divida-mae"
+      },
+      {
+        "personagem": "lara",
+        "segredo": "clausula-testamento"
+      }
+    ],
+    "revela": [
+      {
+        "segredo": "clausula-testamento",
+        "para": [
+          "lara",
+          "jessica",
+          "caio"
+        ]
+      }
+    ],
+    "reacao": "Jéssica, ainda com lágrimas de alegria, vê o próprio rosto no vídeo viral e solta devagar a mão do patriarca",
+    "camera": "close-up",
+    "gancho": "A internet inteira agora acha que Jéssica é uma golpista, e Aurélio quer saber quem vazou uma cláusula que só ele conhecia.",
+    "humor": true,
+    "cena": 14
+  }
+]

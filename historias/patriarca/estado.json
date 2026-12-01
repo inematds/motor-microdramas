@@ -1,0 +1,159 @@
+{
+  "passos": {
+    "premissa": {
+      "status": "ok",
+      "em": "2026-11-30T22:23:39"
+    },
+    "personagens": {
+      "status": "ok",
+      "em": "2026-11-30T22:25:02"
+    },
+    "arco": {
+      "status": "ok",
+      "em": "2026-11-30T22:27:47"
+    },
+    "cenas": {
+      "status": "ok",
+      "em": "2026-11-30T22:33:07"
+    },
+    "verificar": {
+      "status": "ok",
+      "em": "2026-11-30T22:33:27",
+      "erros": 0
+    },
+    "dirigir": {
+      "status": "ok",
+      "em": "2026-11-30T22:35:21"
+    }
+  },
+  "cenas": {
+    "3": {
+      "direcao": {
+        "status": "ok",
+        "planos": 10
+      },
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      }
+    },
+    "2": {
+      "direcao": {
+        "status": "ok",
+        "planos": 9
+      },
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      }
+    },
+    "1": {
+      "direcao": {
+        "status": "ok",
+        "planos": 10
+      },
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      }
+    },
+    "4": {
+      "direcao": {
+        "status": "ok",
+        "planos": 10
+      },
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      }
+    },
+    "6": {
+      "direcao": {
+        "status": "ok",
+        "planos": 9
+      },
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      }
+    },
+    "8": {
+      "direcao": {
+        "status": "ok",
+        "planos": 9
+      },
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      }
+    },
+    "7": {
+      "direcao": {
+        "status": "ok",
+        "planos": 9
+      },
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      }
+    },
+    "5": {
+      "direcao": {
+        "status": "ok",
+        "planos": 9
+      },
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      }
+    },
+    "9": {
+      "direcao": {
+        "status": "ok",
+        "planos": 9
+      },
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      }
+    },
+    "10": {
+      "direcao": {
+        "status": "ok",
+        "planos": 8
+      },
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      }
+    },
+    "12": {
+      "direcao": {
+        "status": "ok",
+        "planos": 10
+      },
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      }
+    },
+    "14": {
+      "direcao": {
+        "status": "ok",
+        "planos": 8
+      }
+    },
+    "13": {
+      "direcao": {
+        "status": "ok",
+        "planos": 10
+      }
+    },
+    "11": {
+      "imagens": {
+        "status": "ok",
+        "faltam": []
+      }
+    }
+  }
+}

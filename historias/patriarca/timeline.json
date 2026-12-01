@@ -1,0 +1,132 @@
+[
+  {
+    "cena": 1,
+    "acontece": "Jéssica lê as piscadas de Aurélio no código secreto, mas Vera entra no quarto e anuncia a interdição e uma nova humilhação para a cuidadora",
+    "revela": []
+  },
+  {
+    "cena": 2,
+    "acontece": "Jéssica interrompe o jantar para avisar que Aurélio está com febre e precisa de médico.",
+    "revela": []
+  },
+  {
+    "cena": 3,
+    "acontece": "Caio volta da Europa, entra escondido de madrugada para ver o avô e flagra a cuidadora sussurrando para um 'homem em coma'.",
+    "revela": []
+  },
+  {
+    "cena": 4,
+    "acontece": "Vera grita que o anel sumiu, e Rodrigo, 'por justiça', sugere revistar os funcionários.",
+    "revela": []
+  },
+  {
+    "cena": 5,
+    "acontece": "Jéssica vai se despedir de Aurélio antes da polícia chegar, mas ele soletra C-Â-M-E-R-A e crava os olhos no detector de fumaça.",
+    "revela": [
+      {
+        "segredo": "camera-escondida",
+        "para": [
+          "jessica",
+          "caio"
+        ]
+      }
+    ]
+  },
+  {
+    "cena": 6,
+    "acontece": "Sem dizer uma palavra na frente do pai, Caio põe o vídeo na TV da sala diante da família e do policial.",
+    "revela": [
+      {
+        "segredo": "camera-escondida",
+        "para": [
+          "vera",
+          "rodrigo"
+        ]
+      }
+    ]
+  },
+  {
+    "cena": 7,
+    "acontece": "Na varanda, Caio pede desculpas do jeito dele, todo sem graça, e os dois riem pela primeira vez com o mar de fundo.",
+    "revela": []
+  },
+  {
+    "cena": 8,
+    "acontece": "O médico faz um exame de cinco minutos com Rodrigo e Vera ao lado, enquanto Aurélio pisca desesperado.",
+    "revela": []
+  },
+  {
+    "cena": 9,
+    "acontece": "De madrugada, Aurélio dita a senha do cofre atrás do quadro do veleiro, e Jéssica conta os dígitos nos dedos.",
+    "revela": [
+      {
+        "segredo": "senha-cofre",
+        "para": [
+          "jessica"
+        ]
+      },
+      {
+        "segredo": "aurelio-lucido",
+        "para": [
+          "caio"
+        ]
+      }
+    ]
+  },
+  {
+    "cena": 10,
+    "acontece": "Jéssica e Caio abrem o cofre e acham os exames antigos que provam fraudes anteriores do médico.",
+    "revela": [
+      {
+        "segredo": "medico-comprado",
+        "para": [
+          "jessica",
+          "caio"
+        ]
+      }
+    ]
+  },
+  {
+    "cena": 11,
+    "acontece": "Rodrigo brinda à interdição com champanhe e Vera já planeja a reforma da mansão, mas a anulação da perícia vira a festa do avesso.",
+    "revela": [
+      {
+        "segredo": "divida-mae",
+        "para": [
+          "rodrigo"
+        ]
+      }
+    ]
+  },
+  {
+    "cena": 12,
+    "acontece": "Caio senta pela primeira vez na cozinha dos funcionários para tomar café com Jéssica, e os dois riem baixinho.",
+    "revela": []
+  },
+  {
+    "cena": 13,
+    "acontece": "Com a carta de demissão na mão, Jéssica se despede de Aurélio. Ele soletra a offshore e o nome da empresa de fachada, e ela devolve a chantagem a Rodrigo.",
+    "revela": [
+      {
+        "segredo": "offshore-rodrigo",
+        "para": [
+          "jessica"
+        ]
+      }
+    ]
+  },
+  {
+    "cena": 14,
+    "acontece": "De madrugada, ao lado do avô, Jéssica conta a vitória a Caio e os dois quase se beijam.",
+    "revela": [
+      {
+        "segredo": "clausula-testamento",
+        "para": [
+          "lara",
+          "jessica",
+          "caio"
+        ]
+      }
+    ]
+  }
+]

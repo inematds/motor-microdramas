@@ -1,0 +1,73 @@
+<script>
+(function(){
+  /* tema: sai do topo e vai para o rodapé */
+  var K='motor-microdramas-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? 'Tema escuro' : 'Tema claro'; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  /* copiar o pedido: cópia direta primeiro (funciona com a página aberta como arquivo), depois a área de transferência */
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent='Copiado'; av.textContent='Pedido copiado.'; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent='Selecione o texto e copie'; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);   /* se o navegador não responder, deixa o texto selecionado */
+    }else{ falhou(); }
+  });
+})();
+</script>
+<script>
+/* Diagramas: um único loop rAF, pausado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var MOVE=650, PAUSA_FIM=1600;
+  var LBL={pausar:'Pausar',repetir:'Repetir'};
+  var diags=[].slice.call(document.querySelectorAll('[data-diag]')).map(function(el){
+    var svg=el.querySelector('svg'),nds=[].slice.call(svg.querySelectorAll('.nd')),tok=svg.querySelector('.tok'),ring=svg.querySelector('.ring'),ping=svg.querySelector('[data-ping]'),btn=el.querySelector('[data-btn]');
+    var pts=nds.map(function(n){var m=/translate\(([\d.]+),([\d.]+)\)/.exec(n.getAttribute('transform'));return{x:+m[1],y:+m[2]+28,dw:+(n.getAttribute('data-dwell')||900),ck:(n.getAttribute('data-checks')||'').split('|').filter(Boolean),pref:n.getAttribute('data-pref')||''}});
+    var tl=[],acc=0;pts.forEach(function(p,i){if(i>0){tl.push({k:'m',a:i-1,b:i,t0:acc,t1:acc+MOVE});acc+=MOVE}tl.push({k:'d',i:i,t0:acc,t1:acc+p.dw});acc+=p.dw});
+    var d={el:el,nds:nds,tok:tok,ring:ring,ping:ping,btn:btn,pts:pts,tl:tl,total:acc+PAUSA_FIM,t:0,vis:false,play:!reduz,fim:false};
+    btn.onclick=function(){if(d.fim||reduz){d.t=0;d.fim=false;d.play=true}else d.play=!d.play;btn.textContent=d.play?LBL.pausar:LBL.repetir;if(reduz&&d.play)reduzFinal(d,true);kick()};
+    if(reduz){btn.textContent=LBL.repetir;reduzFinal(d)}else desenha(d,0);
+    return d});
+  function reduzFinal(d,toca){if(toca){d.play=true;return}var p=d.pts[d.pts.length-1];d.nds.forEach(function(n){n.classList.add('on')});d.tok.setAttribute('cx',p.x);d.tok.setAttribute('cy',p.y);d.ping.textContent='';d.play=false}
+  function ease(x){return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2}
+  function desenha(d,t){
+    var seg=null;for(var i=0;i<d.tl.length;i++){if(t>=d.tl[i].t0&&t<d.tl[i].t1){seg=d.tl[i];break}}
+    var x,y,ativo,txt='',anel=0;
+    if(!seg){var p=d.pts[d.pts.length-1];x=p.x;y=p.y;ativo=d.pts.length-1}
+    else if(seg.k==='m'){var a=d.pts[seg.a],b=d.pts[seg.b],f=ease((t-seg.t0)/(seg.t1-seg.t0));x=a.x;y=a.y+(b.y-a.y)*f;ativo=seg.a}
+    else{var q=d.pts[seg.i];x=q.x;y=q.y;ativo=seg.i;if(q.ck.length){var fr=(t-seg.t0)/(seg.t1-seg.t0),k=Math.min(q.ck.length-1,Math.floor(fr*q.ck.length));txt=q.pref+' '+q.ck[k];anel=(fr*q.ck.length)%1}}
+    d.nds.forEach(function(n,j){n.classList.toggle('on',j<=ativo)});
+    d.tok.setAttribute('cx',x);d.tok.setAttribute('cy',y);
+    d.ring.setAttribute('cx',x);d.ring.setAttribute('cy',y);d.ring.setAttribute('r',10+anel*22);d.ring.style.opacity=anel?(1-anel)*.8:0;
+    d.ping.textContent=txt;
+  }
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){diags.forEach(function(d){if(d.el===e.target)d.vis=e.isIntersecting})});kick()},{threshold:.15}):null;
+  diags.forEach(function(d){if(io)io.observe(d.el);else d.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&diags.some(function(d){return d.vis&&d.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult);ult=now;var algum=false;
+    diags.forEach(function(d){if(!d.vis||!d.play)return;algum=true;d.t+=dt;if(d.t>=d.total){d.t=0}desenha(d,d.t)});
+    if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>

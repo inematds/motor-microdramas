@@ -1,0 +1,58 @@
+[
+  {
+    "id": "humilhacao-diaria",
+    "descricao": "A família trata Jéssica como móvel: ela come na cozinha, não pode usar o elevador e é chamada de 'a moça'",
+    "aberto_na_cena": 1,
+    "resolvido_na_cena": 6,
+    "escala": 1
+  },
+  {
+    "id": "desconfianca-caio",
+    "descricao": "Caio acha que Jéssica se aproveita do avô indefeso",
+    "aberto_na_cena": 3,
+    "resolvido_na_cena": 9,
+    "escala": 2
+  },
+  {
+    "id": "anel-plantado",
+    "descricao": "Rodrigo planta o anel de diamantes de Vera na bolsa de Jéssica para acusá-la de roubo e chamar a polícia",
+    "aberto_na_cena": 2,
+    "resolvido_na_cena": 6,
+    "escala": 2
+  },
+  {
+    "id": "pericia-comprada",
+    "descricao": "Rodrigo paga um médico para declarar Aurélio incapaz e interditá-lo na Justiça",
+    "aberto_na_cena": 6,
+    "resolvido_na_cena": 11,
+    "escala": 3
+  },
+  {
+    "id": "quadro-torto",
+    "descricao": "Rodrigo percebe que alguém mexeu no cofre do escritório trancado e começa a caçar o invasor",
+    "aberto_na_cena": 10,
+    "resolvido_na_cena": null,
+    "escala": 3
+  },
+  {
+    "id": "chantagem-divida",
+    "descricao": "Rodrigo compra a dívida da mãe de Jéssica e exige a demissão dela sob ameaça de tomar a casa em Olinda",
+    "aberto_na_cena": 11,
+    "resolvido_na_cena": 13,
+    "escala": 4
+  },
+  {
+    "id": "suspeita-lucidez",
+    "descricao": "Rodrigo começa a suspeitar que o sogro entende tudo e que é ele quem está por trás de cada derrota",
+    "aberto_na_cena": 13,
+    "resolvido_na_cena": null,
+    "escala": 5
+  },
+  {
+    "id": "acusacao-publica-lara",
+    "descricao": "Lara viraliza um vídeo acusando Jéssica de manipular o avô e expõe a cláusula secreta do testamento, pondo a família inteira contra ela",
+    "aberto_na_cena": 14,
+    "resolvido_na_cena": null,
+    "escala": 5
+  }
+]

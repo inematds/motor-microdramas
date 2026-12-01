@@ -1,0 +1,115 @@
+{
+  "cena": 11,
+  "local": "sala-jantar",
+  "chave": false,
+  "fim_de_episodio": true,
+  "planos": [
+    {
+      "id": "c11p01",
+      "tipo": "estabelecimento",
+      "fala": null,
+      "personagens": [
+        "rodrigo",
+        "vera"
+      ],
+      "enquadramento": "plano aberto",
+      "movimento": "pull-out",
+      "prompt": "vertical 9:16 cinematic wide shot of the opulent dining room at night, rodrigo and vera standing at the far end of the long glossy marble table, champagne bottle in an ice bucket, crystal flutes catching the light of the huge crystal chandelier, garden palms dark behind the floor-to-ceiling glass doors, cold elegant lighting, festive mood, no text",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c11p02",
+      "tipo": "fala",
+      "fala": 0,
+      "personagens": [
+        "rodrigo"
+      ],
+      "enquadramento": "plano médio contra-plongée",
+      "movimento": "tilt-up",
+      "prompt": "vertical 9:16 cinematic low-angle medium shot of rodrigo raising a champagne flute in a toast under the crystal chandelier, thumb twisting the wedding ring on his finger, polite triumphant smile with cold eyes, sparkling bubbles, cold elegant evening light, no text",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c11p03",
+      "tipo": "fala",
+      "fala": 1,
+      "personagens": [
+        "vera"
+      ],
+      "enquadramento": "plano médio",
+      "movimento": "pan-right",
+      "prompt": "vertical 9:16 cinematic medium shot of vera, euphoric, clinking her champagne flute and pointing at the cream wall with a long red fingernail, huge sunglasses pushed up on her head, wide greedy grin, abstract painting on the wall behind her, chandelier glow, no text",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c11p04",
+      "tipo": "fala",
+      "fala": 2,
+      "personagens": [
+        "vera"
+      ],
+      "enquadramento": "detalhe",
+      "movimento": "push-in",
+      "prompt": "vertical 9:16 cinematic extreme close-up detail of a smartphone screen glowing with a blurred news notification in vera's hand, her other hand trembling so champagne spills over the rim of the crystal flute, red nails, shallow depth of field, cold light, no readable text",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c11p05",
+      "tipo": "fala",
+      "fala": 3,
+      "personagens": [
+        "jessica",
+        "vera"
+      ],
+      "enquadramento": "over-shoulder",
+      "movimento": "static-breath",
+      "prompt": "vertical 9:16 cinematic over-the-shoulder shot from behind a pale shocked vera toward jessica, who calmly sets a small coffee cup on the marble table, pen stuck in her hair bun, serious face without a smile, steady eyes, chandelier light, no text",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c11p06",
+      "tipo": "fala",
+      "fala": 4,
+      "personagens": [
+        "vera",
+        "rodrigo"
+      ],
+      "enquadramento": "plano médio",
+      "movimento": "shake",
+      "prompt": "vertical 9:16 cinematic medium shot of vera collapsing dramatically into a dining chair, fanning herself frantically with a hand fan, mouth open in comic hysteria, sunglasses askew on her head, rodrigo standing motionless behind her, knuckles white around his champagne flute, jaw clenched, no text",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c11p07",
+      "tipo": "fala",
+      "fala": 5,
+      "personagens": [
+        "rodrigo"
+      ],
+      "enquadramento": "close-up",
+      "movimento": "push-in",
+      "prompt": "vertical 9:16 cinematic close-up of rodrigo alone in the empty dining room late at night, phone pressed to his ear, an open folder on the marble table showing a photo of jessica and bank documents, cold calculating eyes, half of his face in shadow, chandelier dimmed, no readable text",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c11p08",
+      "tipo": "reacao",
+      "fala": null,
+      "personagens": [
+        "rodrigo"
+      ],
+      "enquadramento": "close-up",
+      "movimento": "push-in",
+      "prompt": "vertical 9:16 cinematic close-up of rodrigo slowly closing a folder on the dark marble table, fingers turning the wedding ring, a polite smile that never reaches his cold eyes, empty dining room behind him in shadow, single cold light from the chandelier, menacing silence, no text",
+      "movimento_video": "Slow push-in as his hand presses the folder shut and turns the ring, then his lips curl into a slow cold smile while his eyes stay still.",
+      "duracao_min_s": 4
+    }
+  ]
+}

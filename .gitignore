@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+*.tmp
+vozes/
+logs/
+producao/
+*.wav
+*.mp3
+*.mp4
+.pytest_cache/
+CONTINUAR.md

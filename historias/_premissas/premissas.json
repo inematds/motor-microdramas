@@ -1,0 +1,83 @@
+[
+  {
+    "id": "o-patriarca-pisca",
+    "titulo": "O Patriarca Pisca",
+    "gancho": "Toda a família acha que o velho bilionário está em coma, mas ele vê tudo e só conta para a cuidadora que eles humilham.",
+    "universo": "Urbano contemporâneo — Recife, mansão em Boa Viagem de uma família dona de uma rede de shopping centers.",
+    "protagonista": "Jéssica Lima, 26 anos, cuidadora noturna contratada pela agência mais barata. A família a trata como móvel: come na cozinha, não pode usar o elevador e é chamada de 'a moça'.",
+    "vantagem_secreta": "O patriarca, Seu Aurélio Brandão, está lúcido por dentro do corpo paralisado. Só Jéssica descobriu: ele responde por piscadas num código que os dois inventaram. Ele conhece cada senha, cada conta offshore e cada podre da família.",
+    "assimetria": "A família não sabe que Aurélio ouve e entende tudo. Jéssica sabe, mas não pode provar. O público ouve a voz interior ácida de Aurélio em off e sabe de armadilhas antes da própria Jéssica.",
+    "familia": "Clã Brandão: a filha Vera, vaidosa e fútil; o genro Rodrigo, diretor financeiro; a neta Lara, influenciadora; e o neto Caio, que acaba de voltar da Europa.",
+    "vilao": "Rodrigo Brandão Assis, o genro, que quer interditar Aurélio na Justiça, assumir o grupo e se livrar de qualquer testemunha que possa atrapalhar, a começar pela cuidadora.",
+    "romance": "Caio, o neto que desconfia de todos, inclusive de Jéssica. Os dois se aproximam devagar nos plantões da madrugada, quando ele vem ver o avô escondido.",
+    "humor": "O contraste entre o que Aurélio pensa e o que Jéssica traduz. Ele pisca 'manda essa jararaca catar coquinho' e ela diz: 'Seu Aurélio agradece a visita, Dona Vera.'",
+    "recompensas": "Aumento e depois um cargo; uma cláusula secreta no testamento a favor de quem cuidar dele; o respeito da família; acesso ao escritório do patriarca; o reconhecimento público quando ele volta a falar.",
+    "primeiros_3_ciclos": [
+      "Rodrigo planta um anel de diamantes na bolsa de Jéssica para acusá-la de roubo → Aurélio, que viu tudo, pisca onde está a câmera escondida que só ele conhecia → o vídeo mostra Rodrigo, Vera fica humilhada, Jéssica ganha um quarto de verdade na casa — mas Rodrigo marca a perícia médica para interditar o sogro.",
+      "Rodrigo contrata um médico comprado para declarar Aurélio incapaz → Aurélio dita a Jéssica, piscada por piscada, a senha de um cofre com exames antigos que provam fraude do médico → a perícia é anulada e Caio passa a confiar nela — mas Rodrigo descobre que Jéssica tem a mãe endividada e compra a dívida.",
+      "Rodrigo chantageia Jéssica: ou ela pede demissão, ou a mãe perde a casa → Aurélio revela a conta offshore em que o próprio Rodrigo desviou dinheiro do grupo → Jéssica devolve a chantagem, a dívida some e Aurélio mexe o dedo pela primeira vez — mas Lara posta um vídeo acusando Jéssica de manipular o avô."
+    ],
+    "cenarios": [
+      "Quarto do patriarca (cama hospitalar, janela para o mar)",
+      "Sala de jantar luxuosa dos Brandão",
+      "Cozinha dos funcionários",
+      "Escritório trancado de Aurélio",
+      "Varanda da mansão à noite"
+    ],
+    "por_que_retem": "O público é cúmplice do segredo mais perigoso da casa e quer ver o momento exato em que o 'velho em coma' vai derrubar cada vilão."
+  },
+  {
+    "id": "a-ferreira-que-ouve-o-metal",
+    "titulo": "A Ferreira que Ouve o Metal",
+    "gancho": "A aprendiz de ferreira de quem a cidade inteira ri forja lâminas que gritam no ouvido dela quando quem as segura mente.",
+    "universo": "Fantasia própria — Brasarana, cidade-porto movida a forjas, governada por Casas mercantes e pelo Conselho do Aço.",
+    "protagonista": "Tainá Ferro-Baixo, 20 anos, órfã, aprendiz na pior forja da cidade, considerada desastrada e 'mão de carvão'.",
+    "vantagem_secreta": "Todo metal que Tainá forja ganha uma voz que só ela escuta: anéis, chaves, espadas e moedas sussurram quando seu dono mente e contam o que já viram.",
+    "assimetria": "Ninguém sabe que os objetos falam com Tainá. Ela sabe dos segredos, mas não pode revelar como sabe. O público ouve os objetos e percebe as mentiras antes dos personagens.",
+    "familia": "Casa Valmonte, a família mercante mais rica de Brasarana, que encomenda à forja de Tainá o selo de aço da herdeira, Lady Celeste.",
+    "vilao": "A Conselheira Ísis Corvaz, que controla o comércio de aço e quer casar o próprio filho com a Casa Valmonte para tomar a cidade, eliminando quem atrapalhar.",
+    "romance": "Davi Arandu, capitão da guarda, honesto demais para a política. A espada dele, forjada por Tainá, é a única que nunca precisa avisar de mentira.",
+    "humor": "A bigorna velha da forja, que fala como uma tia fofoqueira e opina sobre o crush de Tainá. Tainá responde em voz alta e todos acham que ela fala sozinha.",
+    "recompensas": "Encomendas da Casa Valmonte; o título de Mestra Ferreira; uma forja própria; uma cadeira no Conselho do Aço; o respeito de Davi e da cidade.",
+    "primeiros_3_ciclos": [
+      "Ísis troca o selo de aço de Lady Celeste por um falso para acusar a forja de fraude → a chave do cofre conta a Tainá quem fez a troca → Tainá expõe o capanga de Ísis diante dos Valmonte e ganha a encomenda das espadas da guarda — mas Ísis convoca um duelo de forja contra ela.",
+      "No duelo, Ísis suborna o juiz e sabota o carvão de Tainá → o martelo avisa que o carvão está molhado e Tainá forja a frio com uma técnica esquecida → ela vence, vira Mestra Ferreira e conquista o primeiro sorriso de Davi — mas Ísis descobre que Tainá tem um passado ligado a um incêndio.",
+      "Ísis acusa Tainá de ter causado o incêndio que matou a família dela → um medalhão derretido guardado por Tainá revela que foi o pai de Ísis quem ateou fogo → a cidade se volta contra a Conselheira e Tainá recebe a forja dos pais de volta — mas um anel de Lady Celeste sussurra que a herdeira também está mentindo."
+    ],
+    "cenarios": [
+      "Forja velha de Tainá (bigorna, fornalha, ferramentas penduradas)",
+      "Salão da Casa Valmonte",
+      "Câmara do Conselho do Aço",
+      "Arena de duelo de forja no porto",
+      "Telhado da forja à noite"
+    ],
+    "por_que_retem": "Cada objeto que aparece em cena pode delatar alguém, e o público fica caçando a próxima mentira junto com a protagonista."
+  },
+  {
+    "id": "a-telefonista-de-petropolis",
+    "titulo": "A Telefonista de Petrópolis",
+    "gancho": "Em 1926, a filha da lavadeira que a família de barões despreza ouviu, na mesa telefônica, a ligação que vai arruinar todos eles.",
+    "universo": "Época — Petrópolis, 1926, temporada de verão da elite carioca, casarões, bailes e a central telefônica da cidade.",
+    "protagonista": "Rosa Conceição, 19 anos, filha da lavadeira dos Albuquerque Prado. É telefonista da central e trabalha de dia como dama de companhia da matriarca, que a trata como criada.",
+    "vantagem_secreta": "Rosa tem ouvido absoluto para vozes: reconhece qualquer pessoa por uma palavra, mesmo disfarçada, e na mesa telefônica escuta, em segredo, as ligações de toda a elite da serra.",
+    "assimetria": "Os Albuquerque Prado não sabem que a moça que serve o chá é a mesma voz da central que escuta seus segredos. O público sabe de cada conspiração pela linha antes que ela se cumpra.",
+    "familia": "Os Albuquerque Prado, barões do café: Dona Amélia, a matriarca; o filho, Henrique, deputado; e a neta Clarice, prometida em casamento.",
+    "vilao": "Doutor Otávio Lacerda, primo e advogado da família, que forja documentos para tomar a fazenda e a fortuna, trama a ruína de Henrique e quer calar quem ouve demais.",
+    "romance": "Tomás Viana, jornalista do jornal da cidade, que percebe que as melhores pistas sempre chegam a ele por uma voz anônima ao telefone.",
+    "humor": "Vó Quitéria, a avó surda e debochada dos Albuquerque, que finge não ouvir nada, entende tudo e entrega os vilões com comentários atravessados no meio do jantar.",
+    "recompensas": "Salário de dama de companhia e depois o de secretária; uma carta de recomendação; a quitação da casa da mãe; o lugar à mesa dos barões; o reconhecimento de Dona Amélia e a coluna no jornal com Tomás.",
+    "primeiros_3_ciclos": [
+      "Otávio combina por telefone roubar as joias de Dona Amélia e culpar a mãe de Rosa → Rosa reconhece a voz do comparsa e troca as joias de lugar na véspera → o comparsa é pego com a caixa vazia, a mãe é inocentada e Rosa ganha o cargo de dama de companhia — mas Otávio desconfia de que alguém na central o ouve.",
+      "Otávio planeja um escândalo forjado para cassar o mandato de Henrique → Rosa passa a pista à voz anônima de Tomás, que publica a verdade antes → Henrique é salvo e confia a Rosa a correspondência da família — mas Otávio faz a central demitir uma telefonista por dia até achar a espiã.",
+      "Otávio arma o noivado de Clarice com um falso barão para tomar o dote → Rosa reconhece, no baile, a voz do 'barão' como a de um vigarista que ligava da pensão → o noivado cai diante da sociedade e Dona Amélia a convida para a mesa — mas na mesma noite Rosa ouve Otávio ligar e dizer: 'Já sei quem é a moça da central.'"
+    ],
+    "cenarios": [
+      "Central telefônica (mesa de cabos, fones, luz âmbar)",
+      "Salão do casarão dos Albuquerque Prado",
+      "Escritório de Otávio",
+      "Salão de baile do Palácio de Cristal",
+      "Lavanderia nos fundos do casarão"
+    ],
+    "por_que_retem": "Cada ligação é uma bomba-relógio, e o público sabe que a única pessoa que pode desarmá-la é a criada que ninguém olha."
+  }
+]

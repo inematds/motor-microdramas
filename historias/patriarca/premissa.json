@@ -1,0 +1,27 @@
+{
+  "id": "o-patriarca-pisca",
+  "titulo": "O Patriarca Pisca",
+  "gancho": "Toda a família acha que o velho bilionário está em coma, mas ele vê tudo e só conta para a cuidadora que eles humilham.",
+  "universo": "Urbano contemporâneo — Recife, mansão em Boa Viagem de uma família dona de uma rede de shopping centers.",
+  "protagonista": "Jéssica Lima, 26 anos, cuidadora noturna contratada pela agência mais barata. A família a trata como móvel: come na cozinha, não pode usar o elevador e é chamada de 'a moça'.",
+  "vantagem_secreta": "O patriarca, Seu Aurélio Brandão, está lúcido por dentro do corpo paralisado. Só Jéssica descobriu: ele responde por piscadas num código que os dois inventaram. Ele conhece cada senha, cada conta offshore e cada podre da família.",
+  "assimetria": "A família não sabe que Aurélio ouve e entende tudo. Jéssica sabe, mas não pode provar. O público ouve a voz interior ácida de Aurélio em off e sabe de armadilhas antes da própria Jéssica.",
+  "familia": "Clã Brandão: a filha Vera, vaidosa e fútil; o genro Rodrigo, diretor financeiro; a neta Lara, influenciadora; e o neto Caio, que acaba de voltar da Europa.",
+  "vilao": "Rodrigo Brandão Assis, o genro, que quer interditar Aurélio na Justiça, assumir o grupo e se livrar de qualquer testemunha que possa atrapalhar, a começar pela cuidadora.",
+  "romance": "Caio, o neto que desconfia de todos, inclusive de Jéssica. Os dois se aproximam devagar nos plantões da madrugada, quando ele vem ver o avô escondido.",
+  "humor": "O contraste entre o que Aurélio pensa e o que Jéssica traduz. Ele pisca 'manda essa jararaca catar coquinho' e ela diz: 'Seu Aurélio agradece a visita, Dona Vera.'",
+  "recompensas": "Aumento e depois um cargo; uma cláusula secreta no testamento a favor de quem cuidar dele; o respeito da família; acesso ao escritório do patriarca; o reconhecimento público quando ele volta a falar.",
+  "primeiros_3_ciclos": [
+    "Rodrigo planta um anel de diamantes na bolsa de Jéssica para acusá-la de roubo → Aurélio, que viu tudo, pisca onde está a câmera escondida que só ele conhecia → o vídeo mostra Rodrigo, Vera fica humilhada, Jéssica ganha um quarto de verdade na casa — mas Rodrigo marca a perícia médica para interditar o sogro.",
+    "Rodrigo contrata um médico comprado para declarar Aurélio incapaz → Aurélio dita a Jéssica, piscada por piscada, a senha de um cofre com exames antigos que provam fraude do médico → a perícia é anulada e Caio passa a confiar nela — mas Rodrigo descobre que Jéssica tem a mãe endividada e compra a dívida.",
+    "Rodrigo chantageia Jéssica: ou ela pede demissão, ou a mãe perde a casa → Aurélio revela a conta offshore em que o próprio Rodrigo desviou dinheiro do grupo → Jéssica devolve a chantagem, a dívida some e Aurélio mexe o dedo pela primeira vez — mas Lara posta um vídeo acusando Jéssica de manipular o avô."
+  ],
+  "cenarios": [
+    "Quarto do patriarca (cama hospitalar, janela para o mar)",
+    "Sala de jantar luxuosa dos Brandão",
+    "Cozinha dos funcionários",
+    "Escritório trancado de Aurélio",
+    "Varanda da mansão à noite"
+  ],
+  "por_que_retem": "O público é cúmplice do segredo mais perigoso da casa e quer ver o momento exato em que o 'velho em coma' vai derrubar cada vilão."
+}

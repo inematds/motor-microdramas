@@ -1,0 +1,111 @@
+{
+  "cena": 10,
+  "local": "escritorio-aurelio",
+  "chave": false,
+  "fim_de_episodio": false,
+  "planos": [
+    {
+      "id": "c10p01",
+      "tipo": "estabelecimento",
+      "fala": null,
+      "personagens": [],
+      "enquadramento": "plano aberto",
+      "movimento": "push-in",
+      "prompt": "vertical 9:16 cinematic wide shot of the locked private study at night, dark mahogany desk, leather armchair, shelves of ledgers, a framed painting of a sailing ship on the wall, thin shafts of moonlight through closed blinds, dust floating, heavy velvet curtain by the window, green banker's lamp switched off, empty room, secretive tense mood",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c10p02",
+      "tipo": "fala",
+      "fala": 0,
+      "personagens": [
+        "jessica"
+      ],
+      "enquadramento": "detalhe",
+      "movimento": "push-in",
+      "prompt": "vertical 9:16 cinematic extreme close-up detail of jessica's fingers turning the dial of a heavy steel wall safe, the sailing ship painting swung away from the wall beside it, her other hand counting on her fingers, cold phone flashlight glow, sweat on her knuckles, nervous concentration, dark study at night",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c10p03",
+      "tipo": "fala",
+      "fala": 1,
+      "personagens": [
+        "caio"
+      ],
+      "enquadramento": "plano médio",
+      "movimento": "static-breath",
+      "prompt": "vertical 9:16 cinematic medium shot of caio kneeling by the open wall safe, flipping through yellowed old medical folders lit only by a phone flashlight, antique pocket watch dangling from his wrist on its chain, jaw tight, eyes wide in contained shock, dust in the beam, dark mahogany study",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c10p04",
+      "tipo": "fala",
+      "fala": 2,
+      "personagens": [
+        "jessica"
+      ],
+      "enquadramento": "over-shoulder",
+      "movimento": "push-in",
+      "prompt": "vertical 9:16 cinematic over-the-shoulder shot from behind jessica, her hands holding an old yellowed medical report, a doctor's ink stamp and signature in sharp focus in the phone light, her face in soft profile at the edge of frame showing relief mixed with fear, dark study background out of focus",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c10p05",
+      "tipo": "fala",
+      "fala": 3,
+      "personagens": [
+        "caio",
+        "jessica"
+      ],
+      "enquadramento": "plano médio",
+      "movimento": "shake",
+      "prompt": "vertical 9:16 cinematic medium shot, caio grabbing jessica by the wrist and pulling her toward a heavy velvet curtain, panic in his eyes, mouth tight in a whisper, jessica slamming the wall safe shut with her free hand, the sailing ship painting swinging crooked on the wall, motion blur, light from a door crack spilling across the floor",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c10p06",
+      "tipo": "fala",
+      "fala": 4,
+      "personagens": [
+        "rodrigo"
+      ],
+      "enquadramento": "plano médio",
+      "movimento": "static-breath",
+      "prompt": "vertical 9:16 cinematic medium shot of rodrigo stepping into the study with a phone to his ear, switching on the green banker's lamp, cold satisfied smile, green light carving his face, in the background a heavy velvet curtain perfectly still with two pairs of shoes visible beneath its hem, dark mahogany room",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c10p07",
+      "tipo": "fala",
+      "fala": 5,
+      "personagens": [
+        "rodrigo"
+      ],
+      "enquadramento": "close-up",
+      "movimento": "push-in",
+      "prompt": "vertical 9:16 cinematic close-up of rodrigo lowering his phone, polite smile draining from his face, eyes narrowing at the crooked sailing ship painting on the wall, his thumb slowly twisting the wedding ring on his finger, green lamp light from below, sudden suspicion",
+      "movimento_video": null,
+      "duracao_min_s": 3
+    },
+    {
+      "id": "c10p08",
+      "tipo": "reacao",
+      "fala": null,
+      "personagens": [
+        "rodrigo"
+      ],
+      "enquadramento": "plano médio",
+      "movimento": "pan-right",
+      "prompt": "vertical 9:16 cinematic medium shot of rodrigo straightening the crooked sailing ship painting with a single finger, his head turning slowly as his cold eyes sweep the room, stopping inches from a heavy velvet curtain that sways faintly, green lamp glow, held breath tension, dark mahogany study",
+      "movimento_video": "Rodrigo's finger slowly levels the painting, then his head turns and the camera drifts right with his gaze until it stops near the curtain, whose hem sways faintly.",
+      "duracao_min_s": 4
+    }
+  ]
+}

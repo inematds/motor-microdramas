@@ -1,0 +1,91 @@
+# motor-microdramas
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+Você quer publicar microdrama, aquela novela curta e viciante, sem atores, sem câmera e sem
+reescrever tudo a cada episódio. O **motor-microdramas** escreve uma história original com a
+fórmula da retenção, guarda tudo numa **memória narrativa** (quem sabe cada segredo, o que já
+aconteceu) e produz o filme vertical e os episódios: imagens com o mesmo rosto em todas as cenas,
+uma voz para cada personagem, pensamentos que o público ouve e a família não, legendas e trilha.
+
+O método tem nome: **memória narrativa**. A IA nunca escreve a história inteira de uma vez. Cada
+cena lê a memória, e um verificador barra o personagem que age sobre um segredo que ainda não
+conhece. Por isso dá para refazer uma cena sem estragar as outras e crescer de 5 para 60 minutos.
+
+## 📖 Guia de uso
+
+**https://inematds.github.io/motor-microdramas/guia/**
+
+🛠️ Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)** (da pasta vazia ao filme, com comandos, prompts e conferências).
+
+## O processo, do início ao fim
+
+🧠 sessão com o Nei · ⚙️ script · 🤖 `claude -p` (assinatura)
+
+| # | Passo | Comando | Quem |
+|---|---|---|---|
+| 1 | Gerar 3 premissas originais com a fórmula (protagonista subestimada, vantagem secreta, assimetria de informação, vilão que escala) | `python3 motor.py premissas --n 3` | 🤖 |
+| 2 | Escolher uma premissa | `python3 motor.py escolher <premissa> --id <hid>` | 🧠 |
+| 3 | Elenco, universo, regras, segredos e relações → memória narrativa | `python3 motor.py personagens <hid>` | 🤖 |
+| 4 | Arco em N cenas: ciclos armadilha → reação → recompensa + nova ameaça, cenas-chave e fins de episódio | `python3 motor.py historia <hid>` | 🤖 |
+| 5 | Diálogos e pensamentos, uma cena por vez, lendo a memória | `python3 motor.py cenas <hid>` | 🤖 |
+| 6 | Verificar continuidade, segredos, regras do universo e retenção (0 erros para seguir) | `python3 motor.py verificar <hid>` | ⚙️ |
+| 7 | Direção: cada cena vira planos com enquadramento, movimento e prompt visual | `python3 motor.py dirigir <hid>` | 🤖 |
+| 8 | Vozes novas (Edge → ref do chatterbox) e retratos/cenários de referência; conferir os rostos | `python3 motor.py vozes` · `python3 motor.py fichas <hid>` | ⚙️ 🧠 |
+| 9 | Preço do Kling e OK | `python3 motor.py produzir <hid> --video kling --seco` | 🧠 |
+| 10 | Produção: imagens (Agnes), vozes (inemavox), animação das cenas-chave (Agnes e/ou Kling) | `python3 motor.py produzir <hid> --video ambos --aprovado "<OK>"` | ⚙️ |
+| 11 | Trilha de fundo (inemavox) | `python3 motor.py trilha <hid> --busca "suspense piano"` | ⚙️ |
+| 12 | Render: filme 9:16 + episódios, uma versão por motor para comparar | `python3 motor.py renderizar <hid> --variantes camera,agnes,kling` | ⚙️ |
+| 13 | Refazer só uma cena, se precisar | `python3 motor.py refazer <hid> --cena N` | ⚙️ |
+| 14 | Publicar (yt-pubx; espanhol pela fila do canal ES) | `yt-pubx publicar …` | 🧠 |
+
+Retomada: `python3 motor.py tudo <hid>` continua do primeiro passo pendente (`historias/<hid>/estado.json`);
+tudo o que já existe é pulado, então uma queda custa só o item em andamento.
+
+## Arquitetura
+
+```
+StoryEngine  01 premissa → 02 personagens → 03 arco → 04 diálogos        (historias/<id>/*.json)
+SceneEngine  05 direção: planos, câmera, prompt visual                    (historias/<id>/cenas/)
+DramaEngine  06 imagens · vozes · animação → 07 render → 08 verificação    (~/projetos/output/motor-microdramas/<id>/)
+```
+
+| Memória (`historias/<id>/`) | Conteúdo |
+|---|---|
+| `universo.json` | regras do universo e cenários |
+| `personagens.json` | aparência, roupa, prompt visual, voz, `mudo` |
+| `segredos.json` | quem sabe cada informação desde o início |
+| `relacionamentos.json` | evolução das relações |
+| `arco.json` / `conflitos.json` | batidas, cenas-chave, fins de episódio; problemas abertos e resolvidos |
+| `timeline.json` | o que aconteceu e o que foi revelado a quem, cena a cena |
+| `cenas.json` | falas, pensamentos, `usa_segredos`, `revela`, gancho |
+| `estado.json` | passo a passo da produção (retomada) |
+
+Os motores são trocáveis em `config.yaml` sem mexer na história: imagem `agnes`; vídeo `camera`
+(movimento em código sobre a imagem, grátis), `agnes` (agnes-video-2.5-flash, grátis) ou `kling`
+(CLI oficial pela assinatura, gasta crédito); voz `inemavox` (chatterbox local).
+
+## Instalação técnica
+
+Requer Python 3.12 com `pyyaml` e `pytest`, FFmpeg, `uvx`, o Claude Code logado (`claude -p`), o
+inemavox rodando em `localhost:8010`, a chave do Agnes em `~/projetos/agnes-nei/.env` e, para o Kling,
+a CLI `kling` logada (`kling login`). Esta versão roda no ambiente INEMA; ajuste caminhos para outra máquina.
+
+```bash
+python3 -m pytest tests -q          # 5 testes, sem rede e sem GPU
+python3 motor.py premissas --n 3
+```
+
+## Roadmap
+
+- Piloto de 5 min (feito) → 15, 30 e 60 min com a mesma memória.
+- Outros idiomas pelo tradutor central (`inema-traduz`) e a fila do canal espanhol.
+- Elenco com LoRA própria para o rosto não variar nem em plano aberto.
+- Autonomia AL4/AL5: o motor produz sozinho, você verifica; retentativas, quarentena depois de mudança e
+  proposta semanal de melhoria.
+- Animação completa (todos os planos), conforme custo.
+
+## Licença
+
+MIT. Histórias e personagens gerados aqui são originais; o motor reproduz a estrutura narrativa
+do gênero, não uma novela existente.

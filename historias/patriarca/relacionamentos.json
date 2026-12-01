@@ -1,0 +1,74 @@
+[
+  {
+    "de": "aurelio",
+    "para": "jessica",
+    "estado_inicial": "Única pessoa em quem confia; vê nela a decência que não encontrou nos filhos",
+    "evolucao_prevista": "Vira mentor e protetor dela, e no fim a reconhece publicamente como família de verdade"
+  },
+  {
+    "de": "jessica",
+    "para": "aurelio",
+    "estado_inicial": "Cuidado profissional e uma cumplicidade nova, nascida do código de piscadas",
+    "evolucao_prevista": "Torna-se afeto de neta e lealdade total, mesmo quando isso custa caro"
+  },
+  {
+    "de": "rodrigo",
+    "para": "jessica",
+    "estado_inicial": "Desprezo: ela é um móvel que pode virar testemunha",
+    "evolucao_prevista": "Vira obsessão em destruí-la à medida que ela desfaz cada armadilha"
+  },
+  {
+    "de": "jessica",
+    "para": "rodrigo",
+    "estado_inicial": "Medo e submissão calada",
+    "evolucao_prevista": "Passa a enfrentá-lo de igual para igual e a devolver cada golpe"
+  },
+  {
+    "de": "vera",
+    "para": "jessica",
+    "estado_inicial": "Humilhação diária, chama Jéssica de 'a moça'",
+    "evolucao_prevista": "Vergonha pública depois do anel e, mais tarde, um respeito relutante quando percebe que foi usada pelo marido"
+  },
+  {
+    "de": "caio",
+    "para": "jessica",
+    "estado_inicial": "Desconfiança: acha que ela pode estar se aproveitando do avô",
+    "evolucao_prevista": "Confiança depois da perícia anulada, aproximação nas madrugadas e romance assumido"
+  },
+  {
+    "de": "jessica",
+    "para": "caio",
+    "estado_inicial": "Cautela: ele é um Brandão como os outros",
+    "evolucao_prevista": "Descobre nele um aliado e se apaixona devagar, sem nunca contar tudo de uma vez"
+  },
+  {
+    "de": "aurelio",
+    "para": "rodrigo",
+    "estado_inicial": "Nojo e vigilância: sabe do desvio e espera a hora certa",
+    "evolucao_prevista": "Guia a queda de Rodrigo peça por peça até o desmascarar por completo"
+  },
+  {
+    "de": "rodrigo",
+    "para": "aurelio",
+    "estado_inicial": "Vê o sogro como um vegetal que só atrapalha a assinatura da interdição",
+    "evolucao_prevista": "Pânico crescente quando começa a suspeitar que o velho entende tudo"
+  },
+  {
+    "de": "lara",
+    "para": "jessica",
+    "estado_inicial": "Indiferença; a cuidadora não dá engajamento",
+    "evolucao_prevista": "Vira inimiga pública ao acusar Jéssica de manipular o avô, e depois precisa se retratar"
+  },
+  {
+    "de": "caio",
+    "para": "rodrigo",
+    "estado_inicial": "Distância fria; não confia no pai e não fala na frente dele",
+    "evolucao_prevista": "Ruptura aberta quando descobre a offshore e a chantagem contra Jéssica"
+  },
+  {
+    "de": "aurelio",
+    "para": "caio",
+    "estado_inicial": "Esperança cautelosa: o único neto que talvez não seja um abutre",
+    "evolucao_prevista": "Escolhe Caio como herdeiro moral e cúmplice do segredo"
+  }
+]

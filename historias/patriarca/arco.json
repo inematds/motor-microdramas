@@ -1,0 +1,272 @@
+[
+  {
+    "cena": 1,
+    "batida": "PERGUNTA PRIMEIRO — de madrugada, o bilionário 'em coma' xinga a filha piscando, e a cuidadora traduz como gentileza",
+    "ciclo": 1,
+    "valencia": "+",
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "vera"
+    ],
+    "objetivo": "Jéssica recita o alfabeto baixinho e conta nos dedos enquanto Aurélio soletra por piscadas longas. A voz dele em off: 'Finalmente alguém nesta casa sabe ler.'",
+    "virada": "Vera entra sem bater. Aurélio pisca 'J-A-R-A-R-A-C-A' e Jéssica, séria, diz: 'Seu Aurélio agradece a visita, Dona Vera.' Então Vera avisa que amanhã chegam os papéis da interdição e que 'a moça' passa a comer na cozinha.",
+    "humor": true,
+    "romance": false,
+    "fim_de_episodio": false,
+    "chave": true,
+    "duracao_s": 22
+  },
+  {
+    "cena": 2,
+    "batida": "FAÇA A GENTE SE IMPORTAR — Jéssica pede um médico para a febre do patrão e é humilhada, enquanto o público vê o vilão roubar o anel",
+    "ciclo": 1,
+    "valencia": "-",
+    "local": "sala-jantar",
+    "personagens": [
+      "jessica",
+      "vera",
+      "rodrigo"
+    ],
+    "objetivo": "Jéssica interrompe o jantar para avisar que Aurélio está com febre e precisa de médico.",
+    "virada": "Vera a manda descer pela escada de serviço ('elevador não é para a moça'), e Rodrigo diz que 'vegetal não sente febre'. Mas, enquanto ela sai, só o público vê Rodrigo girar a aliança e enfiar no bolso o anel de diamantes que Vera deixou na mesa.",
+    "humor": false,
+    "romance": false,
+    "fim_de_episodio": false,
+    "chave": false,
+    "duracao_s": 21
+  },
+  {
+    "cena": 3,
+    "batida": "O neto desconfiado chega de madrugada e o avô aprova em segredo",
+    "ciclo": 1,
+    "valencia": "+",
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "caio"
+    ],
+    "objetivo": "Caio volta da Europa, entra escondido para ver o avô e encontra a cuidadora sussurrando para um 'homem em coma'.",
+    "virada": "Caio a acusa de se aproveitar de um velho indefeso. Aurélio pisca uma vez para ela, que quer dizer 'sim, é ele'. Em off: 'O único Brandão com cérebro, e ainda por cima mal-educado.' Então Aurélio soletra 'B-O-L-S-A', mas Jéssica, nervosa com Caio, não entende o aviso.",
+    "humor": true,
+    "romance": true,
+    "fim_de_episodio": false,
+    "chave": false,
+    "duracao_s": 21
+  },
+  {
+    "cena": 4,
+    "batida": "A armadilha fecha: o anel aparece na bolsa da cuidadora",
+    "ciclo": 1,
+    "valencia": "-",
+    "local": "sala-jantar",
+    "personagens": [
+      "jessica",
+      "vera",
+      "rodrigo",
+      "caio"
+    ],
+    "objetivo": "Vera grita que o anel sumiu, e Rodrigo, 'por justiça', sugere revistar os funcionários.",
+    "virada": "O anel sai da bolsa de Jéssica na frente de todos. Caio fica calado porque o pai está na sala. Rodrigo liga para a polícia, e Jéssica tem uma hora para juntar as coisas antes de sair algemada.",
+    "humor": false,
+    "romance": false,
+    "fim_de_episodio": true,
+    "chave": true,
+    "duracao_s": 22
+  },
+  {
+    "cena": 5,
+    "batida": "Quem tem a vantagem prepara a reação: o velho imóvel aponta a câmera com os olhos",
+    "ciclo": 1,
+    "valencia": "+",
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "caio"
+    ],
+    "objetivo": "Jéssica vai se despedir de Aurélio, que pisca sem parar 'C-Â-M-E-R-A' e crava os olhos no detector de fumaça.",
+    "virada": "Ela tira de lá um cartão de memória que ninguém sabia que existia. Caio entra, toca o vídeo no celular e vê o pai plantando o anel. Pela primeira vez, ele olha para ela sem desconfiança. Em off: 'Instalei isso pra pegar a empregada que roubava vinho. Peguei coisa melhor.'",
+    "humor": true,
+    "romance": true,
+    "fim_de_episodio": false,
+    "chave": false,
+    "duracao_s": 21
+  },
+  {
+    "cena": 6,
+    "batida": "O vilão é surpreendido, mas contra-ataca no mesmo episódio",
+    "ciclo": 1,
+    "valencia": "-",
+    "local": "sala-jantar",
+    "personagens": [
+      "jessica",
+      "vera",
+      "rodrigo",
+      "caio"
+    ],
+    "objetivo": "Sem dizer uma palavra na frente do pai, Caio põe o vídeo na TV da sala diante da família e do policial.",
+    "virada": "Vera se abana com o leque, humilhada. Rodrigo chama tudo de 'mal-entendido', e Jéssica ganha aumento e um quarto de verdade na casa. Mas Rodrigo, girando a aliança, anuncia que amanhã um 'médico de confiança' vem fazer a perícia para interditar Aurélio.",
+    "humor": true,
+    "romance": false,
+    "fim_de_episodio": false,
+    "chave": true,
+    "duracao_s": 22
+  },
+  {
+    "cena": 7,
+    "batida": "Recompensa e nova ameaça: primeira noite no quarto novo, enquanto o médico é comprado",
+    "ciclo": 2,
+    "valencia": "+",
+    "local": "varanda-noite",
+    "personagens": [
+      "jessica",
+      "caio",
+      "rodrigo"
+    ],
+    "objetivo": "Na varanda, Caio pede desculpas do jeito dele, todo sem graça, e os dois riem pela primeira vez com o mar de fundo.",
+    "virada": "Atrás da cortina, só o público vê Rodrigo entregar um envelope gordo ao médico da perícia: 'O laudo sai amanhã, doutor. O velho vira papel.'",
+    "humor": true,
+    "romance": true,
+    "fim_de_episodio": true,
+    "chave": false,
+    "duracao_s": 21
+  },
+  {
+    "cena": 8,
+    "batida": "Ciclo 2, a armadilha: a perícia comprada declara o patriarca incapaz",
+    "ciclo": 2,
+    "valencia": "-",
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "rodrigo",
+      "vera"
+    ],
+    "objetivo": "O médico faz um exame de cinco minutos com Rodrigo e Vera ao lado, enquanto Aurélio pisca desesperado.",
+    "virada": "O médico escreve 'sem resposta cognitiva' e assina o laudo preliminar. Jéssica protesta que ele responde, e Rodrigo manda tirá-la do quarto: 'Mais uma palavra e a moça volta pra agência.' Em off, Aurélio ruge de raiva sem mexer um músculo.",
+    "humor": false,
+    "romance": false,
+    "fim_de_episodio": false,
+    "chave": false,
+    "duracao_s": 21
+  },
+  {
+    "cena": 9,
+    "batida": "A senha do cofre, piscada por piscada, e o neto entra no segredo",
+    "ciclo": 2,
+    "valencia": "+",
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "caio"
+    ],
+    "objetivo": "De madrugada, Aurélio dita a senha do cofre atrás do quadro do veleiro, e Jéssica conta os dígitos nos dedos.",
+    "virada": "Caio flagra a cena. Jéssica arrisca e pede ao avô que responda ao neto. Aurélio pisca 'sim' três vezes seguidas, e Caio, com os olhos marejados, abre o relógio de bolso. Em off: 'Vinte e oito anos pra aprender a ler o avô. Antes tarde.'",
+    "humor": true,
+    "romance": true,
+    "fim_de_episodio": false,
+    "chave": true,
+    "duracao_s": 22
+  },
+  {
+    "cena": 10,
+    "batida": "O assalto ao escritório trancado quase dá errado",
+    "ciclo": 2,
+    "valencia": "-",
+    "local": "escritorio-aurelio",
+    "personagens": [
+      "jessica",
+      "caio",
+      "rodrigo"
+    ],
+    "objetivo": "Jéssica e Caio abrem o cofre e acham os exames antigos que provam fraudes anteriores do médico.",
+    "virada": "Passos no corredor: Rodrigo entra, e os dois se espremem atrás das cortinas, colados e sem respirar, com Caio mudo como sempre perto do pai. Rodrigo não os vê, mas repara que o quadro do veleiro está torto, e o sorriso dele some.",
+    "humor": false,
+    "romance": true,
+    "fim_de_episodio": false,
+    "chave": false,
+    "duracao_s": 21
+  },
+  {
+    "cena": 11,
+    "batida": "O vilão é derrotado no brinde, então compra a próxima arma",
+    "ciclo": 2,
+    "valencia": "+",
+    "local": "sala-jantar",
+    "personagens": [
+      "rodrigo",
+      "vera",
+      "jessica"
+    ],
+    "objetivo": "Rodrigo brinda à interdição com champanhe e Vera já planeja a reforma da mansão.",
+    "virada": "Chega a notificação: a perícia foi anulada e o médico foi denunciado ao conselho. Vera se abana, histérica, e Jéssica serve o café sem sorrir. Mas, sozinho, Rodrigo abre uma pasta com a dívida da mãe de Jéssica e liga para o banco: 'Compro tudo.'",
+    "humor": true,
+    "romance": false,
+    "fim_de_episodio": true,
+    "chave": false,
+    "duracao_s": 21
+  },
+  {
+    "cena": 12,
+    "batida": "Ciclo 3, a armadilha mais cruel: a chantagem na cozinha dos funcionários",
+    "ciclo": 3,
+    "valencia": "-",
+    "local": "cozinha-funcionarios",
+    "personagens": [
+      "jessica",
+      "caio",
+      "rodrigo"
+    ],
+    "objetivo": "Caio senta pela primeira vez na cozinha dos funcionários para tomar café com Jéssica, e os dois riem baixinho.",
+    "virada": "Rodrigo aparece na porta. Caio se cala e sai. Rodrigo joga na mesa o contrato da dívida comprada: 'Ou você pede demissão até amanhã, ou sua mãe perde a casa em Olinda.'",
+    "humor": false,
+    "romance": true,
+    "fim_de_episodio": false,
+    "chave": false,
+    "duracao_s": 21
+  },
+  {
+    "cena": 13,
+    "batida": "PAGUE — o patriarca entrega a offshore e a cuidadora devolve a chantagem",
+    "ciclo": 3,
+    "valencia": "+",
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "rodrigo"
+    ],
+    "objetivo": "Com a carta de demissão na mão, Jéssica se despede de Aurélio, que soletra furioso 'O-F-F-S-H-O-R-E' e o nome da empresa de fachada.",
+    "virada": "Rodrigo entra para buscar a carta, e Jéssica recita para ele o nome da empresa e o valor desviado. Rodrigo rasga a dívida diante da cama. Aurélio pisca 'manda ele pro inferno' e Jéssica traduz: 'Seu Aurélio deseja boa noite ao senhor.' Rodrigo, gelado, encara os olhos do sogro por um segundo longo demais.",
+    "humor": true,
+    "romance": false,
+    "fim_de_episodio": false,
+    "chave": true,
+    "duracao_s": 22
+  },
+  {
+    "cena": 14,
+    "batida": "PAGUE, DEPOIS REABRA — o dedo do patriarca mexe, e a internet transforma a cuidadora em vilã",
+    "ciclo": 3,
+    "valencia": "-",
+    "local": "quarto-patriarca",
+    "personagens": [
+      "jessica",
+      "aurelio",
+      "caio",
+      "lara"
+    ],
+    "objetivo": "De madrugada, ao lado do avô, Jéssica conta a vitória a Caio e os dois quase se beijam.",
+    "virada": "O indicador de Aurélio se mexe pela primeira vez, e Jéssica chora de alegria. Em off: 'Arranjem um quarto, e eu ganhei um dedo.' Então o celular de Caio vibra: Lara posta um vídeo viral, 'A cuidadora que manipula meu avô para roubar a herança', citando a cláusula secreta do testamento. Já são um milhão de views.",
+    "humor": true,
+    "romance": true,
+    "fim_de_episodio": true,
+    "chave": true,
+    "duracao_s": 22
+  }
+]

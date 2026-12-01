@@ -1,0 +1,40 @@
+{
+  "lugar": "Recife, mansão dos Brandão de frente para o mar em Boa Viagem",
+  "epoca": "Contemporânea, dias atuais, com celulares, redes sociais e câmeras de segurança",
+  "tom": "Melodrama de vingança com humor ácido: crueldade da família rica, cumplicidade secreta entre o patriarca preso no próprio corpo e a cuidadora humilhada, romance lento de madrugada",
+  "regras": [
+    "Aurélio não move nada além das pálpebras (até o fim do ciclo 3) e só se comunica por piscadas no código que ele e Jéssica inventaram: uma piscada = sim, duas = não, piscadas longas soletram letras pela tabela que ela recita.",
+    "Ninguém da família sabe que Aurélio está lúcido; o público ouve sempre os pensamentos dele em off, e Jéssica só entende o que ele pisca, nunca o que ele pensa.",
+    "Jéssica nunca mente sobre o que Aurélio disse: ela suaviza as palavras, mas não inventa ordens nem desejos dele.",
+    "Caio nunca fala na frente de Rodrigo: perto do tio ele finge indiferença e fica em silêncio, e só abre a boca de madrugada, no quarto do avô ou na varanda.",
+    "Lara nunca fala em cena com a família; ela só existe para o público pelo que posta, em vídeos e stories que aparecem na tela.",
+    "Toda vitória de Jéssica custa um contra-ataque de Rodrigo no mesmo episódio."
+  ],
+  "cenarios": [
+    {
+      "id": "quarto-patriarca",
+      "nome": "Quarto do patriarca",
+      "prompt_visual": "Spacious luxury bedroom turned private hospital room in a seaside mansion, adjustable hospital bed with white linens, heart monitor with soft green glow, IV stand, tall window with sheer curtains opening to the Atlantic ocean, warm lamp light at night, dark wood furniture, framed old family photos, manhua style, clean line art, cinematic soft lighting"
+    },
+    {
+      "id": "sala-jantar",
+      "nome": "Sala de jantar dos Brandão",
+      "prompt_visual": "Opulent dining room in a modern Brazilian mansion, long glossy marble table set with crystal glasses and silver cutlery, huge crystal chandelier, abstract contemporary paintings on cream walls, floor-to-ceiling glass doors to a garden with palm trees, cold elegant lighting, manhua style, crisp line art, dramatic composition"
+    },
+    {
+      "id": "cozinha-funcionarios",
+      "nome": "Cozinha dos funcionários",
+      "prompt_visual": "Small cramped service kitchen behind a mansion, worn white tiles, old steel sink, plastic chairs around a tiny table, single fluorescent tube light, an aluminum coffee pot on a gas stove, a narrow window with iron bars, humble and warm atmosphere, manhua style, clean line art, muted colors"
+    },
+    {
+      "id": "escritorio-aurelio",
+      "nome": "Escritório trancado de Aurélio",
+      "prompt_visual": "Locked private study of an old billionaire, dark mahogany desk, leather armchair, shelves full of ledgers and books, heavy steel wall safe hidden behind a framed painting of a sailing ship, dust in shafts of light from closed blinds, green banker's lamp, secretive mood, manhua style, detailed line art"
+    },
+    {
+      "id": "varanda-noite",
+      "nome": "Varanda da mansão à noite",
+      "prompt_visual": "Wide mansion balcony at night overlooking a dark sea and city lights along a beach avenue, white stone railing, potted palms, two wicker chairs, warm golden light spilling from glass doors, gentle sea breeze moving curtains, romantic and melancholic mood, manhua style, soft line art, deep blue and amber palette"
+    }
+  ]
+}

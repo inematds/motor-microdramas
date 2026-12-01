@@ -1,0 +1,61 @@
+[
+  {
+    "id": "aurelio-lucido",
+    "descricao": "Aurélio está completamente lúcido, ouve e entende tudo, e se comunica com Jéssica por piscadas",
+    "sabem_desde_inicio": [
+      "aurelio",
+      "jessica"
+    ],
+    "se_revelado": "A interdição perde a base, a família entra em pânico com tudo o que falou na frente dele e Rodrigo passa a tentar silenciar Aurélio e Jéssica de vez"
+  },
+  {
+    "id": "camera-escondida",
+    "descricao": "Existe uma câmera escondida no quarto do patriarca, instalada por Aurélio antes do AVC, que só ele conhece",
+    "sabem_desde_inicio": [
+      "aurelio"
+    ],
+    "se_revelado": "Tudo o que a família fez no quarto vira prova, inclusive o anel plantado por Rodrigo na bolsa de Jéssica"
+  },
+  {
+    "id": "medico-comprado",
+    "descricao": "O médico da perícia foi pago por Rodrigo, e o cofre do escritório guarda exames antigos que provam fraudes anteriores dele",
+    "sabem_desde_inicio": [
+      "rodrigo",
+      "aurelio"
+    ],
+    "se_revelado": "A perícia é anulada, o médico perde o registro e Caio começa a confiar em Jéssica"
+  },
+  {
+    "id": "senha-cofre",
+    "descricao": "A senha do cofre escondido atrás do quadro do veleiro no escritório de Aurélio",
+    "sabem_desde_inicio": [
+      "aurelio"
+    ],
+    "se_revelado": "Jéssica ganha acesso a documentos, contratos e provas que podem derrubar qualquer membro da família"
+  },
+  {
+    "id": "divida-mae",
+    "descricao": "A mãe de Jéssica está endividada e pode perder a casa em Olinda",
+    "sabem_desde_inicio": [
+      "jessica"
+    ],
+    "se_revelado": "Rodrigo compra a dívida e passa a chantagear Jéssica para que ela peça demissão"
+  },
+  {
+    "id": "offshore-rodrigo",
+    "descricao": "Rodrigo desviou milhões do grupo de shoppings para uma conta offshore em nome de uma empresa de fachada",
+    "sabem_desde_inicio": [
+      "rodrigo",
+      "aurelio"
+    ],
+    "se_revelado": "Jéssica vira a chantagem contra Rodrigo, a dívida da mãe some e Rodrigo fica sob ameaça de prisão e de perder Vera"
+  },
+  {
+    "id": "clausula-testamento",
+    "descricao": "O testamento de Aurélio tem uma cláusula secreta que deixa parte da herança para quem cuidar dele até o fim",
+    "sabem_desde_inicio": [
+      "aurelio"
+    ],
+    "se_revelado": "A família passa a ver Jéssica como ameaça direta à herança, e Lara usa isso para acusá-la publicamente de manipular o avô"
+  }
+]
