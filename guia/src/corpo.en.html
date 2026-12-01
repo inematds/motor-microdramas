@@ -32,7 +32,7 @@
     </div>
     <ul class="fatos">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free and open kit. No coding needed: you paste a request into your AI.</span></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free images and animation on Agnes; Kling is optional and only spends with your OK.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free images and animation on Agnes, an AI site; Kling, another video generator, is optional and paid.</span></li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Measured in the pilot: an 8-minute film, 4 episodes and 128 images with the same faces.</span></li>
     </ul>
   </div>
@@ -60,7 +60,7 @@
   <div class="publicos">
     <article class="pub"><img src="../assets/quem-criador.jpg" alt="Content creator celebrates holding a phone showing a soap opera scene" loading="lazy" width="760" height="507">
       <h3>You have a channel and want a series</h3>
-      <p>A 5-minute film that comes out already cut into episodes of a little over a minute, in phone format, with a hook at the end of each one.</p>
+      <p>A film that comes out already cut into episodes of about 2 minutes, in phone format, with a hook at the end of each one.</p>
       <p class="usa">Uses: <b>all three engines</b></p></article>
     <article class="pub"><img src="../assets/quem-escritor.jpg" alt="Writer smiles next to a notebook and a laptop with drawn scenes" loading="lazy" width="760" height="507">
       <h3>You write stories</h3>
@@ -251,7 +251,7 @@
   <p class="sub">The engine makes both versions of the same scene for you to compare. Everything is the same (image, voice, subtitles); only who animates the reaction shot changes.</p>
   <figure class="largo"><img src="../assets/comparar.jpg" alt="The same key scene animated on Agnes and on Kling, frame by frame" loading="lazy" width="1400" height="892"></figure>
   <div class="duas">
-    <div class="bloco"><h3>Agnes</h3><p>Free. 2 to 5 minutes per 5-second clip. The camera moves more, and the face holds well. In the pilot, the first attempt failed because the Agnes API changed; the engine was fixed the same day.</p></div>
+    <div class="bloco"><h3>Agnes</h3><p>Free. 2 to 5 minutes per 5-second clip. The camera moves more, and the face holds well. In the pilot, the first attempt failed because Agnes changed how it accepts requests; the engine was fixed the same day.</p></div>
     <div class="bloco"><h3>Kling</h3><p>The 6 five-second clips spent 180 credits, 30 per clip, checked against the account balance. 2 to 3 minutes per clip. More restrained motion, a slightly steadier face.</p></div>
   </div>
   </div>
@@ -300,8 +300,8 @@
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
-    <div class="bloco"><h3>Just want to understand, without installing?</h3><p class="mut">Watch the pilot and the explainer video just below, and see the animated flows of the three engines above. There is no online version: the engine runs on your computer.</p></div>
-    <div class="bloco"><h3>Where to download?</h3><p class="mut">There is no installer: it is a small Python program that your AI sets up. The code is in the repository <a href="https://github.com/inematds/motor-microdramas" target="_blank" rel="noopener">github.com/inematds/motor-microdramas</a>.</p></div>
+    <div class="bloco"><h3>Just want to understand, without installing?</h3><p class="mut">Watch the pilot just below, and see the animated flows of the three engines above. There is no online version: the engine runs on your computer.</p></div>
+    <div class="bloco"><h3>Where to download?</h3><p class="mut">There is no installer: it is a small program that your AI sets up. The code is in the repository <a href="https://github.com/inematds/motor-microdramas" target="_blank" rel="noopener">github.com/inematds/motor-microdramas</a>.</p></div>
     <div class="bloco"><h3>Is it technical?</h3><p class="mut">The commands for each step, the narrative memory file by file and the tests are in the <a href="https://github.com/inematds/motor-microdramas#readme" target="_blank" rel="noopener">README</a>. To build it from scratch, the <a href="https://github.com/inematds/motor-microdramas/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
   </div>
 </div></div></section>
@@ -322,7 +322,7 @@
   <h2>Measured on the pilot "The Patriarch Blinks"</h2>
   <div class="numeros">
     <div class="numero"><b>8 min</b><span>of film in 14 scenes, cut into 4 episodes from 1:46 to 2:30.</span></div>
-    <div class="numero"><b>128</b><span>images generated with the reference portraits, one per line and per reaction.</span></div>
+    <div class="numero"><b>128</b><span>images generated with the reference portraits, one per line and thought, plus each scene's opening and reaction shots.</span></div>
     <div class="numero"><b>180</b><span>Kling credits to animate 6 key scenes. Agnes animated the same ones for free.</span></div>
     <div class="numero"><b>6 of 6</b><span>automated tests pass with no internet and no graphics card.</span></div>
   </div>
@@ -336,9 +336,9 @@
     <details><summary>Do I need to code?</summary><p>No. You paste the request and your AI sets up the engine. You choose the premise, check the faces and say yes.</p></details>
     <details><summary>Does it cost anything?</summary><p>The kit is free and open. The story uses your Claude subscription. Images and animation on Agnes are free. Kling is optional and spends your account's credits, always after showing the price.</p></details>
     <details><summary>Is the story copied from some soap?</summary><p>No. The engine reproduces the structure of the genre (underestimated heroine, secret, escalating villain), but creates new characters, names and universe for each premise.</p></details>
-    <details><summary>Can I make longer stories?</summary><p>Yes. The pilot is about 5 minutes long. Since each scene reads the memory, the same story can grow to 15, 30 or 60 minutes without the AI having to remember everything at once.</p></details>
+    <details><summary>Can I make longer stories?</summary><p>Yes. The pilot is 8 minutes long. Since each scene reads the memory, the same story can grow to 15, 30 or 60 minutes without the AI having to remember everything at once.</p></details>
     <details><summary>Can I swap the image or voice generator?</summary><p>Yes. The generators are set in a configuration file; swapping one doesn't change the story or the scenes.</p></details>
-    <details><summary>What about other languages?</summary><p>It isn't ready yet. The idea is to translate the lines and redo only the voices, reusing images and animations.</p></details>
+    <details><summary>What about other languages?</summary><p>This guide is already in Portuguese, English and Spanish; the film isn't yet (the pilot's dialogue is in Portuguese). The idea is to translate the lines and redo only the voices, reusing images and animations.</p></details>
   </div>
 </div></div></section>
 
