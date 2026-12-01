@@ -14,15 +14,15 @@ META = {
     'pt': ('pt-BR', 'Motor de microdramas — sua novela vertical, sem atores, com memória narrativa',
            'Kit grátis do INEMA. Você escolhe a premissa; o motor escreve cena por cena lendo a memória narrativa, '
            'confere cada segredo e entrega o filme vertical e os episódios.',
-           'Sua novela, sem atores. A memória guarda o enredo. O motor faz os episódios.', ''),
+           'Sua novela, sem atores. A memória guarda tudo. O motor faz os episódios.', ''),
     'en': ('en', 'Microdrama engine — your vertical soap opera, no actors, with narrative memory',
            'Free INEMA kit. You pick the premise; the engine writes scene by scene reading the narrative memory, '
            'checks every secret and delivers the vertical film and the episodes.',
-           'Your soap opera, no actors. Memory keeps the plot. The engine makes the episodes.', 'en/'),
+           'Your soap, no actors. Memory holds the plot. It makes the episodes.', 'en/'),
     'es': ('es', 'Motor de microdramas — tu telenovela vertical, sin actores, con memoria narrativa',
            'Kit gratuito de INEMA. Eliges la premisa; el motor escribe escena por escena leyendo la memoria narrativa, '
            'revisa cada secreto y entrega la película vertical y los episodios.',
-           'Tu telenovela, sin actores. La memoria guarda la trama. El motor hace los episodios.', 'es/'),
+           'Tu novela, sin actores. La memoria guarda todo. El motor hace episodios.', 'es/'),
 }
 
 

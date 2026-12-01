@@ -7,7 +7,7 @@
 <title>Motor de microdramas — tu telenovela vertical, sin actores, con memoria narrativa</title>
 <meta name="description" content="Kit gratuito de INEMA. Eliges la premisa; el motor escribe escena por escena leyendo la memoria narrativa, revisa cada secreto y entrega la película vertical y los episodios.">
 <meta property="og:title" content="Motor de microdramas — tu telenovela vertical, sin actores, con memoria narrativa">
-<meta property="og:description" content="Tu telenovela, sin actores. La memoria guarda la trama. El motor hace los episodios.">
+<meta property="og:description" content="Tu novela, sin actores. La memoria guarda todo. El motor hace episodios.">
 <meta property="og:image" content="https://inematds.github.io/motor-microdramas/guia/assets/banner-es.jpg">
 <link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/motor-microdramas/guia/">
 <link rel="alternate" hreflang="en" href="https://inematds.github.io/motor-microdramas/guia/en/">
@@ -15,7 +15,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
@@ -350,7 +349,6 @@
   .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
   .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
   @media (max-width:900px){.jeito-l{grid-template-columns:1fr}.jl-diag{max-width:380px;width:100%;margin:0 auto}}
-</style>
   /* motor-microdramas */
   .short video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
   .short .vbox{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
@@ -360,6 +358,10 @@
   .ref-pdf span{font:800 .75rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-right:.5em}
   .ref-pdf a{font-weight:600;white-space:nowrap}
   .ref-pdf svg{width:16px;height:16px;vertical-align:-3px}
+  /* padrão v2 (27/11/2026): manchete em 3 linhas ao lado do banner */
+  .manchete{font-size:clamp(1.7rem,3.6vw,2.5rem)}
+  .hero .f2{align-self:start}
+  @media (max-width:900px){.manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}}
 </style>
 </head>
 <body>
@@ -382,7 +384,7 @@
   <div class="h-top">
     <h1>
       <span class="marcao"><span class="vigia">Motor</span> <span class="esp">de microdramas</span></span><span class="vh">: </span>
-      <span class="manchete"><span class="l">Tu telenovela, sin actores.</span> <span class="l">La memoria guarda la trama.</span> <span class="l"><em>El motor hace los episodios.</em></span></span>
+      <span class="manchete"><span class="l">Tu novela, sin actores.</span> <span class="l">La memoria guarda todo.</span> <span class="l"><em>El motor hace episodios.</em></span></span>
     </h1>
     <p class="lead">El microdrama atrapa a quien lo ve, pero escribir y producir un episodio por día cansa, y la historia empieza a contradecirse. Tú eliges una premisa. El motor escribe escena por escena leyendo la memoria narrativa, revisa quién conoce cada secreto y te entrega la película vertical y los episodios, con imágenes, voces y subtítulos.</p>
   </div>
