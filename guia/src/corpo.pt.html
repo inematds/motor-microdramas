@@ -35,7 +35,7 @@
     <ul class="fatos">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Kit grátis e aberto. Sem saber programar: você cola um pedido na sua IA.</span></li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Imagem e animação grátis no Agnes, um site de IA; o Kling, outro gerador de vídeo, é opcional e pago.</span></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Precisa do Claude com o Claude Code (plano Pro, US$ 20 por mês) e de um computador com Linux. Não roda no celular.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Precisa do Claude com o Claude Code (plano Pro, US$ 20 por mês) e de um computador com Linux e placa NVIDIA. Não roda no celular.</span></li>
     </ul>
   </div>
   <figure class="f1"><img src="assets/hero.jpg" alt="Um projetor antigo puxa uma fita de filme com cenas de novela" width="1100" height="733"></figure>
@@ -51,7 +51,7 @@
     <li><b>o das cenas</b>: transforma cada cena em planos de câmera;</li>
     <li><b>o da produção</b>: imagens, vozes, animação, legendas, filme e episódios.</li>
   </ul>
-  <p class="mut">A memória narrativa são arquivos com quem sabe cada segredo e o que já aconteceu. É ela que deixa a história crescer de 5 para 60 minutos sem perder o fio.</p>
+  <p class="mut">A memória narrativa são arquivos com quem sabe cada segredo e o que já aconteceu. É ela que deixa a história crescer para 15, 30 ou 60 minutos sem perder o fio.</p>
 
   <p class="ref-pdf"><span>A referência</span> O projeto nasceu deste documento de arquitetura: a fórmula narrativa, os 8 passos do motor e a memória narrativa. <a href="assets/motor_microdrama.pdf" download>Baixar o PDF <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></a></p>
 </div></div></section>
@@ -268,7 +268,7 @@
       <ul class="lista sim">
         <li><div><strong>A assinatura do Claude, com o Claude Code.</strong><span>É ele que escreve a história e dirige as cenas. O plano Pro custa US$ 20 por mês na cobrança mensal e já inclui o Claude Code (<a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a>, conferido em 01/12/2026).</span></div></li>
         <li><div><strong>Uma chave gratuita do Agnes.</strong><span>É a senha que libera as imagens e a animação grátis. Você cria em <a href="https://agnes-ai.com/campaign" target="_blank" rel="noopener">agnes-ai.com/campaign</a> e a sua IA guarda no lugar certo.</span></div></li>
-        <li><div><strong>Um computador com Linux, de preferência com placa de vídeo NVIDIA.</strong><span>Linux é o sistema do computador, no lugar do Windows; a placa NVIDIA é a peça que gera as vozes rápido. Foi onde o piloto rodou. As vozes saíram do inemavox, o gerador de voz da INEMA, que precisa dessa placa. Sem ele, a sua IA tem de adaptar a parte das vozes para outro gerador antes de produzir.</span></div></li>
+        <li><div><strong>Um computador com Linux e placa de vídeo NVIDIA.</strong><span>Linux é o sistema do computador, no lugar do Windows; a placa NVIDIA é a peça que gera as vozes rápido. Foi onde o piloto rodou. As vozes saem do <a href="https://github.com/inematds/inemavox" target="_blank" rel="noopener">inemavox</a>, o gerador de voz da INEMA, grátis e aberto, que a sua IA instala e que precisa dessa placa. Sem a placa, a sua IA tem de trocar a parte das vozes por outro gerador antes de produzir.</span></div></li>
         <li><div><strong>Para o Kling, a sua conta dele.</strong><span>Opcional. Ele mostra o preço e só gasta depois do seu OK.</span></div></li>
       </ul>
     </div>
@@ -315,6 +315,23 @@
   <div class="videos">
     <figure class="short"><div class="vbox"><video controls preload="none" playsinline poster="assets/ep01-agnes.jpg" src="assets/ep01-agnes.mp4"></video></div><figcaption>Episódio 1 · cenas-chave no Agnes (grátis)</figcaption></figure>
     <figure class="short"><div class="vbox"><video controls preload="none" playsinline poster="assets/ep01-kling.jpg" src="assets/ep01-kling.mp4"></video></div><figcaption>Episódio 1 · cenas-chave no Kling</figcaption></figure>
+  </div>
+
+  <div class="semexe">
+    <p class="kicker-s">O que se mexe no piloto</p>
+    <h3>A mesma cena-chave, de três jeitos</h3>
+    <div class="videos tres-v">
+      <figure class="short"><div class="vbox"><img src="assets/clipe-imagem.jpg" alt="" loading="lazy"></div><figcaption>Imagem do Agnes<span>O ponto de partida. Nos outros planos, a câmera se move sobre ela.</span></figcaption></figure>
+      <figure class="short"><div class="vbox"><video autoplay muted loop playsinline preload="none" poster="assets/clipe-agnes.jpg" src="assets/clipe-agnes.mp4"></video></div><figcaption>Animada no Agnes<span>Vídeo de IA de 5 s, grátis.</span></figcaption></figure>
+      <figure class="short"><div class="vbox"><video autoplay muted loop playsinline preload="none" poster="assets/clipe-kling.jpg" src="assets/clipe-kling.mp4"></video></div><figcaption>Animada no Kling<span>Vídeo de IA de 5 s, 30 créditos.</span></figcaption></figure>
+    </div>
+    <ul class="semexe-l">
+      <li><b>Câmera em movimento, em cerca de 116 dos 128 planos.</b> A imagem do Agnes fica parada e um programa aproxima, afasta, faz panorâmica ou treme a "câmera". Ninguém se mexe dentro da imagem. É grátis e o rosto nunca muda.</li>
+      <li><b>Vídeo de IA de verdade, em 6 cenas-chave.</b> Só o plano de reação no fim dessas cenas, sem ninguém falando, vira animação: a cuidadora vira o rosto, o patriarca sorri, o neto olha o relógio. Foram 6 clipes de 5 s no Agnes e os mesmos 6 no Kling.</li>
+      <li><b>Por que só nas reações:</b> as falas são dubladas com a voz de cada personagem. Um vídeo de IA com a boca mexendo não bateria com essa voz.</li>
+      <li><b>Três versões do mesmo filme, de 8 min 07 s cada:</b> só câmera em movimento, com as reações animadas no Agnes e com elas animadas no Kling. Nos episódios acima, a primeira cena-chave animada aparece por volta de 0:43.</li>
+      <li>Os vídeos desta página são prévias em resolução reduzida; o filme sai em 1080 × 1920.</li>
+    </ul>
   </div>
   <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
 </div></section>

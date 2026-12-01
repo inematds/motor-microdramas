@@ -344,3 +344,13 @@
   .manchete{font-size:clamp(1.7rem,3.6vw,2.5rem)}
   .hero .f2{align-self:start}
   @media (max-width:900px){.manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}}
+  /* o que se mexe no piloto */
+  .semexe{margin-top:44px;max-width:860px}
+  .semexe h3{font-size:1.3rem;font-weight:800;margin-bottom:6px}
+  .semexe .short figcaption span{display:block;font:400 .88rem/1.4 Inter,sans-serif;color:var(--mut);margin-top:4px}
+  .semexe .vbox img{width:100%;height:100%;object-fit:cover;display:block}
+  .semexe-l{margin:22px 0 0;padding-left:1.2em;display:grid;gap:10px;max-width:52em}
+  .semexe-l b{font-family:Sora,sans-serif;font-weight:600}
+  .tres-v{grid-template-columns:repeat(3,minmax(0,220px))}
+  @media (max-width:480px){.tres-v{grid-template-columns:1fr 1fr}}
+  .semexe .kicker-s{text-align:left}

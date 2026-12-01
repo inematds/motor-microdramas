@@ -31,6 +31,8 @@ Open Claude Code in a new folder and paste:
 
 The pilot "O Patriarca Pisca" ("The Patriarch Blinks"; 8 min, 4 episodes, Agnes and Kling versions) is in the guide.
 
+**What moves in the pilot.** In about 116 of the 128 shots, the Agnes image stays still and a program moves the camera (zoom in, pull out, pan, shake): free, and the face does not change. Real AI video only in the 6 key scenes, on the reaction shot with no dialogue (5 s each): 6 clips on Agnes (free) and the same 6 on Kling (180 credits). Only the reactions, because the lines are dubbed and an animated mouth would not match the voice. The same film comes out in three versions: camera only, Agnes and Kling.
+
 ---
 
 ## Based on

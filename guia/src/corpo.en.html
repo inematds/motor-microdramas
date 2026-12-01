@@ -33,7 +33,7 @@
     <ul class="fatos">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free and open kit. No coding needed: you paste a request into your AI.</span></li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free images and animation on Agnes, an AI site; Kling, another video generator, is optional and paid.</span></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Needs Claude with Claude Code (Pro plan, US$ 20 a month) and a Linux computer. It does not run on a phone.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Needs Claude with Claude Code (Pro plan, US$ 20 a month) and a Linux computer with an NVIDIA card. It does not run on a phone.</span></li>
     </ul>
   </div>
   <figure class="f1"><img src="../assets/hero.jpg" alt="An old projector pulls a strip of film with soap opera scenes" width="1100" height="733"></figure>
@@ -49,7 +49,7 @@
     <li><b>the scene engine</b>: turns each scene into camera shots;</li>
     <li><b>the production engine</b>: images, voices, animation, subtitles, film and episodes.</li>
   </ul>
-  <p class="mut">The narrative memory is a set of files recording who knows each secret and what has already happened. It is what lets the story grow from 5 to 60 minutes without losing the thread.</p>
+  <p class="mut">The narrative memory is a set of files recording who knows each secret and what has already happened. It is what lets the story grow to 15, 30 or 60 minutes without losing the thread.</p>
 
   <p class="ref-pdf"><span>The reference</span> The project was born from this architecture document: the story formula, the engine's 8 steps and the narrative memory. <a href="../assets/motor_microdrama.pdf" download>Download the PDF (in Portuguese) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></a></p>
 </div></div></section>
@@ -266,7 +266,7 @@
       <ul class="lista sim">
         <li><div><strong>A Claude subscription, with Claude Code.</strong><span>It is what writes the story and directs the scenes. The Pro plan costs US$ 20 a month billed monthly and already includes Claude Code (<a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a>, checked on 12/01/2026).</span></div></li>
         <li><div><strong>A free Agnes key.</strong><span>It is the password that unlocks the free images and animation. You create it at <a href="https://agnes-ai.com/campaign" target="_blank" rel="noopener">agnes-ai.com/campaign</a> and your AI stores it in the right place.</span></div></li>
-        <li><div><strong>A Linux computer, ideally with an NVIDIA graphics card.</strong><span>Linux is the computer's operating system, instead of Windows; the NVIDIA card is the part that generates the voices quickly. That is where the pilot ran. The voices came from inemavox, INEMA's voice generator, which needs that card. Without it, your AI has to adapt the voice part to another generator before producing.</span></div></li>
+        <li><div><strong>A Linux computer with an NVIDIA graphics card.</strong><span>Linux is the computer's operating system, instead of Windows; the NVIDIA card is the part that generates the voices quickly. That is where the pilot ran. The voices come from <a href="https://github.com/inematds/inemavox" target="_blank" rel="noopener">inemavox</a>, INEMA's free and open voice generator, which your AI installs and which needs that card. Without the card, your AI has to switch the voice part to another generator before producing.</span></div></li>
         <li><div><strong>For Kling, your own account there.</strong><span>Optional. It shows the price and only spends after your OK.</span></div></li>
       </ul>
     </div>
@@ -313,6 +313,23 @@
   <div class="videos">
     <figure class="short"><div class="vbox"><video controls preload="none" playsinline poster="../assets/ep01-agnes.jpg" src="../assets/ep01-agnes.mp4"></video></div><figcaption>Episode 1 · key scenes on Agnes (free)</figcaption></figure>
     <figure class="short"><div class="vbox"><video controls preload="none" playsinline poster="../assets/ep01-kling.jpg" src="../assets/ep01-kling.mp4"></video></div><figcaption>Episode 1 · key scenes on Kling</figcaption></figure>
+  </div>
+
+  <div class="semexe">
+    <p class="kicker-s">What moves in the pilot</p>
+    <h3>The same key scene, three ways</h3>
+    <div class="videos tres-v">
+      <figure class="short"><div class="vbox"><img src="../assets/clipe-imagem.jpg" alt="" loading="lazy"></div><figcaption>Agnes image<span>The starting point. In the other shots, the camera moves over it.</span></figcaption></figure>
+      <figure class="short"><div class="vbox"><video autoplay muted loop playsinline preload="none" poster="../assets/clipe-agnes.jpg" src="../assets/clipe-agnes.mp4"></video></div><figcaption>Animated on Agnes<span>5-second AI video, free.</span></figcaption></figure>
+      <figure class="short"><div class="vbox"><video autoplay muted loop playsinline preload="none" poster="../assets/clipe-kling.jpg" src="../assets/clipe-kling.mp4"></video></div><figcaption>Animated on Kling<span>5-second AI video, 30 credits.</span></figcaption></figure>
+    </div>
+    <ul class="semexe-l">
+      <li><b>Camera motion, in about 116 of the 128 shots.</b> The Agnes image stays still and a program zooms in, pulls out, pans or shakes the "camera". Nobody moves inside the image. It is free and the face never changes.</li>
+      <li><b>Real AI video, in 6 key scenes.</b> Only the reaction shot at the end of those scenes, with nobody speaking, becomes animation: the caregiver turns her face, the patriarch smiles, the grandson checks his watch. That was 6 five-second clips on Agnes and the same 6 on Kling.</li>
+      <li><b>Why only the reactions:</b> the lines are dubbed with each character's voice. An AI video with a moving mouth would not match that voice.</li>
+      <li><b>Three versions of the same film, 8 min 07 s each:</b> camera motion only, with the reactions animated on Agnes, and with them animated on Kling. In the episodes above, the first animated key scene shows up around 0:43.</li>
+      <li>The videos on this page are reduced-resolution previews; the film comes out at 1080 × 1920.</li>
+    </ul>
   </div>
   <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
 </div></section>

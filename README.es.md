@@ -30,6 +30,8 @@ Abre Claude Code en una carpeta nueva y pega:
 
 El piloto "O Patriarca Pisca" (8 min, 4 episodios, versiones Agnes y Kling) está en la guía.
 
+**Qué se mueve en el piloto.** En unos 116 de los 128 planos, la imagen de Agnes queda quieta y un programa mueve la cámara (acerca, aleja, paneo, sacudida): gratis y el rostro no cambia. Video de IA de verdad solo en las 6 escenas clave, en el plano de reacción sin diálogo (5 s cada uno): 6 clips en Agnes (gratis) y los mismos 6 en Kling (180 créditos). Solo en las reacciones, porque los diálogos están doblados y una boca animada no coincidiría con la voz. La misma película sale en tres versiones: solo cámara, Agnes y Kling.
+
 ---
 
 ## Basado en
