@@ -90,7 +90,7 @@ inemavox (TTS local de INEMA, tarjeta NVIDIA) en `config.yaml › vozes.url` (po
 la CLI `kling` con sesión iniciada (`kling login`). Esta versión corre en el entorno INEMA; ajusta las rutas para otra máquina.
 
 ```bash
-python3 -m pytest tests -q          # 6 pruebas, sin red y sin GPU
+python3 -m pytest tests -q          # 7 pruebas, sin red y sin GPU
 python3 motor.py premissas --n 3
 ```
 

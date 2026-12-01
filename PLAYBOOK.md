@@ -189,7 +189,7 @@ Conferência: `ffprobe -v error -show_entries stream=width,height -of csv=p=0 ~/
 Objetivo: provar segredos, regra do mudo, retomada, refazer uma cena só, episódios pensamento ≠ fala e estado.json com várias threads, sem rede.
 
 ```bash
-python3 -m pytest tests -q        # → 6 passed
+python3 -m pytest tests -q        # → 7 passed
 ```
 
 ## 5. Agendamento e monitoramento

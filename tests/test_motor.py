@@ -132,3 +132,10 @@ def test_estado_aguenta_threads(mundo):
     with ThreadPoolExecutor(8) as ex:
         list(ex.map(lambda i: m.estado_cena(i, 'vozes', 'ok'), range(40)))
     assert len(m.estado()['cenas']) == 40
+
+
+def test_instalacao_nova_tem_todas_as_vozes():
+    """Numa máquina nova só existem as refs que `motor.py vozes` cria (Edge): todo papel tem de apontar para uma delas."""
+    c = base.cfg()['vozes']
+    faltam = [p for p, ref in c['papeis'].items() if ref not in c['edge']]
+    assert not faltam, f'papéis sem ref criável: {faltam}'

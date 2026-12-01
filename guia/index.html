@@ -401,7 +401,7 @@
     <ul class="fatos">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Kit grátis e aberto. Sem saber programar: você cola um pedido na sua IA.</span></li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Imagem e animação grátis no Agnes, um site de IA; o Kling, outro gerador de vídeo, é opcional e pago.</span></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Medido no piloto: 8 minutos de filme, 4 episódios e 128 imagens com os mesmos rostos.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Precisa do Claude com o Claude Code (plano Pro, US$ 20 por mês) e de um computador com Linux. Não roda no celular.</span></li>
     </ul>
   </div>
   <figure class="f1"><img src="assets/hero.jpg" alt="Um projetor antigo puxa uma fita de filme com cenas de novela" width="1100" height="733"></figure>
@@ -632,9 +632,9 @@
     <div class="bloco">
       <h3>Você precisa de</h3>
       <ul class="lista sim">
-        <li><div><strong>A assinatura do Claude, com o Claude Code.</strong><span>É ele que escreve a história e dirige as cenas.</span></div></li>
+        <li><div><strong>A assinatura do Claude, com o Claude Code.</strong><span>É ele que escreve a história e dirige as cenas. O plano Pro custa US$ 20 por mês na cobrança mensal e já inclui o Claude Code (<a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a>, conferido em 01/12/2026).</span></div></li>
         <li><div><strong>Uma chave gratuita do Agnes.</strong><span>É a senha que libera as imagens e a animação grátis. Você cria em <a href="https://agnes-ai.com/campaign" target="_blank" rel="noopener">agnes-ai.com/campaign</a> e a sua IA guarda no lugar certo.</span></div></li>
-        <li><div><strong>Um computador com Linux, de preferência com placa de vídeo NVIDIA.</strong><span>Foi onde o piloto rodou. As vozes saíram do inemavox, o gerador de voz da INEMA, que precisa dessa placa. Sem ele, a sua IA tem de adaptar a parte das vozes para outro gerador antes de produzir.</span></div></li>
+        <li><div><strong>Um computador com Linux, de preferência com placa de vídeo NVIDIA.</strong><span>Linux é o sistema do computador, no lugar do Windows; a placa NVIDIA é a peça que gera as vozes rápido. Foi onde o piloto rodou. As vozes saíram do inemavox, o gerador de voz da INEMA, que precisa dessa placa. Sem ele, a sua IA tem de adaptar a parte das vozes para outro gerador antes de produzir.</span></div></li>
         <li><div><strong>Para o Kling, a sua conta dele.</strong><span>Opcional. Ele mostra o preço e só gasta depois do seu OK.</span></div></li>
       </ul>
     </div>
@@ -670,7 +670,7 @@
   <div class="cartoes3">
     <div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Assista ao piloto logo abaixo e veja os fluxos animados dos três motores acima. Não há versão online: o motor roda no seu computador.</p></div>
     <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é um programa pequeno, que a sua IA prepara. O código fica no GitHub, em <a href="https://github.com/inematds/motor-microdramas" target="_blank" rel="noopener">github.com/inematds/motor-microdramas</a>.</p></div>
-    <div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos de cada passo, a memória narrativa arquivo por arquivo e os testes estão no <a href="https://github.com/inematds/motor-microdramas#readme" target="_blank" rel="noopener">README</a>. Para construir do zero, o <a href="https://github.com/inematds/motor-microdramas/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos de cada passo, a memória narrativa arquivo por arquivo e os testes estão no <a href="https://github.com/inematds/motor-microdramas#readme" target="_blank" rel="noopener">manual técnico (README)</a>. Para construir do zero, o <a href="https://github.com/inematds/motor-microdramas/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -692,7 +692,7 @@
     <div class="numero"><b>8 min</b><span>de filme em 14 cenas, cortado em 4 episódios de 1 min 46 s a 2 min 30 s.</span></div>
     <div class="numero"><b>128</b><span>imagens geradas com os retratos de referência, uma por fala e pensamento, mais as de abertura e de reação de cada cena.</span></div>
     <div class="numero"><b>180</b><span>créditos do Kling para animar 6 cenas-chave. O Agnes animou as mesmas de graça.</span></div>
-    <div class="numero"><b>6 de 6</b><span>testes automáticos passam sem internet e sem placa de vídeo.</span></div>
+    <div class="numero"><b>7 de 7</b><span>testes automáticos passam sem internet e sem placa de vídeo.</span></div>
   </div>
   <p class="sub">Medido em 30/11/2026 num computador Linux com placa de vídeo NVIDIA. Imagens, 102 falas e 12 animações: cerca de 45 minutos. Render das três versões do filme (só câmera em movimento, Agnes e Kling): 17 minutos. O piloto saiu com 8 minutos, não com os 5 planejados: a IA escreveu falas demais por cena, e o motor passou a limitar as falas pela duração da cena.</p>
 </div></section>
@@ -702,7 +702,7 @@
   <h2>Perguntas antes de começar</h2>
   <div class="faq">
     <details><summary>Preciso programar?</summary><p>Não. Você cola o pedido e a sua IA prepara o motor. Você escolhe a premissa, confere os rostos e diz sim.</p></details>
-    <details><summary>Custa alguma coisa?</summary><p>O kit é grátis e aberto. A história usa a sua assinatura do Claude. Imagens e animação no Agnes são grátis. O Kling é opcional e gasta os créditos da sua conta, sempre depois de mostrar o preço.</p></details>
+    <details><summary>Custa alguma coisa?</summary><p>O kit é grátis e aberto. A história usa a sua assinatura do Claude (plano Pro: US$ 20 por mês). Imagens e animação no Agnes são grátis. O Kling é opcional e gasta os créditos da sua conta, sempre depois de mostrar o preço.</p></details>
     <details><summary>A história é copiada de alguma novela?</summary><p>Não. O motor reproduz a estrutura do gênero (protagonista subestimada, segredo, vilão que escala), mas cria personagens, nomes e universo novos a cada premissa.</p></details>
     <details><summary>Dá para fazer histórias mais longas?</summary><p>Sim. O piloto tem 8 minutos. Como cada cena lê a memória, a mesma história pode crescer para 15, 30 ou 60 minutos sem a IA precisar lembrar de tudo de uma vez.</p></details>
     <details><summary>Posso trocar o gerador de imagem ou de voz?</summary><p>Quem anima as cenas já se troca numa linha da configuração: só câmera, Agnes ou Kling. O gerador de imagem e o de voz ficam isolados num arquivo cada; trocar por outro serviço é a sua IA adaptar esse arquivo. A história e as cenas não mudam.</p></details>

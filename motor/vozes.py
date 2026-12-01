@@ -60,8 +60,14 @@ def criar_refs(forcar=False):
         if dest.exists() and not forcar:
             continue
         mp3 = REFS_NOVAS / f'{nome}.mp3'
-        subprocess.run(EDGE + ['--voice', e['voz'], f'--pitch={e["pitch"]}', f'--rate={e["rate"]}',
-                        '--text', AMOSTRA, '--write-media', str(mp3)], check=True, capture_output=True)
+        for t in range(3):   # o serviço do Edge falha de vez em quando (medido 01/12/2026): tenta de novo
+            r = subprocess.run(EDGE + ['--voice', e['voz'], f'--pitch={e["pitch"]}', f'--rate={e["rate"]}',
+                                       '--text', AMOSTRA, '--write-media', str(mp3)], capture_output=True)
+            if r.returncode == 0 and mp3.exists():
+                break
+            time.sleep(5 * (t + 1))
+        else:
+            raise RuntimeError(f'edge-tts falhou 3 vezes para {nome}: {r.stderr.decode()[-200:]}')
         subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(mp3), '-t', '10', '-ac', '1', '-ar', '24000',
                         '-af', 'loudnorm=I=-20:TP=-2', str(dest)], check=True)
         mp3.unlink()

@@ -7,13 +7,16 @@ from . import diretor, producao, render, story, verificar
 from .base import cfg, log, saida
 from .memoria import Memoria
 
-INEMAVOX = Path('~/projetos/inemavox').expanduser()
 
 
 def trilha(hid, busca):
     """Música pelo inemavox (regra do Nei). O musica_v1.py não lê o .env sozinho: quem chama exporta.
     Sem chave do Pixabay nesta máquina → --prefer freesound."""
     import os
+    INEMAVOX = Path(cfg().get('trilha', {}).get('inemavox_dir', '~/projetos/inemavox')).expanduser()
+    if not (INEMAVOX / 'musica_v1.py').exists():
+        log(f'trilha: {INEMAVOX}/musica_v1.py não existe; ponha um .mp3 em {saida(hid) / "trilha"} ou siga sem trilha', hid)
+        return []
     dest = saida(hid) / 'trilha'
     dest.mkdir(exist_ok=True)
     env = dict(os.environ)
