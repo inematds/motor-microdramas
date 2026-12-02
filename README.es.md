@@ -62,6 +62,22 @@ El proyecto nació del documento de arquitectura **[Motor de microdramas (PDF)](
 Reanudación: `python3 motor.py tudo <hid>` continúa desde el primer paso pendiente (`historias/<hid>/estado.json`);
 todo lo que ya existe se omite, así que una caída solo cuesta el elemento en curso.
 
+### Modo estudio (después del paso 12): elegir, anotar y rehacer solo lo que hace falta
+
+Panel local para dirigir la historia plano a plano. Usa solo los motores anteriores (Agnes, chatterbox local): nada de pago, ningún modelo nuevo.
+
+| # | Paso | Comando | Quién |
+|---|---|---|---|
+| 15 | Abrir el panel: historias, episodios, reparto, cada plano con sus versiones, diálogos con los tonos, cola, tarjeta gráfica y memoria (se instala como app desde el navegador) | `python3 motor.py painel` → http://127.0.0.1:8790 | 🧠 |
+| 16 | Versiones: +2 imágenes de un plano, +2 animaciones de un plano que se anima, el mismo diálogo en 2 tonos (educada, contida, intensa…) | botones del panel, o `motor.py estudio <hid> takes c07p03` · `video c07p03` · `vozes c07f02 --modos educada,contida` | ⚙️ |
+| 17 | Elegir la versión (la anterior queda guardada en `takes/`), aprobar el plano, escribir la nota del director ("más oscuro", "conteniendo el llanto") | clic en el panel, o `motor.py estudio <hid> escolher c07p03 img-2.png` · `nota c07p03 "…"` · `aprovar c07p03` | 🧠 |
+| 18 | Rehacer solo lo que tiene nota (la nota reescribe el prompt a través de la firma; en el diálogo se convierte en el tono) | `motor.py estudio <hid> notas` | ⚙️ |
+| 19 | Cola de la noche: versiones de los planos aprobados (o de todos), animaciones y notas, un ítem por vez, progreso en el panel | `motor.py estudio <hid> noite` (míralo antes con `--seco`) | ⚙️ |
+| 20 | Renderizar solo las escenas que tuvieron una elección nueva | `motor.py estudio <hid> render` | ⚙️ |
+
+Archivos del estudio, en `~/projetos/output/motor-microdramas/<hid>/`: `takes/<plano|fala>/` (versiones; `img-0.png` y `voz-original.wav` son las que ya existían) y `estudio.json` (elecciones, notas, aprobaciones, escenas por renderizar, cola).
+En la máquina INEMA, la cola de la noche entra en el turno de la tarjeta gráfica: `~/projetos/wifi/scripts/fila-vaga gpu microdrama-noite -- python3 motor.py estudio <hid> noite`.
+
 ## Arquitectura
 
 ```
@@ -92,7 +108,7 @@ inemavox (TTS local de INEMA, tarjeta NVIDIA) en `config.yaml › vozes.url` (po
 la CLI `kling` con sesión iniciada (`kling login`). Esta versión corre en el entorno INEMA; ajusta las rutas para otra máquina.
 
 ```bash
-python3 -m pytest tests -q          # 7 pruebas, sin red y sin GPU
+python3 -m pytest tests -q          # 14 pruebas, sin red y sin GPU
 python3 motor.py premissas --n 3
 ```
 

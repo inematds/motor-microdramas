@@ -63,6 +63,22 @@ The project grew out of the architecture document **[Microdrama engine (PDF)](gu
 Resuming: `python3 motor.py tudo <hid>` continues from the first pending step (`historias/<hid>/estado.json`);
 everything that already exists is skipped, so a crash only costs the item in progress.
 
+### Studio mode (after step 12): pick, annotate and redo only what's needed
+
+A local panel for directing the story shot by shot. It uses only the engines above (Agnes, local chatterbox): nothing paid, no new model.
+
+| # | Step | Command | Who |
+|---|---|---|---|
+| 15 | Open the panel: stories, episodes, cast, each shot with its versions, lines with their tones, queue, GPU and memory (installs as an app through the browser) | `python3 motor.py painel` → http://127.0.0.1:8790 | 🧠 |
+| 16 | Versions: +2 images of a shot, +2 animations of a shot that animates, the same line in 2 tones (polite, restrained, intense…) | panel buttons, or `motor.py estudio <hid> takes c07p03` · `video c07p03` · `vozes c07f02 --modos educada,contida` | ⚙️ |
+| 17 | Pick the version (the old one is kept in `takes/`), approve the shot, write the director's note ("darker", "holding back tears") | click in the panel, or `motor.py estudio <hid> escolher c07p03 img-2.png` · `nota c07p03 "…"` · `aprovar c07p03` | 🧠 |
+| 18 | Redo only what has a note (the note rewrites the prompt through the subscription; for a line it becomes the tone) | `motor.py estudio <hid> notas` | ⚙️ |
+| 19 | Night queue: versions of the approved shots (or of all of them), animations and notes, one item at a time, progress in the panel | `motor.py estudio <hid> noite` (preview first with `--seco`) | ⚙️ |
+| 20 | Render only the scenes that had a new choice | `motor.py estudio <hid> render` | ⚙️ |
+
+Studio files, in `~/projetos/output/motor-microdramas/<hid>/`: `takes/<shot|line>/` (versions; `img-0.png` and `voz-original.wav` are the ones that already existed) and `estudio.json` (choices, notes, approvals, scenes to render, queue).
+On the INEMA machine, the night queue takes the GPU slot: `~/projetos/wifi/scripts/fila-vaga gpu microdrama-noite -- python3 motor.py estudio <hid> noite`.
+
 ## Architecture
 
 ```
@@ -93,7 +109,7 @@ inemavox (INEMA local TTS, NVIDIA card) at `config.yaml › vozes.url` (default 
 the `kling` CLI logged in (`kling login`). This version runs in the INEMA environment; adjust the paths for another machine.
 
 ```bash
-python3 -m pytest tests -q          # 7 tests, no network and no GPU
+python3 -m pytest tests -q          # 14 tests, no network and no GPU
 python3 motor.py premissas --n 3
 ```
 

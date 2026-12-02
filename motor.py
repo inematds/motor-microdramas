@@ -19,6 +19,18 @@ refeito sozinho. A produção e o render não dependem da sessão da LLM.
   python3 motor.py refazer <hid> --cena N                 refaz uma cena (direção→produção→render)
   python3 motor.py tudo <hid>                             retoma de onde parou (estado.json)
   python3 motor.py status <hid>
+
+Modo estúdio (versões, escolha, notas, fila da noite; só os motores já em uso, nada pago):
+  python3 motor.py painel [--porta 8790]                  painel em http://127.0.0.1:8790 (instala como app)
+  python3 motor.py estudio <hid> takes <plano> [--n 2]    versões novas da imagem (Agnes)
+  python3 motor.py estudio <hid> video <plano> [--n 2]    versões de animação (Agnes) de um plano `animar`
+  python3 motor.py estudio <hid> vozes <fala> [--modos educada,contida]   a mesma fala em tons diferentes
+  python3 motor.py estudio <hid> escolher <alvo> <versão> põe a versão no filme (marca a cena para renderizar)
+  python3 motor.py estudio <hid> nota <alvo> "texto"      nota do diretor ("" apaga)
+  python3 motor.py estudio <hid> aprovar <plano> [--nao]
+  python3 motor.py estudio <hid> notas                    refaz só o que tem nota aberta
+  python3 motor.py estudio <hid> noite [--seco]           fila da noite: versões + vídeos + notas, uma por vez
+  python3 motor.py estudio <hid> render                   renderiza só as cenas com escolha nova
 """
 import argparse, json, sys
 
@@ -47,7 +59,41 @@ def main(argv=None):
     p.add_argument('--aprovado'); p.add_argument('--seco', action='store_true')
     p = sub.add_parser('refazer'); p.add_argument('hid'); p.add_argument('--cena', type=int, required=True)
     p.add_argument('--video'); p.add_argument('--aprovado')
+    p = sub.add_parser('painel'); p.add_argument('--porta', type=int, default=8790)
+    p = sub.add_parser('estudio'); p.add_argument('hid')
+    p.add_argument('acao', choices=['takes', 'video', 'vozes', 'escolher', 'nota', 'aprovar', 'notas', 'noite', 'render',
+                                    'pendentes'])
+    p.add_argument('args', nargs='*'); p.add_argument('--n', type=int, default=2)
+    p.add_argument('--modos', default='educada,contida'); p.add_argument('--seco', action='store_true')
+    p.add_argument('--nao', action='store_true'); p.add_argument('--variantes', default='camera')
     a = ap.parse_args(argv)
+
+    if a.cmd == 'painel':
+        from motor import painel
+        painel.servir(a.porta); return 0
+    if a.cmd == 'estudio':
+        from motor import estudio as e
+        x = a.args
+        if a.acao == 'takes':
+            print(e.takes_imagem(a.hid, x[0], a.n))
+        elif a.acao == 'video':
+            print(e.takes_video(a.hid, x[0], a.n))
+        elif a.acao == 'vozes':
+            print(e.takes_voz(a.hid, x[0], a.modos.split(',')))
+        elif a.acao == 'escolher':
+            print(e.escolher(a.hid, x[0], x[1]))
+        elif a.acao == 'nota':
+            e.anotar(a.hid, x[0], x[1] if len(x) > 1 else '')
+        elif a.acao == 'aprovar':
+            e.aprovar(a.hid, x[0], not a.nao)
+        elif a.acao == 'notas':
+            print(e.refazer_notas(a.hid))
+        elif a.acao in ('noite', 'pendentes'):
+            r = e.noite(a.hid, a.n, seco=a.seco or a.acao == 'pendentes')
+            print(json.dumps(r, ensure_ascii=False, indent=1))
+        elif a.acao == 'render':
+            print(json.dumps(e.renderizar_sujas(a.hid, a.variantes.split(',')), ensure_ascii=False, indent=1))
+        return 0
 
     if a.cmd == 'premissas':
         for x in story.premissas(a.n, a.tema):

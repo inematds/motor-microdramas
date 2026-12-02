@@ -27,6 +27,17 @@ python3 motor.py refazer <hid> --cena N     # só aquela cena
 python3 motor.py tudo <hid>                 # retoma de onde parou
 ```
 
+## Modo estúdio (motor/estudio.py + motor/painel.py)
+```
+python3 motor.py painel                                  # http://127.0.0.1:8790
+python3 motor.py estudio <hid> takes|video <plano> [--n 2]
+python3 motor.py estudio <hid> vozes <fala> --modos educada,contida
+python3 motor.py estudio <hid> escolher <alvo> <versão> | nota <alvo> "…" | aprovar <plano>
+python3 motor.py estudio <hid> notas | noite [--seco] | render
+```
+Versão nova nunca apaga a antiga (`takes/`); escolher copia para `imagens/`, `clipes/` ou `vozes/` e marca a cena
+para `render`. O Kling não entra no estúdio (continua só no `produzir --aprovado`). Nenhum modelo local novo.
+
 ## Portões (pare e pergunte)
 - Escolha da premissa.
 - Retratos dos personagens (rosto errado aqui = filme todo errado).

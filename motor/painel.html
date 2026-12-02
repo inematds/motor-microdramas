@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estúdio de microdramas</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icone.svg">
+<meta name="theme-color" content="#0c0c10">
+<style>
+:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--ok:#10B981;--err:#EF4444}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;margin:0}
+button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);padding:6px 12px}
+button.pri{background:var(--amb);color:#1a1206;border-color:var(--amb);font-weight:700}
+button:disabled{opacity:.45;cursor:default}
+select,textarea{font:inherit;background:var(--bg);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:6px}
+header{position:sticky;top:0;z-index:5;display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:12px 20px;background:var(--bg2);border-bottom:1px solid var(--line)}
+header h1{font-size:18px}header h1 b{color:var(--amb)}
+.chip{font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.chip.on{color:var(--amb);border-color:var(--amb)}
+.wrap{display:grid;grid-template-columns:240px 1fr;min-height:calc(100vh - 58px)}
+nav{border-right:1px solid var(--line);padding:14px}
+nav a{display:block;padding:8px 10px;border-radius:8px;color:var(--txt);text-decoration:none;margin-bottom:4px}
+nav a.on{background:var(--card);outline:1px solid var(--amb)}
+nav small{display:block;color:var(--mut);font-size:12px}
+main{padding:18px 22px;min-width:0}
+.abas{display:flex;gap:6px;margin:14px 0}
+.abas button.on{border-color:var(--amb);color:var(--amb)}
+.acoes{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px}
+.ep{margin:22px 0 8px;color:var(--amb);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.cena{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px}
+.cena .cab{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px}
+.cena .cab span{color:var(--mut);font-size:13px}
+.suja{color:var(--amb)!important}
+.planos{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.plano{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.plano.aprovado{border-color:var(--ok)}
+.plano .tit{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut)}
+.plano .tit span{text-align:right}
+.plano .tit b{color:var(--txt)}
+.foto{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;background:#000}
+.takes{display:flex;gap:6px;flex-wrap:wrap}
+.takes img,.takes video{width:52px;aspect-ratio:9/16;object-fit:cover;border-radius:6px;border:2px solid transparent;cursor:pointer;background:#000}
+.takes .esc{border-color:var(--amb)}
+.fala{font-size:14px;border-top:1px solid var(--line);padding-top:8px}
+.fala q{display:block;margin-bottom:6px}
+.fala .pensa{color:var(--amb);font-style:italic}
+audio{width:100%;height:32px}
+.tom{display:flex;gap:6px;align-items:center;font-size:13px;margin-top:4px}
+.tom audio{flex:1}
+textarea{width:100%;min-height:44px;resize:vertical;font-size:13px}
+.nota-aberta{border-color:var(--amb)}
+.linha{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.elenco{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.elenco figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px}
+.elenco img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px}
+figcaption{font-size:13px;color:var(--mut);margin-top:6px}figcaption b{color:var(--txt);display:block}
+.filmes{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.filmes video{width:100%;aspect-ratio:9/16;background:#000;border-radius:10px}
+.barra{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0}
+.barra i{display:block;height:100%;background:var(--amb)}
+#aviso{position:fixed;bottom:16px;right:16px;max-width:420px;background:var(--card);border:1px solid var(--amb);border-radius:12px;padding:10px 14px;display:none}
+.vazio{color:var(--mut);padding:30px 0}
+@media (max-width:760px){.wrap{grid-template-columns:1fr}nav{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Estúdio de <b>microdramas</b></h1>
+  <span class="chip" id="gpu">placa: …</span>
+  <span class="chip" id="mem">memória: …</span>
+  <span class="chip" id="tarefa">nenhuma tarefa</span>
+</header>
+<div class="wrap">
+  <nav id="lista"></nav>
+  <main id="main"><p class="vazio">Escolha uma história.</p></main>
+</div>
+<div id="aviso"></div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let H = null, hid = null, aba = 'planos', rodando = false, nomes = {};
+
+function aviso(t){ const a=$('#aviso'); a.textContent=t; a.style.display='block'; clearTimeout(a._t); a._t=setTimeout(()=>a.style.display='none',5000); }
+async function api(url, corpo){
+  const r = await fetch(url, corpo ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(corpo)} : {});
+  const j = await r.json(); if(!r.ok) throw new Error(j.erro || r.status); return j;
+}
+async function lista(){
+  const hs = await api('/api/historias');
+  $('#lista').innerHTML = hs.map(h=>`<a href="#${esc(h.hid)}" class="${h.hid===hid?'on':''}">${esc(h.titulo)}<small>${esc(h.hid)}</small></a>`).join('') || '<p class="vazio">Nenhuma história ainda.</p>';
+  if(!hid && hs.length) { location.hash = hs[0].hid; }
+}
+async function carrega(){
+  if(!hid) return;
+  H = await api('/api/h/'+encodeURIComponent(hid));
+  desenha();
+}
+function desenha(){
+  const p = H.premissa || {};
+  const f = H.fila || {};
+  let h = `<h2>${esc(p.titulo||hid)}</h2><p style="color:var(--mut);margin:4px 0 0">${esc(p.gancho||'')}</p>
+  <div class="abas">${['planos','elenco','episódios','fila'].map(a=>`<button class="${a===aba?'on':''}" onclick="aba='${a}';desenha()">${a[0].toUpperCase()+a.slice(1)}</button>`).join('')}</div>
+  <div class="acoes">
+    <button onclick="rodar('notas')" ${rodando||!H.notas_abertas?'disabled':''}>Refazer o que tem nota (${H.notas_abertas})</button>
+    <button onclick="rodar('noite')" ${rodando||!H.pendentes?'disabled':''}>Fila da noite (${H.pendentes} itens)</button>
+    <button class="pri" onclick="rodar('render')" ${rodando||!H.sujas.length?'disabled':''}>Renderizar cenas alteradas (${H.sujas.length})</button>
+  </div>`;
+  if(aba==='planos') h += planos();
+  if(aba==='elenco') h += elenco();
+  if(aba==='episódios') h += episodios();
+  if(aba==='fila') h += fila(f);
+  $('#main').innerHTML = h;
+}
+function planos(){
+  let h = '';
+  nomes = Object.fromEntries(H.personagens.map(p=>[p.id,p.nome.split(' ')[0]]));
+  const ep = {}; H.episodios.forEach((g,i)=>g.forEach(n=>ep[n]=i+1));
+  let ultimo = 0;
+  for(const c of H.cenas){
+    if(ep[c.cena]!==ultimo){ ultimo=ep[c.cena]; h += `<div class="ep">Episódio ${ultimo}</div>`; }
+    h += `<section class="cena"><div class="cab"><h3>Cena ${c.cena}</h3><span>${esc(c.local)}</span>${c.chave?'<span>· cena-chave</span>':''}${c.suja?'<span class="suja">· escolha nova, falta renderizar</span>':''}<span style="flex-basis:100%">${esc(c.objetivo)}</span></div><div class="planos">`;
+    for(const p of c.planos) h += plano(p);
+    h += '</div></section>';
+  }
+  return h || '<p class="vazio">Sem cenas dirigidas ainda (motor.py dirigir).</p>';
+}
+function plano(p){
+  const atual = p.escolhido || 'img-0.png';
+  const ts = p.takes.filter(t=>t.nome.startsWith('img-')).map(t=>`<img src="${t.url}" title="${esc(t.nome)}" class="${t.nome===atual?'esc':''}" onclick="escolher('${p.id}','${esc(t.nome)}')">`).join('');
+  const vs = p.takes.filter(t=>t.nome.startsWith('vid-')).map(t=>`<video src="${t.url}" muted loop onmouseenter="this.play()" onmouseleave="this.pause()" title="${esc(t.nome)}" class="${t.nome===p.video?'esc':''}" onclick="escolher('${p.id}','${esc(t.nome)}')"></video>`).join('');
+  let h = `<div class="plano ${p.aprovado?'aprovado':''}">
+    <div class="tit"><b>${p.id}</b><span>${esc(p.tipo)} · ${esc(p.enquadramento)}${p.animar?' · anima':''}</span></div>
+    ${p.imagem?`<img class="foto" src="${p.imagem}?v=${Date.now()}" title="${esc(p.prompt)}">`:'<div class="foto"></div>'}
+    ${ts||vs?`<div class="takes">${ts}${vs}</div>`:''}
+    <div class="linha">
+      <label><input type="checkbox" ${p.aprovado?'checked':''} onchange="aprovar('${p.id}',this.checked)"> aprovado</label>
+      <button onclick="rodar('takes',{alvo:'${p.id}',n:2})" ${rodando?'disabled':''}>+2 versões</button>
+      ${p.animar&&p.imagem?`<button onclick="rodar('video',{alvo:'${p.id}'})" ${rodando?'disabled':''}>+2 vídeos</button>`:''}
+    </div>
+    <textarea class="${p.nota_status==='aberta'?'nota-aberta':''}" placeholder="Nota do diretor (ex.: mais escuro, ela olhando para a porta)" onchange="anotar('${p.id}',this.value)">${esc(p.nota)}</textarea>`;
+  if(p.fala){
+    const f = p.fala;
+    h += `<div class="fala"><q class="${f.tipo==='pensamento'?'pensa':''}">${esc(f.quem?(nomes[f.quem]||f.quem)+': ':'')}${esc(f.texto)}</q>
+      ${f.atual?`<audio controls preload="none" src="${f.atual}?v=${Date.now()}"></audio>`:''}
+      ${f.takes.map(t=>`<div class="tom"><audio controls preload="none" src="${t.url}"></audio><button onclick="escolher('${f.id}','${esc(t.nome)}')" title="usar esta">${t.nome===f.escolhido?'✓':'usar'}</button><small>${esc(t.nome.replace('voz-','').replace('.wav',''))}</small></div>`).join('')}
+      <div class="linha" style="margin-top:6px"><select id="m1-${f.id}">${H.modos.map(m=>`<option ${m==='educada'?'selected':''}>${m}</option>`).join('')}</select>
+      <select id="m2-${f.id}">${H.modos.map(m=>`<option ${m==='contida'?'selected':''}>${m}</option>`).join('')}</select>
+      <button onclick="rodar('vozes',{alvo:'${f.id}',modos:[$('#m1-${f.id}').value,$('#m2-${f.id}').value]})" ${rodando?'disabled':''}>2 tons</button></div>
+      <textarea class="${f.nota_status==='aberta'?'nota-aberta':''}" placeholder="Nota da fala (ex.: segurando o choro)" onchange="anotar('${f.id}',this.value)">${esc(f.nota)}</textarea></div>`;
+  }
+  return h + '</div>';
+}
+function elenco(){
+  const ps = H.personagens.map(p=>`<figure>${p.ficha?`<img src="${p.ficha}">`:''}<figcaption><b>${esc(p.nome)}</b>voz: ${esc(p.voz)}${p.mudo?' · não fala':''}</figcaption></figure>`).join('');
+  const cs = H.cenarios.map(c=>`<figure>${c.img?`<img src="${c.img}">`:''}<figcaption><b>${esc(c.nome)}</b>${esc(c.id)}</figcaption></figure>`).join('');
+  return `<h3 style="margin:10px 0">Personagens</h3><div class="elenco">${ps}</div><h3 style="margin:22px 0 10px">Lugares</h3><div class="elenco">${cs}</div>`;
+}
+function episodios(){
+  const vs = Object.entries(H.filmes);
+  if(!vs.length) return '<p class="vazio">Nada renderizado ainda.</p>';
+  return vs.map(([v,r])=>`<h3 style="margin:16px 0 8px">Versão ${esc(v)} · filme ${r.duracao} s</h3><div class="filmes">${r.episodios.map(e=>`<figure style="margin:0"><video controls preload="none" src="${e.url}"></video><figcaption><b>Episódio ${e.ep}</b>${e.duracao} s</figcaption></figure>`).join('')}</div>`).join('');
+}
+function fila(f){
+  if(!f.total && !f.rodando) return `<p class="vazio">A fila da noite gera 2 versões de cada plano aprovado (ou de todos, se nenhum foi aprovado), 2 vídeos dos planos que animam e refaz as notas. Agora: ${H.pendentes} itens.</p>`;
+  const pct = f.total ? Math.round(100*f.feitos/f.total) : 0;
+  return `<p>${f.rodando?'Rodando':'Última fila'}: ${f.feitos} de ${f.total} ${f.atual?'· agora: '+esc(f.atual):''}</p><div class="barra"><i style="width:${pct}%"></i></div>
+  <p style="color:var(--mut)">início ${esc(f.inicio||'')} ${f.fim?'· fim '+esc(f.fim):''} ${f.falhas&&f.falhas.length?'· falharam: '+esc(f.falhas.join(', ')):''}</p>`;
+}
+async function escolher(alvo, take){ try{ await api(`/api/h/${hid}/escolher`,{alvo,take}); aviso(`${alvo}: usando ${take}`); carrega(); }catch(e){ aviso(e.message); } }
+async function anotar(alvo, texto){ try{ await api(`/api/h/${hid}/nota`,{alvo,texto}); aviso(texto?`nota salva em ${alvo}`:`nota apagada`); carrega(); }catch(e){ aviso(e.message); } }
+async function aprovar(alvo, sim){ try{ await api(`/api/h/${hid}/aprovar`,{alvo,sim}); carrega(); }catch(e){ aviso(e.message); } }
+async function rodar(acao, extra){ try{ const r = await api(`/api/h/${hid}/rodar`,Object.assign({acao},extra||{})); aviso('começou: '+r.ok); maquina(); }catch(e){ aviso(e.message); } }
+async function maquina(){
+  try{
+    const m = await api('/api/maquina');
+    $('#gpu').textContent = m.gpu ? `placa ${m.gpu.nome}: ${m.gpu.uso}% · ${m.gpu.temp}°C` : 'placa: —';
+    $('#mem').textContent = m.mem ? `memória livre ${m.mem.livre_gb} de ${m.mem.total_gb} GB` : 'memória: —';
+    const t = m.tarefa, antes = rodando;
+    rodando = !!(t && t.rodando);
+    $('#tarefa').textContent = t ? (t.rodando ? 'rodando: '+t.desc : `terminou (${t.rc===0?'ok':'erro '+t.rc}): `+t.desc) : 'nenhuma tarefa';
+    $('#tarefa').className = 'chip'+(rodando?' on':'');
+    if(antes !== rodando || (rodando && aba === 'fila')) carrega();   // não redesenha enquanto você escreve uma nota
+  }catch(e){}
+}
+window.addEventListener('hashchange', ()=>{ hid = decodeURIComponent(location.hash.slice(1)); lista(); carrega(); });
+hid = decodeURIComponent(location.hash.slice(1)) || null;
+lista().then(carrega); maquina(); setInterval(maquina, 4000);
+</script>
+</body>
+</html>

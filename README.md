@@ -62,6 +62,22 @@ O projeto nasceu do documento de arquitetura **[Motor de microdramas (PDF)](guia
 Retomada: `python3 motor.py tudo <hid>` continua do primeiro passo pendente (`historias/<hid>/estado.json`);
 tudo o que já existe é pulado, então uma queda custa só o item em andamento.
 
+### Modo estúdio (depois do passo 12): escolher, anotar e refazer só o que precisa
+
+Painel local para dirigir a história plano a plano. Usa só os motores acima (Agnes, chatterbox local): nada pago, nenhum modelo novo.
+
+| # | Passo | Comando | Quem |
+|---|---|---|---|
+| 15 | Abrir o painel: histórias, episódios, elenco, cada plano com as versões, falas com os tons, fila, placa e memória (instala como app pelo navegador) | `python3 motor.py painel` → http://127.0.0.1:8790 | 🧠 |
+| 16 | Versões: +2 imagens de um plano, +2 animações de um plano que anima, a mesma fala em 2 tons (educada, contida, intensa…) | botões do painel, ou `motor.py estudio <hid> takes c07p03` · `video c07p03` · `vozes c07f02 --modos educada,contida` | ⚙️ |
+| 17 | Escolher a versão (a antiga fica guardada em `takes/`), aprovar o plano, escrever a nota do diretor ("mais escuro", "segurando o choro") | clique no painel, ou `motor.py estudio <hid> escolher c07p03 img-2.png` · `nota c07p03 "…"` · `aprovar c07p03` | 🧠 |
+| 18 | Refazer só o que tem nota (a nota reescreve o prompt pela assinatura; na fala vira o tom) | `motor.py estudio <hid> notas` | ⚙️ |
+| 19 | Fila da noite: versões dos planos aprovados (ou de todos), animações e notas, um item por vez, progresso no painel | `motor.py estudio <hid> noite` (veja antes com `--seco`) | ⚙️ |
+| 20 | Renderizar só as cenas que tiveram escolha nova | `motor.py estudio <hid> render` | ⚙️ |
+
+Arquivos do estúdio, em `~/projetos/output/motor-microdramas/<hid>/`: `takes/<plano|fala>/` (versões; `img-0.png` e `voz-original.wav` são as que já existiam) e `estudio.json` (escolhas, notas, aprovações, cenas a renderizar, fila).
+Na máquina INEMA, a fila da noite entra na vaga da placa: `~/projetos/wifi/scripts/fila-vaga gpu microdrama-noite -- python3 motor.py estudio <hid> noite`.
+
 ## Arquitetura
 
 ```
@@ -92,13 +108,15 @@ inemavox (TTS local da INEMA, placa NVIDIA) no endereço de `config.yaml › voz
 a CLI `kling` logada (`kling login`). Esta versão roda no ambiente INEMA; ajuste caminhos para outra máquina.
 
 ```bash
-python3 -m pytest tests -q          # 7 testes, sem rede e sem GPU
+python3 -m pytest tests -q          # 14 testes, sem rede e sem GPU
 python3 motor.py premissas --n 3
 ```
 
 ## Roadmap
 
 - Piloto de 5 min (feito) → 15, 30 e 60 min com a mesma memória.
+- Modo estúdio (feito, 02/12/2026): painel, versões, notas, fila da noite.
+- Lip-sync nos closes com fala e rosto treinado: só com modelo local aprovado e proteção de memória (o LongCat-Avatar já passou de 110 GB nesta máquina).
 - Outros idiomas pelo tradutor central (`inema-traduz`) e a fila do canal espanhol.
 - Elenco com LoRA própria para o rosto não variar nem em plano aberto.
 - Autonomia AL4/AL5: o motor produz sozinho, você verifica; retentativas, quarentena depois de mudança e

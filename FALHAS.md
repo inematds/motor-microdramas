@@ -2,6 +2,7 @@
 
 | data | o que quebrou | menor correção | prompt \| infra |
 |---|---|---|---|
+| 2026-12-02 | chatterbox divagou no tom "educada": 8 palavras viraram 18 s, repetindo a frase e inventando palavras; o motor só barrava voz muda | `longa_demais()`: acima de 2,5 s + 1,1 s por palavra refaz (até 3 vezes) + teste | infra |
 | 2026-12-01 | instalação nova sem voz feminina: papéis apontavam para refs rachel/bella que só existem nas máquinas INEMA | todos os papéis em refs criadas por `motor.py vozes` (Edge) + teste que barra papel sem ref criável; chave do Agnes por env/.env | prompt |
 | 2026-11-30 | `estado.json` corrompido/perdido: threads de voz e animação gravando juntas com o mesmo `.tmp` | `.tmp` com pid+thread no nome e trava (RLock) no ler-alterar-gravar do estado; teste com 8 threads | infra |
 | 2026-11-30 | Agnes vídeo 400 em todo clipe: a API passou a recusar `aspect_ratio` no modo keyframe | tirar `aspect_ratio`, quadro em JPEG, ler o corpo do erro e não repetir 400 `invalid_request` | infra |

@@ -46,6 +46,12 @@ def tem_voz(p, limite=-40.0):
     return Path(p).exists() and dur(p) > 0.3 and volume_medio(p) > limite
 
 
+def longa_demais(p, texto):
+    """O chatterbox às vezes repete a frase e inventa palavras (medido 02/12/2026: 8 palavras viraram 18 s).
+    Ele fala ~1,7 palavra/s; acima de 1,1 s por palavra + 2,5 s é divagação."""
+    return dur(p) > 2.5 + 1.1 * len(texto.split())
+
+
 def ref_de(nome):
     for d in (REFS_NOVAS, REFS_PADRAO):
         if (d / f'{nome}.wav').exists():
@@ -79,8 +85,9 @@ def papel_para_ref(papel):
     return cfg()['vozes']['papeis'].get(papel, papel)
 
 
-def falar(texto, papel, dest, tentativas=3):
-    """Gera a fala com a voz do papel. Devolve a duração ou None. Nunca aceita wav mudo."""
+def falar(texto, papel, dest, tentativas=3, ajuste=None):
+    """Gera a fala com a voz do papel. Devolve a duração ou None. Nunca aceita wav mudo.
+    `ajuste`: parâmetros do chatterbox para o tom (exaggeration, cfg_weight, temperature); ver estudio.MODOS."""
     nome = papel_para_ref(papel)
     ref = ref_de(nome)
     if not ref:
@@ -88,18 +95,18 @@ def falar(texto, papel, dest, tentativas=3):
     texto, _ = revisar(texto)
     for t in range(tentativas):
         try:
-            _job(texto, nome, ref, dest)
-            if tem_voz(dest):
+            _job(texto, nome, ref, dest, ajuste)
+            if tem_voz(dest) and not longa_demais(dest, texto):
                 return dur(dest)
-            log(f'wav mudo/curto ({dest}), tentativa {t + 1}')
+            log(f'wav mudo/curto ou longo demais ({dest}, {dur(dest):.1f} s), tentativa {t + 1}')
         except Exception as e:
             log(f'inemavox falhou ({str(e)[:80]}), tentativa {t + 1}')
         time.sleep(5)
     return None
 
 
-def _job(texto, nome, ref, dest):
-    c = {'text': texto, 'engine': 'chatterbox', 'voice': nome, 'lang': 'pt'}
+def _job(texto, nome, ref, dest, ajuste=None):
+    c = {'text': texto, 'engine': 'chatterbox', 'voice': nome, 'lang': 'pt', **(ajuste or {})}
     b = '----motor' + uuid.uuid4().hex
     corpo = b''.join([
         f'--{b}\r\nContent-Disposition: form-data; name="config_json"\r\n\r\n{json.dumps(c)}\r\n'.encode(),

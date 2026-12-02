@@ -189,8 +189,33 @@ Conferência: `ffprobe -v error -show_entries stream=width,height -of csv=p=0 ~/
 Objetivo: provar segredos, regra do mudo, retomada, refazer uma cena só, episódios pensamento ≠ fala e estado.json com várias threads, sem rede.
 
 ```bash
-python3 -m pytest tests -q        # → 7 passed
+python3 -m pytest tests -q        # → 14 passed (7 do motor + 7 do estúdio e da voz)
 ```
+
+### Passo 10 — Modo estúdio: versões, escolha, notas e fila da noite 🧠 ⚙️
+Objetivo: dirigir plano a plano num painel, como num estúdio, sem modelo novo e sem gastar.
+
+Arquivos `motor/estudio.py` (versões em `takes/`, `estudio.json`, notas, fila) e `motor/painel.py` + `motor/painel.html`
+(servidor só com a biblioteca padrão, em 127.0.0.1, com manifest para instalar como app).
+
+Prompt para o Claude Code:
+> Crie `motor/estudio.py`: para cada plano, gere versões novas da imagem em `takes/<plano>/img-N.png` guardando antes a atual
+> como `img-0.png`; para cada fala, a mesma frase em tons diferentes (parâmetros do chatterbox: exaggeration, cfg_weight,
+> temperature) em `takes/<fala>/voz-<modo>.wav`. "Escolher" copia a versão para onde o render já lê e marca a cena em
+> `estudio.json › sujas`. Notas do diretor por plano ou fala; `refazer_notas` reescreve o prompt pela assinatura (claude -p)
+> ou escolhe o tom pela nota. Fila da noite: um item por vez, progresso em `estudio.json › fila`. Depois o painel
+> (`motor/painel.py`, http.server) que mostra tudo isso e chama esses comandos. Testes sem rede para cada função e para a API,
+> incluindo caminho fora da pasta (403) e POST de outra origem (403).
+
+```bash
+python3 motor.py painel                                   # → painel do estúdio: http://127.0.0.1:8790
+python3 motor.py estudio piloto takes c01p04 --n 1        # → ['img-1.png']
+python3 motor.py estudio piloto vozes c01f02 --modos educada,contida
+python3 motor.py estudio piloto noite --seco              # lista o que a fila faria
+```
+
+Conferência: `ls ~/projetos/output/motor-microdramas/piloto/takes/c01p04/` → `img-0.png img-1.png`; toda fala nova passa
+pelo `longa_demais()` (o chatterbox já transformou 8 palavras em 18 s de divagação).
 
 ## 5. Agendamento e monitoramento
 
@@ -200,6 +225,12 @@ Não há timer: o motor roda sob demanda. Para lotes longos, em segundo plano e 
 systemd-run --user --scope -q -p MemoryMax=6G timeout 10800 python3 motor.py produzir piloto --video ambos --aprovado "<OK>" > logs/produzir.out 2>&1 &
 tail -f logs/motor.log          # uma linha por imagem, voz, clipe e cena
 python3 motor.py status piloto  # estado.json
+```
+
+Fila da noite do estúdio todo dia às 23:30, na vaga da placa (desligar: `systemctl --user stop microdrama-noite.timer`):
+
+```bash
+systemd-run --user --on-calendar='*-*-* 23:30' --unit=microdrama-noite ~/projetos/wifi/scripts/fila-vaga gpu microdrama-noite -- python3 $PWD/motor.py estudio piloto noite
 ```
 
 Parar: `pgrep -f "motor.py produzir"` e `kill <pid>`. Retomar: o mesmo comando, ou `python3 motor.py tudo piloto`.

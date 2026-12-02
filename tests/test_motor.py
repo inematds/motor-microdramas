@@ -139,3 +139,131 @@ def test_instalacao_nova_tem_todas_as_vozes():
     c = base.cfg()['vozes']
     faltam = [p for p, ref in c['papeis'].items() if ref not in c['edge']]
     assert not faltam, f'papéis sem ref criável: {faltam}'
+
+
+# ---------------- modo estúdio ----------------
+
+def _estudio(mundo, monkeypatch):
+    from motor import estudio
+    m, out = mundo
+    def voz_falsa(texto, papel, dest, tentativas=3, ajuste=None):
+        f = int(300 + 400 * (ajuste or {}).get('exaggeration', 0.5))     # tom diferente por modo
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', f'sine=f={f}:d=1', '-ar', '24000',
+                        str(dest)], check=True)
+        return 1.0
+    monkeypatch.setattr(producao.vozes, 'falar', voz_falsa)
+    monkeypatch.setattr(estudio, 'llm', lambda prompt, **k: 'a darker night version of the shot, she looks at the door')
+    producao.produzir('t', video='camera')
+    return estudio, m, out / 't'
+
+
+def test_estudio_takes_guarda_original_e_escolhe(mundo, monkeypatch):
+    estudio, m, base = _estudio(mundo, monkeypatch)
+    orig = _md5(base / 'imagens' / 'c01p01.png')
+    novos = estudio.takes_imagem('t', 'c01p01', 2, prompt='outra coisa')
+    assert novos == ['img-1.png', 'img-2.png']
+    assert estudio.takes_de('t', 'c01p01') == ['img-0.png', 'img-1.png', 'img-2.png']
+    assert _md5(base / 'takes' / 'c01p01' / 'img-0.png') == orig          # a imagem antiga não se perde
+    estudio.escolher('t', 'c01p01', 'img-2.png')
+    assert _md5(base / 'imagens' / 'c01p01.png') == _md5(base / 'takes' / 'c01p01' / 'img-2.png')
+    e = estudio.ler_estudio('t')
+    assert e['planos']['c01p01']['escolhido'] == 'img-2.png' and e['sujas'] == [1]
+    with pytest.raises(FileNotFoundError):
+        estudio.escolher('t', 'c01p01', '../../imagens/c02p01.png')
+
+
+def test_estudio_render_so_das_sujas(mundo, monkeypatch):
+    estudio, m, base = _estudio(mundo, monkeypatch)
+    render.renderizar('t', ['camera'])
+    h = {n: _md5(base / 'cenas' / f'{n:02d}.camera.mp4') for n in (1, 2, 3)}
+    estudio.takes_imagem('t', 'c03p01', 1, prompt='nova')
+    estudio.escolher('t', 'c03p01', 'img-1.png')
+    estudio.renderizar_sujas('t')
+    h2 = {n: _md5(base / 'cenas' / f'{n:02d}.camera.mp4') for n in (1, 2, 3)}
+    assert h2[1] == h[1] and h2[2] == h[2] and h2[3] != h[3]
+    assert estudio.ler_estudio('t')['sujas'] == []
+
+
+def test_estudio_voz_em_dois_tons(mundo, monkeypatch):
+    estudio, m, base = _estudio(mundo, monkeypatch)
+    novos = estudio.takes_voz('t', 'c01f00', ['educada', 'contida'])
+    assert novos == ['voz-educada.wav', 'voz-contida.wav']
+    t = base / 'takes' / 'c01f00'
+    assert (t / 'voz-original.wav').exists() and _md5(t / 'voz-educada.wav') != _md5(t / 'voz-contida.wav')
+    estudio.escolher('t', 'c01f00', 'voz-contida.wav')
+    assert _md5(base / 'vozes' / 'c01f00.wav') == _md5(t / 'voz-contida.wav')
+    with pytest.raises(KeyError):
+        estudio.takes_voz('t', 'c01f00', ['inexistente'])
+
+
+def test_estudio_notas_refazem_so_o_anotado(mundo, monkeypatch):
+    estudio, m, base = _estudio(mundo, monkeypatch)
+    estudio.anotar('t', 'c02p01', 'mais escuro, ela olhando para a porta')
+    estudio.anotar('t', 'c02f00', 'como se segurasse o choro')
+    assert estudio.modo_da_nota('como se segurasse o choro') == 'contida'
+    feitos = dict(estudio.refazer_notas('t'))
+    assert feitos == {'c02p01': ['img-1.png'], 'c02f00': ['voz-contida.wav']}
+    assert estudio.takes_de('t', 'c01p01') == []                          # o resto não mexe
+    assert estudio.notas_abertas('t') == []
+    estudio.anotar('t', 'c02p01', '')
+    assert 'nota' not in estudio.ler_estudio('t')['planos']['c02p01']
+
+
+def test_estudio_fila_da_noite(mundo, monkeypatch):
+    estudio, m, base = _estudio(mundo, monkeypatch)
+    monkeypatch.setattr(estudio.pv, 'agnes_video', lambda dest, img, mov, seg: (Path(dest).write_bytes(b'v'), dest)[1])
+    estudio.aprovar('t', 'c02p03')                                        # só um aprovado → a fila só olha ele
+    itens = estudio.noite('t', 2, seco=True)
+    assert [(i['tipo'], i['alvo']) for i in itens] == [('imagem', 'c02p03'), ('video', 'c02p03')]
+    estudio.noite('t', 2)
+    f = estudio.ler_estudio('t')['fila']
+    assert f['feitos'] == f['total'] == 2 and not f['rodando'] and not f['falhas']
+    assert estudio.takes_de('t', 'c02p03') == ['img-0.png', 'img-1.png', 'img-2.png', 'vid-agnes-1.mp4', 'vid-agnes-2.mp4']
+    assert estudio.pendentes('t') == []
+
+
+def test_painel_api_e_caminho_fechado(mundo, monkeypatch):
+    import threading, urllib.request, urllib.error
+    from motor import painel
+    estudio, m, base = _estudio(mundo, monkeypatch)
+    monkeypatch.setattr(painel, 'HIST', m.dir.parent)
+    srv = painel.ThreadingHTTPServer(('127.0.0.1', 0), painel.Painel)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    url = f'http://127.0.0.1:{srv.server_address[1]}'
+    try:
+        assert [h['hid'] for h in json.loads(urllib.request.urlopen(url + '/api/historias').read())] == ['t']
+        h = json.loads(urllib.request.urlopen(url + '/api/h/t').read())
+        assert h['episodios'] == [[1, 2], [3]] and len(h['cenas'][0]['planos']) == 3
+        assert h['cenas'][0]['planos'][0]['fala']['texto'] == 'fala 1'
+        assert urllib.request.urlopen(url + h['cenas'][0]['planos'][0]['imagem']).status == 200
+        assert b'<title>' in urllib.request.urlopen(url + '/').read()
+        r = urllib.request.Request(url + '/api/h/t/nota', data=json.dumps({'alvo': 'c01p02', 'texto': 'mais perto'}).encode(),
+                                   headers={'Content-Type': 'application/json'})
+        urllib.request.urlopen(r)
+        assert estudio.ler_estudio('t')['planos']['c01p02']['nota'] == 'mais perto'
+        for ruim in ('/midia/t/..%2F..%2Fetc%2Fpasswd', '/midia/outra/x.png', '/api/h/../t'):
+            with pytest.raises(urllib.error.HTTPError) as e:
+                urllib.request.urlopen(url + ruim)
+            assert e.value.code in (403, 404)
+        r = urllib.request.Request(url + '/api/h/t/aprovar', data=b'{"alvo":"c01p01"}',
+                                   headers={'Origin': 'http://site-estranho.com'})
+        with pytest.raises(urllib.error.HTTPError) as e:
+            urllib.request.urlopen(r)
+        assert e.value.code == 403
+    finally:
+        srv.shutdown()
+
+
+def test_voz_longa_demais_e_refeita(monkeypatch, tmp_path):
+    """Chatterbox que divaga (8 palavras em 18 s, medido 02/12/2026) não passa; a 2ª tentativa normal passa."""
+    tentativas = []
+    def job(texto, nome, ref, dest, ajuste=None):
+        d = 18 if not tentativas else 4
+        tentativas.append(d)
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', f'sine=f=300:d={d}', '-ar', '24000',
+                        str(dest)], check=True)
+    monkeypatch.setattr(vozes, '_job', job)
+    monkeypatch.setattr(vozes, 'ref_de', lambda n: tmp_path / 'ref.wav')
+    monkeypatch.setattr(vozes.time, 'sleep', lambda s: None)
+    d = vozes.falar('Ainda acordada, moça? Isso aqui não é hotel.', 'feminina_1', tmp_path / 'f.wav')
+    assert tentativas == [18, 4] and 3.9 < d < 4.1
