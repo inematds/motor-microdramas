@@ -383,7 +383,7 @@
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Sections">
-    <a href="#motores">3 engines</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#video">Videos</a><a href="#prova">Measured</a>
+    <a href="#motores">3 engines</a><a href="#importantes">Questions</a><a href="#kit">What’s in the kit</a><a href="#comecar">In practice</a><a href="#video">Videos</a><a href="#prova">Measured</a>
   </nav>
   <span class="lang" aria-label="Language">
     <a href="../">PT</a><a class="on" href="./" aria-current="true">EN</a><a href="../es/">ES</a>
@@ -418,7 +418,7 @@
 <main>
 
 <section id="resumo"><div class="wrap"><div class="col">
-  <p class="kicker">In one sentence</p>
+  <p class="kicker">What this kit is for</p>
   <p class="frase"><strong>You want to publish a short, addictive soap with no actors, no camera and no story contradicting itself in episode 5.</strong> This free kit writes original stories with the microdrama formula and produces the video, with three engines:</p>
   <ul class="tres-j">
     <li><b>the story engine</b>: premise, cast, secrets and scene by scene, always reading the memory;</li>
@@ -633,6 +633,29 @@
   </div>
 </div></section>
 
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker">How much it costs</p>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the kit are free. You need a Claude subscription: the Pro plan costs US$ 20 a month billed monthly (checked on 12/01/2026). Images and animation on Agnes are free, with a free key. The computer needs an NVIDIA card. Only Kling, which is optional, spends credits.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Claude creates premises, characters, arc, dialogue and camera shots. It also rewrites images based on your notes. All of it uses your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>Story check, camera movement, subtitles and film assembly. The voices use a local AI on your NVIDIA card, without using your plan.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>Agnes: free images and animation, with a free key. Edge TTS: reference voices, no key needed. Kling: optional, spends credits from your account.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Create premises, characters, arc and dialogue</td><td data-l="Who does it">🧠 Claude</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model"><code>modelo</code></td></tr>
+<tr><td data-l="Step">Check secrets and continuity</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Turn the scenes into camera shots</td><td data-l="Who does it">🧠 Claude</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model"><code>modelo</code></td></tr>
+<tr><td data-l="Step">Generate portraits, settings and images</td><td data-l="Who does it">🔌 Agnes</td><td data-l="What it uses">free</td><td data-l="Where to change the model">fixed in the code</td></tr>
+<tr><td data-l="Step">Generate the voices on your computer</td><td data-l="Who does it">⚙️ inemavox</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">fixed in the code</td></tr>
+<tr><td data-l="Step">Animate key scenes in Kling (optional)</td><td data-l="Who does it">🔌 Kling</td><td data-l="What it uses">credits from your account</td><td data-l="Where to change the model"><code>modelo</code></td></tr>
+<tr><td data-l="Step">Assemble the film and the episodes</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Redo images based on your notes</td><td data-l="Who does it">🧠 Claude</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">fixed in the code</td></tr>
+</table></div>
+<p class="cu-n">In the config.yaml file, Claude's <code>modelo</code> is in the <code>llm</code> section and Kling's is in the <code>kling</code> section; more scenes use more of your plan, and more clips in Kling spend more credits.</p>
+</div></section>
+
 <section id="precisa"><div class="wrap">
   <p class="kicker">Before installing</p>
   <h2>What you need to have, and what the kit doesn't promise</h2>
@@ -656,6 +679,36 @@
       </ul>
     </div>
   </div>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<p class="kicker">What’s in the kit</p>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you create a short, original soap in vertical video, with no actors and no camera, with a memory that helps the story not contradict itself. You get everything in the list below. The kit is free and open; your AI uses the parts when you ask, but it needs a Claude subscription and an NVIDIA card for the voices.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main parts</h3>
+<ul class="lista sim">
+<li><div><strong>Story engine</strong><span>creates premises, cast, secrets and the arc, and writes one scene at a time, first reading what has already happened.</span></div></li>
+<li><div><strong>Narrative memory</strong><span>records who knows each secret, the relationships, the conflicts and what happened in each scene.</span></div></li>
+<li><div><strong>Story checker</strong><span>flags anyone who acts on a secret they don't know, anyone who speaks outside their scene and any scene that ends without a hook.</span></div></li>
+<li><div><strong>Scene director</strong><span>splits each scene into camera shots, with framing, camera movement and the prompt for each image.</span></div></li>
+<li><div><strong>Image, voice and animation production</strong><span>generates portraits, images and lines, and animates only the key scenes. Kling, which is paid, only runs with your OK.</span></div></li>
+<li><div><strong>Film and episode assembly</strong><span>combines images, voices and subtitles into the vertical film, adds the soundtrack if there is one and cuts the episodes.</span></div></li>
+<li><div><strong>Studio dashboard</strong><span>shows each shot in the browser and lets you compare versions, change the tone of a line and note what to redo.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Ten instruction sheets for the AI</strong><span>explain the rules of each step, from premise to assembly, with the microdrama formula.</span></div></li>
+<li><div><strong>Settings sheet</strong><span>gathers in one place the duration, the number of scenes, the visual style, the voices and the spending limit on Kling.</span></div></li>
+<li><div><strong>Sample story: The Patriarch Blinks</strong><span>shows a complete story in text: 6 characters, secrets, 14 written scenes and 128 camera shots.</span></div></li>
+<li><div><strong>Playbook (in Portuguese)</strong><span>teaches you to build the engine from scratch, with commands, ready-made prompts for the AI and a check at each step.</span></div></li>
+<li><div><strong>Automated tests</strong><span>check 14 points of the engine, such as the secrets, resuming and the dashboard, with no internet and no graphics card.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap"><div class="col">

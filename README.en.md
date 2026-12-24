@@ -39,6 +39,36 @@ The pilot "O Patriarca Pisca" ("The Patriarch Blinks"; 8 min, 4 episodes, Agnes 
 
 The project grew out of the architecture document **[Microdrama engine (PDF)](guia/assets/motor_microdrama.pdf) (in Portuguese)**: the microdrama narrative formula, the engine's 8 steps (premise → control), the file-based narrative memory and the scene as the unit of production.
 
+## How much it costs
+
+The guide and the kit are free. You need a Claude subscription: the Pro plan costs US$ 20 a month billed monthly (checked on 12/01/2026). Images and animation on Agnes are free, with a free key. The computer needs an NVIDIA card. Only Kling, which is optional, spends credits.
+
+- **🧠 AI:** Claude creates premises, characters, arc, dialogue and camera shots. It also rewrites images based on your notes. All of it uses your plan's limit.
+- **⚙️ Software, no AI:** Story check, camera movement, subtitles and film assembly. The voices use a local AI on your NVIDIA card, without using your plan.
+- **🔌 External service:** Agnes: free images and animation, with a free key. Edge TTS: reference voices, no key needed. Kling: optional, spends credits from your account.
+
+## What’s in the kit
+
+This kit helps you create a short, original soap in vertical video, with no actors and no camera, with a memory that helps the story not contradict itself. Here’s what you get:
+
+**The main parts**
+
+- **[Story engine](motor/story.py)**: creates premises, cast, secrets and the arc, and writes one scene at a time, first reading what has already happened.
+- **[Narrative memory](motor/memoria.py)**: records who knows each secret, the relationships, the conflicts and what happened in each scene.
+- **[Story checker](motor/verificar.py)**: flags anyone who acts on a secret they don't know, anyone who speaks outside their scene and any scene that ends without a hook.
+- **[Scene director](motor/diretor.py)**: splits each scene into camera shots, with framing, camera movement and the prompt for each image.
+- **[Image, voice and animation production](motor/producao.py)**: generates portraits, images and lines, and animates only the key scenes. Kling, which is paid, only runs with your OK.
+- **[Film and episode assembly](motor/render.py)**: combines images, voices and subtitles into the vertical film, adds the soundtrack if there is one and cuts the episodes.
+- **[Studio dashboard](motor/painel.py)**: shows each shot in the browser and lets you compare versions, change the tone of a line and note what to redo.
+
+**What comes with it**
+
+- **[Ten instruction sheets for the AI](skills)**: explain the rules of each step, from premise to assembly, with the microdrama formula.
+- **[Settings sheet](config.yaml)**: gathers in one place the duration, the number of scenes, the visual style, the voices and the spending limit on Kling.
+- **[Sample story: The Patriarch Blinks](historias/patriarca)**: shows a complete story in text: 6 characters, secrets, 14 written scenes and 128 camera shots.
+- **[Playbook (in Portuguese)](PLAYBOOK.md)**: teaches you to build the engine from scratch, with commands, ready-made prompts for the AI and a check at each step.
+- **[Automated tests](tests/test_motor.py)**: check 14 points of the engine, such as the secrets, resuming and the dashboard, with no internet and no graphics card.
+
 ## The process, from start to finish
 
 🧠 session with Nei · ⚙️ script · 🤖 `claude -p` (subscription)

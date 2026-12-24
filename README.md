@@ -38,6 +38,36 @@ O piloto "O Patriarca Pisca" (8 min, 4 episódios, versões Agnes e Kling) está
 
 O projeto nasceu do documento de arquitetura **[Motor de microdramas (PDF)](guia/assets/motor_microdrama.pdf)**: a fórmula narrativa do microdrama, os 8 passos do motor (premissa → controle), a memória narrativa em arquivos e a cena como unidade de produção.
 
+## Quanto custa
+
+O guia e o kit são grátis. Você precisa da assinatura do Claude: o Pro custa US$ 20 por mês na cobrança mensal (conferido em 01/12/2026). Imagens e animação no Agnes são grátis, com chave gratuita. O computador precisa de placa NVIDIA. Só o Kling, opcional, gasta créditos.
+
+- **🧠 IA:** O Claude cria premissas, personagens, arco, diálogos e planos de câmera. Também reescreve imagens com as suas notas. Tudo gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Conferência da história, movimento de câmera, legendas e montagem do filme. As vozes usam uma IA local na sua placa NVIDIA, sem gastar o plano.
+- **🔌 Serviço externo:** Agnes: imagens e animação grátis, com chave gratuita. Edge TTS: vozes de referência, sem chave. Kling: opcional, gasta créditos da sua conta.
+
+## O que vem no kit
+
+Este kit serve para você criar uma novela curta original em vídeo vertical, sem atores nem câmera, com uma memória que ajuda a história a não se contradizer. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Motor da história](motor/story.py)**: cria premissas, elenco, segredos e o arco, e escreve uma cena por vez, lendo antes o que já aconteceu.
+- **[Memória narrativa](motor/memoria.py)**: guarda quem sabe cada segredo, as relações, os conflitos e o que aconteceu em cada cena.
+- **[Verificador da história](motor/verificar.py)**: aponta quem usa um segredo sem saber, quem fala fora da cena e a cena que termina sem gancho.
+- **[Diretor de cenas](motor/diretor.py)**: divide cada cena em planos, com enquadramento, movimento de câmera e o pedido de cada imagem.
+- **[Produção de imagens, vozes e animação](motor/producao.py)**: gera retratos, imagens e falas, e anima só as cenas-chave. O Kling, que é pago, só roda com o seu OK.
+- **[Montagem do filme e dos episódios](motor/render.py)**: junta imagens, vozes e legendas no filme vertical, põe a trilha se houver e corta os episódios.
+- **[Painel do estúdio](motor/painel.py)**: mostra cada plano no navegador e deixa você comparar versões, trocar o tom da fala e anotar o que refazer.
+
+**O que vem junto**
+
+- **[Dez fichas de instrução para a IA](skills)**: explicam as regras de cada etapa, da premissa à montagem, com a fórmula do microdrama.
+- **[Ficha de configuração](config.yaml)**: reúne num lugar só a duração, o número de cenas, o estilo visual, as vozes e o limite de gasto no Kling.
+- **[História de exemplo: O Patriarca Pisca](historias/patriarca)**: mostra uma história completa em texto: 6 personagens, segredos, 14 cenas escritas e 128 planos de câmera.
+- **[Playbook](PLAYBOOK.md)**: ensina a construir o motor do zero, com comandos, pedidos prontos para a IA e uma conferência por passo.
+- **[Testes automáticos](tests/test_motor.py)**: conferem 14 pontos do motor, como os segredos, a retomada e o painel, sem internet nem placa de vídeo.
+
 ## O processo, do início ao fim
 
 🧠 sessão com o Nei · ⚙️ script · 🤖 `claude -p` (assinatura)
